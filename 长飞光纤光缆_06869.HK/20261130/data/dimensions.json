@@ -1,0 +1,122 @@
+{
+  "ticker": "06869.HK",
+  "fundamental_score": 60.6,
+  "dimensions": {
+    "1_financials": {
+      "score": 6,
+      "weight": 5,
+      "label": "ROE 6.4% · 营收增速 +16.8% · 负债率 48%",
+      "reasons_pass": [],
+      "reasons_fail": [
+        "ROE 最新 6.4% 偏低"
+      ]
+    },
+    "2_kline": {
+      "score": 6,
+      "weight": 4,
+      "label": "Stage 1 底部 · 均线非多头 · YTD +171.6%",
+      "reasons_pass": [],
+      "reasons_fail": [
+        "最大回撤 -76.5%"
+      ]
+    },
+    "3_macro": {
+      "score": 6,
+      "weight": 3,
+      "label": "宏观环境中性"
+    },
+    "4_peers": {
+      "score": 5,
+      "weight": 4,
+      "label": "无同行数据",
+      "reasons_pass": [],
+      "reasons_fail": []
+    },
+    "5_chain": {
+      "score": 6,
+      "weight": 4,
+      "label": "主营 2 类业务已识别",
+      "reasons_pass": [],
+      "reasons_fail": []
+    },
+    "6_research": {
+      "score": 6,
+      "weight": 3,
+      "label": "4 份研报 · 买入/增持 10 份",
+      "reasons_pass": [],
+      "reasons_fail": []
+    },
+    "7_industry": {
+      "score": 7,
+      "weight": 4,
+      "label": "行业处于成长期"
+    },
+    "8_materials": {
+      "score": 6,
+      "weight": 3,
+      "label": "原材料成本关注中"
+    },
+    "9_futures": {
+      "score": 5,
+      "weight": 2,
+      "label": "无强关联期货品种"
+    },
+    "10_valuation": {
+      "score": 5,
+      "weight": 5,
+      "label": "PE 9.40 · 历史分位 未核验 · 行业均值 —",
+      "reasons_pass": [],
+      "reasons_fail": []
+    },
+    "11_governance": {
+      "score": 7,
+      "weight": 4,
+      "label": "质押记录 0 · 内部交易 无"
+    },
+    "12_capital_flow": {
+      "score": 6,
+      "weight": 4,
+      "label": "主力 5日 数据暂缺 · 12 个月解禁 0 次",
+      "reasons_pass": [],
+      "reasons_fail": []
+    },
+    "13_policy": {
+      "score": 6,
+      "weight": 3,
+      "label": "政策环境中性"
+    },
+    "14_moat": {
+      "score": 6,
+      "weight": 3,
+      "label": "护城河需定性评估"
+    },
+    "15_events": {
+      "score": 5,
+      "weight": 4,
+      "label": "近期新闻 0 条 · 公告 20 份"
+    },
+    "16_lhb": {
+      "score": 5,
+      "weight": 0,
+      "label": "市场不适用",
+      "reasons_pass": [],
+      "data_status": "not_applicable"
+    },
+    "17_sentiment": {
+      "score": 6,
+      "weight": 3,
+      "label": "雪球热度上榜 0 次"
+    },
+    "18_trap": {
+      "score": 9,
+      "weight": 5,
+      "label": "🟢 未发现推广痕迹"
+    },
+    "19_contests": {
+      "score": 5,
+      "weight": 4,
+      "label": "雪球 0 个组合持有 · 0 个收益 >50%",
+      "reasons_pass": []
+    }
+  }
+}

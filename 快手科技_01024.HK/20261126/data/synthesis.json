@@ -1,0 +1,421 @@
+{
+  "ticker": "01024.HK",
+  "name": "快手科技",
+  "overall_score": 53.7,
+  "verdict_label": "观望偏空 · 2 派看空",
+  "verdict_detail": "基本面 58.9 · 共识 46.0",
+  "fundamental_score": 58.9,
+  "panel_consensus": 46.0,
+  "consensus_valid": true,
+  "school_lock": null,
+  "school_scores": {
+    "A": {
+      "group": "A",
+      "label": "经典价值派",
+      "desc": "巴菲特 / 格雷厄姆 / 费雪 / 芒格 一脉",
+      "n_members": 6,
+      "n_active": 6,
+      "short_excluded": 0,
+      "consensus": 37.7,
+      "avg_score": 42.7,
+      "vote_consensus": 36.7,
+      "score_mean": 42.7,
+      "verdict": "谨慎",
+      "bullish": 1,
+      "neutral": 2,
+      "bearish": 3,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "B": {
+      "group": "B",
+      "label": "成长派",
+      "desc": "彼得·林奇 / 欧奈尔 / 蒂尔 / 伍德 一脉",
+      "n_members": 9,
+      "n_active": 9,
+      "short_excluded": 0,
+      "consensus": 44.4,
+      "avg_score": 41.6,
+      "vote_consensus": 53.3,
+      "score_mean": 41.6,
+      "verdict": "谨慎",
+      "bullish": 3,
+      "neutral": 3,
+      "bearish": 3,
+      "skip": 0,
+      "dominant_signal": "bullish"
+    },
+    "C": {
+      "group": "C",
+      "label": "宏观派",
+      "desc": "索罗斯 / 达利欧 / 马克斯 一脉",
+      "n_members": 5,
+      "n_active": 5,
+      "short_excluded": 2,
+      "consensus": 37.8,
+      "avg_score": 38.8,
+      "vote_consensus": 44.0,
+      "score_mean": 38.8,
+      "verdict": "谨慎",
+      "bullish": 1,
+      "neutral": 2,
+      "bearish": 2,
+      "skip": 0,
+      "dominant_signal": "neutral"
+    },
+    "D": {
+      "group": "D",
+      "label": "技术派",
+      "desc": "利弗莫尔 / Minervini / 达瓦斯 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 9.6,
+      "avg_score": 18.3,
+      "vote_consensus": 20.0,
+      "score_mean": 18.3,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 2,
+      "skip": 1,
+      "dominant_signal": "bearish"
+    },
+    "E": {
+      "group": "E",
+      "label": "中式价投",
+      "desc": "段永平 / 张坤 / 朱少醒 / 冯柳 一脉",
+      "n_members": 7,
+      "n_active": 7,
+      "short_excluded": 0,
+      "consensus": 48.3,
+      "avg_score": 45.7,
+      "vote_consensus": 54.3,
+      "score_mean": 45.7,
+      "verdict": "谨慎",
+      "bullish": 2,
+      "neutral": 3,
+      "bearish": 2,
+      "skip": 0,
+      "dominant_signal": "neutral"
+    },
+    "F": {
+      "group": "F",
+      "label": "A 股游资",
+      "desc": "龙虎榜顶流 23 位·章盟主/孙哥/赵老哥为代表",
+      "n_members": 24,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 24,
+      "dominant_signal": "skip"
+    },
+    "G": {
+      "group": "G",
+      "label": "量化派",
+      "desc": "Simons / Thorp / Shaw 一脉",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "H": {
+      "group": "H",
+      "label": "科技领袖派",
+      "desc": "黄仁勋 / 马斯克 / Altman / Saylor 一脉",
+      "n_members": 4,
+      "n_active": 4,
+      "short_excluded": 0,
+      "consensus": 50.4,
+      "avg_score": 47.8,
+      "vote_consensus": 55.0,
+      "score_mean": 47.8,
+      "verdict": "关注",
+      "bullish": 1,
+      "neutral": 2,
+      "bearish": 1,
+      "skip": 0,
+      "dominant_signal": "neutral"
+    },
+    "I": {
+      "group": "I",
+      "label": "AI 卡位/瓶颈猎手",
+      "desc": "Serenity · AI 供应链卡脖子/瓶颈点",
+      "n_members": 1,
+      "n_active": 1,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 12.0,
+      "vote_consensus": 0.0,
+      "score_mean": 12.0,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 1,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    }
+  },
+  "short_consensus": {
+    "total": 2,
+    "active": 2,
+    "skip": 0,
+    "short_candidates": 1,
+    "no_short_thesis": 1,
+    "avg_score": 60.0,
+    "top_short_candidates": [
+      {
+        "id": "chanos",
+        "name": "吉姆·查诺斯",
+        "score": 40,
+        "headline": "披露收缩：Q3不再披露GMV，折旧+89%"
+      },
+      {
+        "id": "burry",
+        "name": "迈克尔·伯利",
+        "score": 80,
+        "headline": "无做空逻辑：净现金HK$23.1/股高于现价HK$20.02"
+      }
+    ]
+  },
+  "dim_commentary": {
+    "0_basic": "快手科技，港股通标的，总股本 42.81 亿股、现价 HK$20.02 对应市值约 HK$857 亿（约 733 亿元）。脚本原市值 608 亿只算 B 类股，已修正；PE-TTM 7.07 仍含 2025Q4 盈利，按一致预期 2026E GAAP EPS 1.09 元计 PE 约 15.7 倍。",
+    "1_financials": "2025 年 ROE 26.3%、净利 186 亿元已成过去式：2026Q3 收入 315.92 亿元（-11.1%）、毛利率 54.7%→48.2%、归母 -9.61 亿元、经调整净利 7.90 亿元（-84.2%）。前三季 FCF 约 -102 亿元，资本开支约 209 亿。来源 https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900311_c.pdf",
+    "2_kline": "Stage 4 下跌，MA5 19.96 < MA20 25.19 < MA60 28.42 < MA200 42.42，空头排列；RSI14 6.5、KDJ J 3.0 处于极端超卖，距 52 周高点 82.95 跌 75.9%。11-20 留下 22.1-23.0 跳空缺口，站回 MA20 前没有右侧信号。",
+    "3_macro": "10 月社零 +0.4%、美联储 9 月重启加息，宏观净负面；但同季腾讯营销服务 +19% 而快手 -11.1%，约 30 个百分点的增速差说明主因是份额流失。来源 https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965878.html、https://www.ebrun.com/20261119/721591.shtml",
+    "4_peers": "按 TTM 口径：腾讯 PE 11.5 / EV-EBITDA 8.9，阿里 12.1/10.3，拼多多 9.4/3.7，微博 10.6/1.8；快手 GAAP PE 约 7 倍但隐含 EV 为负，估值比同业都低。折价对应真实的增长差：快手 2026E 收入 -5.4%，腾讯 Q3 收入 +8%。",
+    "5_chain": "上游成本是 AI 算力、带宽和内容分成，下游是电商商家与短剧/AI 应用广告主。Q3 收入 -39.62 亿元而营业成本反增 2.56 亿元，上游涨价无法向下游传导。",
+    "6_research": "Q3 后 6 家券商调整：大和 37→20、招银 63.8→32.8、广发 46.13→32.36、高盛 34→29、野村 23、富瑞 48；29 家机构均值 HK$33.48、中位 29.99。目标价集中下修 30-50%，看多机构也把估值基准切到 2027 年。",
+    "7_industry": "字节系占 Top50 App 时长 40.1%（一年前 33.3%），抖音电商 DAU 7.17 亿（+14.2%）对快手 1.94 亿；快手单 DAU 广告收入 48.3→42.8 元。可灵 ARR 一季度翻倍至约 5 亿美元，但 Q2 收入约 8.5 亿元，抵不上主业单季 39.5 亿元的收入缺口。来源 https://eu.36kr.com/en/p/3923078888910208",
+    "8_materials": "Q3 折旧 19.46 亿元（+89%）、研发费用率 10.3%→16.4%；英伟达停供 H200、国产卡涨价 20-50%，算力通胀至少延续到 2026 年底。管理层改为租赁算力，资本开支会降，但成本转入利润表。来源 https://www.prnewswire.com/apac/news-releases/kuaishou-technology-announces-third-quarter-2026-unaudited-financial-results-302945189.html",
+    "9_futures": "无直接期货品种。DRAM Q4 合约价预计 +10-15%，TrendForce 11-25 下调 2027 年涨幅预期，算力成本最紧阶段可能就在 2026 年；恒生科技 11 月期货月内约 -10.4%。来源 https://www.trendforce.com/presscenter/news/20260930-13258.html",
+    "10_valuation": "市值 733 亿元 < 净现金 845 亿元（扣借款与可灵赎回负债），隐含 EV 约 -111 亿元；再扣租赁负债为 724 亿元，约 HK$19.8/股，接近现价。估值便宜是真实的，但前提是现金不被继续烧掉。PE/PB 五年分位未取得。",
+    "11_governance": "同股不同权：宿华、程一笑合计经济权益约 18.6%、投票权约 66.4%，程一笑兼任董事长与 CEO。腾讯 7 月以 43.25 港元配售 2.73 亿股，持股 15.68%→9.37%。激励池约占股本 4.38%，年内回购 HK$32.56 亿约 3.8% 市值，基本只抵消摊薄。",
+    "12_capital_flow": "脚本资金流维度未运行（mini_racer 被禁用）。公开报道显示 11-19 至 11-23 快手沽空股数接近减半，11-24 南向净买入 62 亿港元主要流向小米、华虹，未见集中买入快手的证据。",
+    "13_policy": "2026-02 北京网信办罚款 1.191 亿元，金额仅约 2025 年净利 0.6%；更大的影响来自团播整治（关闭 7200 余直播间）和微短剧备案新规，二者正好压在 Q3 直播 -19% 与短剧广告这两条线上。来源 https://www.globaltimes.cn/page/202602/1354930.shtml、https://www.globaltimes.cn/page/202608/1368882.shtml",
+    "14_moat": "护城河在收窄：老铁关系与私域仍在（日均双关私信互动人数 +7%），但 DAU +0.3%、单 DAU 时长同比下降、三季报不再披露 GMV。电商 GMV 约 1.6 万亿元，据高盛份额表约 6%，约为抖音的三分之一。",
+    "15_events": "年内四次集中下跌：3-26 广告 +6% 指引（-13%）、7-07 腾讯配售（-10.7%）、8-20 Q2 净利 -36%、11-20 Q3 后 -11.4%。可灵 198 亿元增资 10-30 交割，附本金加 8% 单利的回购权，2027-07-30 前须完成境外重组与牌照备案。来源 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002124_c.pdf",
+    "16_lhb": "龙虎榜只覆盖 A 股，港股不适用；用 HKEX 回购披露替代：11-20 至 11-24 回购 1987 万股、HK$4.0 亿，10 月回购为零。",
+    "17_sentiment": "雪球热度 100、脚本情绪标签为乐观，与实际不符：讨论区主调是“ADR 跌 10% 以倒闭定价”“市值只有小米八分之一”，属于恐慌与自嘲。该维度的乐观读数应反向解读为高关注度下的恐慌。",
+    "18_trap": "杀猪盘 8 信号 0 命中，评级安全。快手是恒生指数成分股，市值约 HK$857 亿、机构覆盖 29 家，不具备荐股群拉抬的结构。",
+    "19_contests": "雪球实盘组合接口需要登录，0 条收录；港股大盘股不靠实盘比赛定价，这一维度权重降为零。"
+  },
+  "institutional_modeling": {
+    "dcf_intrinsic": 40.08,
+    "dcf_safety_margin_pct": 100.2,
+    "dcf_verdict": "🟢 深度低估 — 安全边际充足",
+    "lbo_irr_pct": null,
+    "lbo_verdict": "⚪ 不适用 · 市值低于净现金（隐含 EV≈-111 亿元），且同股不同权无法私有化",
+    "comps_verdict": "⚪ 同行样本不足 · 无法对标",
+    "initiating_rating": "持有（左侧观察）",
+    "target_price": 29.99,
+    "upside_pct": 49.8,
+    "ic_recommendation": "🟡 有条件观察 · 现金托底但主业失血",
+    "bcg_position": "未评估",
+    "industry_attractiveness": null
+  },
+  "detected_style": "distressed",
+  "style_label_cn": "困境反转",
+  "style_explanation": "PB<1 + ROE 低 · 卡拉曼/邓普顿加权 ×1.5、估值/财务维度加权",
+  "style_diagnostics": {
+    "active_weight": 34.65,
+    "bullish_weight": 8.4,
+    "neutral_weight": 7.53,
+    "active_count": 37,
+    "bullish_count": 9,
+    "neutral_count": 13,
+    "bearish_count": 15,
+    "raw_consensus_old": 24.3,
+    "raw_fund_old": 58.5
+  },
+  "quant_signal": {
+    "evidence_status": "not_scanned"
+  },
+  "agent_reviewed": true,
+  "panel_insights": "37 位活跃评委（游资 24 人、量化 4 人与江恩因港股或模型门槛弃权）中看多 9、中性 13、看空 15，分歧集中在一个问题上：现金能否抵消烧钱。逆向派冯柳 70、马克斯 64、邓普顿 66 抓住市值低于净现金 845 亿元；技术派米内尔维尼 10、欧奈尔 5、利弗莫尔 15 只看 Stage 4 与 -75.9% 回撤；巴菲特 28、段永平 32 拒绝 FCF 为负的生意。规则引擎给查马斯、罗伯逊、谢治宇、邓晓峰的 100 分全部基于 2025 年 ROE 26.3% 与 55% 毛利率，agent 下调 39-60 分，这一偏差本身说明快手的历史财务指标已经失效。",
+  "claude_narrative_stub": {
+    "_note": "以下字段已由 agent 覆盖",
+    "needs_rewrite": []
+  },
+  "debate": {
+    "bull": {
+      "investor_id": "burry",
+      "name": "迈克尔·伯利",
+      "group": "C"
+    },
+    "bear": {
+      "investor_id": "oneill",
+      "name": "欧奈尔",
+      "group": "B"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "bull_say": "冯柳：扣掉借款和可灵赎回负债还有 845 亿元净现金，约 HK$23.1/股，比现价高 15%，主业等于白送。",
+        "bear_say": "巴菲特：前三季 FCF 约 -102 亿元，全年资本开支指引 260 亿元；可利用资金增加靠的是可灵 198 亿元融资，经营本身在烧钱。"
+      },
+      {
+        "round": 2,
+        "bull_say": "马克斯：回撤 76.5%、RSI 6.5，29 家券商中位目标价 HK$29.99；悲观到这个程度，赔率站在买方这边。",
+        "bear_say": "蒂尔：字节系时长份额一年从 33.3% 升到 40.1%，快手 DAU 4.17 亿只增 0.3%、单 DAU 广告收入降 11.4%，这是份额输掉的结构性问题。"
+      },
+      {
+        "round": 3,
+        "bull_say": "木头姐：可灵 ARR 一个季度从 2.4 亿美元到 5 亿美元，增资轮估值约 1220 亿元，快手 66.68% 权益约 HK$951 亿，已经超过全公司市值。",
+        "bear_say": "芒格：可灵的钱带本金加 8% 单利回购权，约 15.8 亿元/年；再加上投票权 66.4% 在两位创始人手里，小股东拿不到现金。"
+      }
+    ],
+    "punchline": "市值 733 亿元比净现金少 111 亿元，现价 HK$20.02 只比“再烧 300 亿”的烧钱情景高 1.6%：市场已经把快手当成一只会漏的保险箱。"
+  },
+  "great_divide": {
+    "bull_avatar": "burry",
+    "bear_avatar": "oneill",
+    "bull_score": 80,
+    "bear_score": 5,
+    "bull_signal": "bullish",
+    "bear_signal": "bearish",
+    "punchline": "市值 733 亿元比净现金少 111 亿元，现价 HK$20.02 只比“再烧 300 亿”的烧钱情景高 1.6%：市场已经把快手当成一只会漏的保险箱。"
+  },
+  "risks": [
+    "现金消耗：2026 前三季 FCF 约 -102 亿元，全年资本开支指引 260 亿元；若 2027 年仍为 -100 亿元级别，每股净现金一年约少 HK$2.7。",
+    "份额流失：字节系时长份额 40.1%、视频号广告曝光 +50%，快手单 DAU 广告收入 48.3→42.8 元，Q4 管理层已预告继续承压。",
+    "可灵回购权：2027-07-30 前未完成境外重组、牌照与备案，或 2031-10-30 前未 IPO，投资人可要求按本金加 8% 单利回购，实缴约 198 亿元。",
+    "监管：团播整治与《微短剧发展管理办法》压制直播（Q3 -19%）与短剧广告；2026-02 已有 1.191 亿元罚款先例。",
+    "算力成本与供给：英伟达停止对华 H200 许可出货，国产卡涨价 20-50%，可灵若跟不上 Seedance 等竞品，期权价值会继续被下调（大和可灵 PS 15x→8x）。"
+  ],
+  "buy_zones": {
+    "value": {
+      "price": 18.5,
+      "rationale": "扣租赁后每股净现金 HK$19.8 再打约 7% 折扣，相当于主业与可灵零定价"
+    },
+    "growth": {
+      "price": 21.5,
+      "rationale": "2027E 经调整 EPS 1.84 元≈HK$2.15 × 10 倍（低于腾讯 11.5 倍）"
+    },
+    "technical": {
+      "price": 25.2,
+      "rationale": "收盘站回 MA20 25.19 且放量，Stage 4 才有转 Stage 1 的迹象"
+    },
+    "youzi": {
+      "price": 22.1,
+      "rationale": "港股无龙虎榜；以 11-20 跳空缺口下沿 22.1 回补作为短线确认位"
+    }
+  },
+  "friendly": {
+    "scenarios": {
+      "entry_price": 20.02,
+      "cases": [
+        {
+          "name": "最坏情况",
+          "probability": "10%",
+          "return": -28.6
+        },
+        {
+          "name": "偏差情况",
+          "probability": "25%",
+          "return": -1.6
+        },
+        {
+          "name": "合理情况",
+          "probability": "35%",
+          "return": 32.9
+        },
+        {
+          "name": "乐观情况",
+          "probability": "25%",
+          "return": 100.3
+        },
+        {
+          "name": "极致乐观",
+          "probability": "5%",
+          "return": 177.2
+        }
+      ],
+      "agent_note": "agent 按 DCF 情景改写：最坏=扣租赁每股净现金 19.8 再扣两年各 -100 亿元 FCF；偏差=烧钱情景；合理=熊市 DCF；乐观=基准 DCF；极致=牛市 DCF"
+    },
+    "exit_triggers": [
+      "收盘跌破 HK$17.6（较现价 -12%，低于扣租赁每股净现金 19.8 约 11%）→ 市场开始为现金减值定价，止损复核",
+      "2026 全年资本开支超过 260 亿元指引，或 2027 年指引不降 → 现金托底逻辑失效",
+      "单 DAU 季度广告收入连续两季低于 42.8 元 → 份额流失未止，下调基准 DCF",
+      "可灵 2027-07-30 前未完成境外重组、牌照与模型备案 → 约 198 亿元回购义务（加 8% 单利）可能触发",
+      "停止回购或取消末期股息 → 资本回报承诺失守"
+    ],
+    "similar_stocks": []
+  },
+  "fund_managers": [],
+  "dashboard": {
+    "core_conclusion": "快手科技 · 持有（左侧观察）。现价 HK$20.02 低于扣借款与可灵赎回负债后的每股净现金约 HK$23.1，基准 DCF 约 HK$40，但三季度收入 -11.1%、归母转亏、前三季 FCF 约 -102 亿元，现价只比“再烧 300 亿”情景高 1.6%。便宜来自资产负债表，主业仍在失血；HK$21.5 以下可用不超过目标仓位三分之一试仓，等 Q4 资本开支下调和单 DAU 广告收入止跌两项信号兑现再加仓。",
+    "data_perspective": {
+      "trend": "Stage 4 下跌",
+      "price": "HK$20.02",
+      "volume": "午间成交约 2686 万股 / HK$5.37 亿（腾讯行情 11:59）",
+      "chips": "非多头"
+    },
+    "intelligence": {
+      "news": "已采集 14 项催化剂事件",
+      "risks": [
+        "现金消耗：2026 前三季 FCF 约 -102 亿元，全年资本开支指引 260 亿元；若 2027 年仍为 -100 亿元级别，每股净现金一年约少 HK$2.7。",
+        "份额流失：字节系时长份额 40.1%、视频号广告曝光 +50%，快手单 DAU 广告收入 48.3→42.8 元，Q4 管理层已预告继续承压。",
+        "可灵回购权：2027-07-30 前未完成境外重组、牌照与备案，或 2031-10-30 前未 IPO，投资人可要求按本金加 8% 单利回购，实缴约 198 亿元。"
+      ],
+      "catalysts": [
+        "2026 年报（约 2027 年 3 月）：Q4 资本开支与 2027 指引",
+        "2027-07-30 可灵境外重组/牌照/备案期限",
+        "可灵香港 IPO 进度（据 Bloomberg 已选定投行）"
+      ]
+    },
+    "battle_plan": {
+      "entry": "HK$21.5 以下试仓（≤1/3）",
+      "position": "分批 · 信号兑现再加",
+      "stop": "HK$17.6",
+      "target": "HK$29.99（卖方中位数）"
+    }
+  },
+  "data_gaps": {
+    "coverage_pct": 78.0,
+    "total_gaps": 2,
+    "unresolved": 0,
+    "tasks": [
+      {
+        "dim": "10_valuation",
+        "field": "pe_quantile",
+        "label": "PE 5 年分位",
+        "severity": "optional",
+        "suggested_actions": [
+          "mx: '01024.HK PE 5年分位数'",
+          "ws: '01024.HK PE历史分位'"
+        ],
+        "status": "acknowledged",
+        "agent_note": "已尝试脚本与搜索，港股五年 PE 分位无免费稳定源；以隐含 EV 与同业 PE 替代"
+      },
+      {
+        "dim": "10_valuation",
+        "field": "pb_quantile",
+        "label": "PB 5 年分位",
+        "severity": "optional",
+        "suggested_actions": [
+          "mx: '01024.HK PB 5年分位数'",
+          "ws: '01024.HK PB历史分位'"
+        ],
+        "status": "acknowledged",
+        "agent_note": "同上，以 PB 0.91（市值 733 亿 / 归母净资产 808.7 亿）替代"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "time": "2026-11-26 11:59:59",
+ "source": "https://qt.gtimg.cn/q=r_hk01024",
+ "quote": {
+  "name": "快手-W",
+  "code": "01024",
+  "price": 20.0,
+  "prev_close": 19.52,
+  "chg_pct": 2.46,
+  "high": 20.42,
+  "low": 19.55,
+  "volume_shares": 26862931,
+  "amount_hkd": 536532618.16,
+  "mcap_hkd_yi": 860.105,
+  "total_shares": 4300525179,
+  "b_shares": 3641777025
+ },
+ "report_price": {
+  "price": 20.02,
+  "note": "报告统一采用 UZI 11:49 采集批次的 K 线最新价；实时报价接口同批另一时点为 20.06，午间收市 20.00"
+ },
+ "kline": {
+  "source": "akshare（UZI stage1）",
+  "year_high_close": 82.95,
+  "year_low_close": 19.52,
+  "ma5": 19.96,
+  "ma20": 25.19,
+  "ma60": 28.42,
+  "ma200": 42.42,
+  "rsi14": 6.5,
+  "ytd_return_pct": -68.5,
+  "gap_20261120": [
+   22.1,
+   23.0
+  ]
+ },
+ "fx": {
+  "value": 0.85582,
+  "basis": "中国外汇交易中心人民币汇率中间价 港元/人民币，2026-11-26 09:15",
+  "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json",
+  "market_rate_alt": {
+   "value": 0.85171,
+   "date": "2026-11-25",
+   "source": "Frankfurter（ECB 参考价推算）",
+   "url": "https://api.frankfurter.dev/v1/latest?from=HKD&symbols=CNY,USD"
+  },
+  "usd_cny_central_parity_20261126": 6.7096,
+  "cny_hkd": 1.1685
+ }
+}

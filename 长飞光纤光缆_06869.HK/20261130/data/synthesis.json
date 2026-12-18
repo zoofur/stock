@@ -1,0 +1,426 @@
+{
+  "ticker": "06869.HK",
+  "name": "长飞光纤光缆",
+  "overall_score": 52.6,
+  "verdict_label": "观望偏空 · 2 派看空",
+  "verdict_detail": "基本面 60.6 · 共识 40.5",
+  "fundamental_score": 60.6,
+  "panel_consensus": 40.5,
+  "consensus_valid": true,
+  "school_lock": null,
+  "school_scores": {
+    "A": {
+      "group": "A",
+      "label": "经典价值派",
+      "desc": "巴菲特 / 格雷厄姆 / 费雪 / 芒格 一脉",
+      "n_members": 6,
+      "n_active": 6,
+      "short_excluded": 0,
+      "consensus": 23.3,
+      "avg_score": 34.5,
+      "vote_consensus": 20.0,
+      "score_mean": 34.5,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 2,
+      "bearish": 4,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "B": {
+      "group": "B",
+      "label": "成长派",
+      "desc": "彼得·林奇 / 欧奈尔 / 蒂尔 / 伍德 一脉",
+      "n_members": 9,
+      "n_active": 9,
+      "short_excluded": 0,
+      "consensus": 37.6,
+      "avg_score": 41.9,
+      "vote_consensus": 37.8,
+      "score_mean": 41.9,
+      "verdict": "谨慎",
+      "bullish": 1,
+      "neutral": 4,
+      "bearish": 4,
+      "skip": 0,
+      "dominant_signal": "neutral"
+    },
+    "C": {
+      "group": "C",
+      "label": "宏观派",
+      "desc": "索罗斯 / 达利欧 / 马克斯 一脉",
+      "n_members": 5,
+      "n_active": 5,
+      "short_excluded": 2,
+      "consensus": 58.9,
+      "avg_score": 53.0,
+      "vote_consensus": 64.0,
+      "score_mean": 53.0,
+      "verdict": "关注",
+      "bullish": 2,
+      "neutral": 2,
+      "bearish": 1,
+      "skip": 0,
+      "dominant_signal": "bullish"
+    },
+    "D": {
+      "group": "D",
+      "label": "技术派",
+      "desc": "利弗莫尔 / Minervini / 达瓦斯 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 5.0,
+      "avg_score": 23.7,
+      "vote_consensus": 0.0,
+      "score_mean": 23.7,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 3,
+      "skip": 1,
+      "dominant_signal": "bearish"
+    },
+    "E": {
+      "group": "E",
+      "label": "中式价投",
+      "desc": "段永平 / 张坤 / 朱少醒 / 冯柳 一脉",
+      "n_members": 7,
+      "n_active": 7,
+      "short_excluded": 0,
+      "consensus": 47.8,
+      "avg_score": 48.1,
+      "vote_consensus": 48.6,
+      "score_mean": 48.1,
+      "verdict": "谨慎",
+      "bullish": 1,
+      "neutral": 4,
+      "bearish": 2,
+      "skip": 0,
+      "dominant_signal": "neutral"
+    },
+    "F": {
+      "group": "F",
+      "label": "A 股游资",
+      "desc": "龙虎榜顶流 23 位·章盟主/孙哥/赵老哥为代表",
+      "n_members": 24,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 24,
+      "dominant_signal": "skip"
+    },
+    "G": {
+      "group": "G",
+      "label": "量化派",
+      "desc": "Simons / Thorp / Shaw 一脉",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "H": {
+      "group": "H",
+      "label": "科技领袖派",
+      "desc": "黄仁勋 / 马斯克 / Altman / Saylor 一脉",
+      "n_members": 4,
+      "n_active": 4,
+      "short_excluded": 0,
+      "consensus": 58.5,
+      "avg_score": 52.0,
+      "vote_consensus": 65.0,
+      "score_mean": 52.0,
+      "verdict": "关注",
+      "bullish": 2,
+      "neutral": 1,
+      "bearish": 1,
+      "skip": 0,
+      "dominant_signal": "bullish"
+    },
+    "I": {
+      "group": "I",
+      "label": "AI 卡位/瓶颈猎手",
+      "desc": "Serenity · AI 供应链卡脖子/瓶颈点",
+      "n_members": 1,
+      "n_active": 1,
+      "short_excluded": 0,
+      "consensus": 59.6,
+      "avg_score": 56.0,
+      "vote_consensus": 60.0,
+      "score_mean": 56.0,
+      "verdict": "关注",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 0,
+      "skip": 0,
+      "dominant_signal": "neutral"
+    }
+  },
+  "short_consensus": {
+    "total": 2,
+    "active": 2,
+    "skip": 0,
+    "short_candidates": 1,
+    "no_short_thesis": 1,
+    "avg_score": 40.5,
+    "top_short_candidates": [
+      {
+        "id": "chanos",
+        "name": "吉姆·查诺斯",
+        "score": 36,
+        "headline": "毛利率从24.5%到57.4%，供给+110%在路上，典型峰值利润陷阱"
+      },
+      {
+        "id": "burry",
+        "name": "迈克尔·伯利",
+        "score": 45,
+        "headline": "现价要求稳态净利54亿、为旧高点13亿的约4倍，但已跌70%"
+      }
+    ]
+  },
+  "dim_commentary": {
+    "0_basic": "长飞光纤光缆是 A+H 两地上市的光纤预制棒、光纤、光缆龙头，总股本 8.279 亿股（H 4.216 亿 + A 4.063 亿）。脚本原市值 281.4 亿港元口径不明，已按 HK$85.80 × 全股本改为约 HK$710 亿（¥608 亿），PE-TTM 9.40x、PB 3.26x（来源：HKEX 11 月股份月报表与三季报）。",
+    "1_financials": "2026 前三季度营收 191.2 亿（+86.1%）、归母净利 61.3 亿（+1,204.6%），Q3 单季 32.0 亿、毛利率约 57.4%；2020–2025 年 ROE 仅 5.9–12.1%。利润在三个季度里从“平庸制造业”跳到“前周期高点的 2.5 倍/季”，FCF 32 亿只有净利的 52%，涨价周期的营运资本占用明显（https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001842.pdf）。",
+    "2_kline": "H 股 85.8 刚站上 MA20 84.4，但 MA60 131.8、MA200 165.9 远在上方，距 52 周收盘高点 287.6 仍 −70%。脚本判为 Stage 1 底部；agent 认为两日 +25% 仍是下跌后的反抽，MACD 零轴下收敛、KDJ J 值 100.5 超买、5/20 日量比 0.92，尚未形成 Stage 2。",
+    "3_macro": "海外四大云厂商 2026 capex 指引 7,200–7,450 亿美元（约 +77%），已兑现为前三季度 61.3 亿净利，压过中国 11 月 PMI 49.4 与中国移动 capex −9.5% 的拖累。负面在估值端：美联储 9 月加息至 3.75–4.00%，H 股折现率高于 A 股；人民币升值使 H1 汇兑损失 1.125 亿（见 qualitative_deep_dive.3_macro 证据 URL）。",
+    "4_peers": "港股同业表只拿到全市场排名（PE-TTM 第 15、营收增速第 2），无法形成同业 PE 中位数。可比参照只有自身 A 股：同一家公司 A 股 PE-TTM 约 31x、H 股 9.4x，AH 溢价 231%，这比任何同业表都更能说明 H 股折价来自市场结构而非公司差异。",
+    "5_chain": "2026H1 光传输产品分部收入 61.26 亿（+59.2%）、毛利率 63.11%；光互联组件 22.38 亿（+55.0%）、毛利率 48.97%。上游为四氯化硅/锗/高纯石英/氦气，预制棒自产；下游从运营商集采转向海外云厂商，海外收入占比 42.3%（半年报 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900486.pdf）。",
+    "6_research": "Longbridge 聚合 13 家一致目标价 HK$199.6（区间 123–295），6 买入/4 跑赢/2 持有；但野村 266、高盛 290（中性）、大摩 230 均出具于股价 HK$200+ 的 4–6 月。三季报后未查到单家下调的可核实来源，一致目标价滞后于股价 −70% 的下跌，参考价值低。",
+    "7_industry": "CRU G.652.D 指数 78.6→263.0、中国移动集采均价 +115%，数据中心光纤需求 2026 年 +69%；同时亨通、烽火等公告新增预制棒约 14,700 吨（约现有产能 110%），2027H2–2028 集中投放。行业处在价格周期顶部区域，拐点约 12–18 个月（见 qualitative_deep_dive.7_industry 证据 URL）。",
+    "8_materials": "原材料占营业成本 69.4%（2026H1，2025 年 75.2%），绝对额同比下降 7.7%；毛利率从 30.7% 升到 55.3% 主要靠涨价。全部原材料 +10% 只压毛利率约 3.1pp，锗价 12 个月 +92%、氦气上涨不足以扭转利润，风险在纤价而非成本（见 qualitative_deep_dive.8_materials 证据 URL）。",
+    "9_futures": "无直接关联期货。铜与股价 2026 年周相关约 0.3，属风险偏好共振而非成本传导；衍生品资产负债为空，套保敞口很小。实际财务波动来自外汇：人民币升值 5% 约减利 1.39 亿，前三季度公允价值收益 2.14 亿计入非经常（见 qualitative_deep_dive.9_futures 证据 URL）。",
+    "10_valuation": "H 股 PE-TTM 9.40x、2026E 6.9x、PB 3.26x，看似便宜。反推：贴现率 11%、按基准 2027/2028 年净利 85/55 亿，现价需要 2029 年起稳态净利约 54 亿，是 2023 年前周期高点 13 亿的约 4 倍。港股 PE/PB 五年分位未取得。",
+    "11_governance": "第一、二大股东为中国华信邮电 21.72%、长江通信 14.30%（国资背景），无股权质押记录。高新技术企业 15% 税率资质 2026-11-14 到期、续期未公告，若失败估算影响净利约 6 亿/年；募资用途延期至 2027-12（10-30 公告）。",
+    "12_capital_flow": "沪深港通南向均可买；2026-12-07 纳入恒生科技指数，11-27/11-30 两日 H 股约 +25%，被动买盘规模无可核实数据。东财港股资金流未取得，短期催化已部分兑现，生效日前后有交易性回吐风险。",
+    "13_policy": "工信部信息通信“十五五”规划提出 2030 年信息基建累计投资 3.8 万亿、智能算力 9,800 EFLOPS，利好掌握 G.654.E 与空芯光纤的龙头。海外端欧盟复审期间维持 39.4–88% 反倾销税、印度对中国及印尼光纤均征税，长飞靠 7 国 9 基地本地化规避大部分（印度除外）（见 qualitative_deep_dive.13_policy 证据 URL）。",
+    "14_moat": "护城河在工艺与认证：同时掌握 PCVD 与 VAD+OVD 预制棒工艺，G.654.E 累计 800 万芯公里、空芯光纤交付 >10,000 芯公里，保偏光纤进入 CPO 供应链。但中国移动集采中四大厂份额 60%→38.8%，普通光纤的定价权在扩产后会被稀释；护城河集中在 AI 新型光纤，而非全部收入。",
+    "15_events": "三季报 Q3 归母 32.0 亿（+1,741.5%）确认盈利峰值；H 股却从 9-25 的 HK$186.5 跌到 11-25 的 67.45（−63.8%），驱动是行业扩产与美国拟禁中国光收发器。持有长芯博创 19%，权益约 68 亿元，约占 H 口径市值 11%（见 qualitative_deep_dive.15_events 证据 URL）。",
+    "16_lhb": "港股无龙虎榜，A 股游资 24 人按规则弃权。A 股 601869 今日涨停 243.58，短线资金主战场在 A 股而非 H 股。",
+    "17_sentiment": "雪球热度 100，脚本情绪标签“悲观”（正面 0%），与 −70% 回撤后的讨论氛围一致；热榜未命中。情绪处于冷区而价格刚反弹，这与恒生科技纳入的短期买盘方向相反，需要等情绪修复确认。",
+    "18_trap": "8 项杀猪盘信号命中 0/8，评级安全。A+H 大市值国资背景公司，未发现荐股群推广痕迹。",
+    "19_contests": "雪球实盘接口需登录，未取得组合数据；港股大盘股该维度不参与结论。"
+  },
+  "institutional_modeling": {
+    "dcf_intrinsic": 60.38,
+    "dcf_safety_margin_pct": -29.6,
+    "dcf_verdict": "🟠 略微高估",
+    "lbo_irr_pct": 21.7,
+    "lbo_verdict": "⚪ 不适用 · 国资控股的 A+H 公司无法杠杆收购，且入场 EBITDA 13.57 亿取自 2025 年，已过时",
+    "comps_verdict": "⚪ 同行样本不足 · 无法对标",
+    "initiating_rating": "持有 (Hold)",
+    "target_price": 77.5,
+    "upside_pct": -9.7,
+    "ic_recommendation": "⚪ 持有 (HOLD)",
+    "bcg_position": "未评估",
+    "industry_attractiveness": 45.0
+  },
+  "detected_style": "balanced",
+  "style_label_cn": "中性兜底",
+  "style_explanation": "无明显风格倾向 · 全派系等权",
+  "style_diagnostics": {
+    "active_weight": 37.0,
+    "bullish_weight": 6.0,
+    "neutral_weight": 9.0,
+    "active_count": 37,
+    "bullish_count": 6,
+    "neutral_count": 15,
+    "bearish_count": 16,
+    "raw_consensus_old": 16.2,
+    "raw_fund_old": 60.6
+  },
+  "quant_signal": {
+    "count": 0,
+    "quant_funds": [],
+    "active_funds_total": 0,
+    "quant_funds_total": 0,
+    "is_quant_factor_style": null,
+    "evidence_status": "not_applicable",
+    "verified_funds_total": 0,
+    "unavailable_funds_total": 0,
+    "report_periods": [],
+    "counts_by_period": {},
+    "unavailable_reasons": {},
+    "publication_date_verified": false,
+    "scope": "scanned_funds_only"
+  },
+  "agent_reviewed": true,
+  "panel_insights": "35 位做多评委（游资 24 人、量化 4 人、江恩弃权）中 6 人看多、14 人中性、15 人看空；另 2 位做空研究员里，查诺斯列为做空候选（36 分），伯利认为无明确做空逻辑（45 分）。分歧按方法划线：经典价值派与技术派几乎一致看空，理由是 ROE 2020–2025 年仅 5.9–12.1%、股价仍在 MA200 下方且距高点 −70%；看多的是罗伯逊、冯柳（68）、黄仁勋（66）、奥特曼、木头姐与德鲁肯米勒，他们押 AI 数据中心光纤 +69% 的结构变化与 H 股 6.9 倍的赔率。与规则引擎相比，Serenity（0→56）与黄仁勋（0→66）的分歧超过 30 分，原因是规则引擎读的是 2025 年旧财报。没有人质疑需求，争论集中在 2028 年之后的利润还能剩多少。",
+  "claude_narrative_stub": {
+    "_note": "以下字段已由 agent 覆盖",
+    "needs_rewrite": []
+  },
+  "debate": {
+    "bull": {
+      "investor_id": "robertson",
+      "name": "罗伯逊",
+      "group": "C"
+    },
+    "bear": {
+      "investor_id": "minervini",
+      "name": "米内尔维尼",
+      "group": "D"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "bull_say": "冯柳：H 股距高点 −70%、2026E 只有 6.9 倍，同一家公司 A 股 23 倍，AH 溢价 231%，赔率已经站在我这边。",
+        "bear_say": "芒格：2020–2025 年 ROE 从没超过 12.1%，三个季度变成 36.65%，这是价格给的，不是生意给的。"
+      },
+      {
+        "round": 2,
+        "bull_say": "罗伯逊：预制棒、光纤、光缆一体化，ROE 前三季度 36.65%，数据中心光纤 2025–2030 年 CAGR 20.7%，行业最强者在下行期最后一个被挤出。",
+        "bear_say": "米内尔维尼：MA200 在 165.9，现价 85.8，距高点 −70%，Stage 4 的反抽不是 Stage 2，我不碰。"
+      },
+      {
+        "round": 3,
+        "bull_say": "黄仁勋：海外云厂商 capex +77%，保偏光纤进 CPO、空芯光纤交付超 1 万芯公里，算力越扩，光的连接需求越不是周期品。",
+        "bear_say": "查诺斯：毛利率 24.5%→57.4%，同时行业公告的新增预制棒产能约 110% 在 2027H2–2028 落地，这是教科书式的峰值利润。"
+      }
+    ],
+    "punchline": "H 股 6.9 倍 2026E 看似白菜价，但反推现价要 2029 年后年赚 54 亿，等于前周期高点的 4 倍。"
+  },
+  "great_divide": {
+    "bull_avatar": "robertson",
+    "bear_avatar": "minervini",
+    "bull_score": 68,
+    "bear_score": 15,
+    "bull_signal": "bullish",
+    "bear_signal": "bearish",
+    "punchline": "H 股 6.9 倍 2026E 看似白菜价，但反推现价要 2029 年后年赚 54 亿，等于前周期高点的 4 倍。"
+  },
+  "risks": [
+    "纤价拐点：亨通、烽火等公告新增预制棒约 14,700 吨（约现有产能 110%），2027H2–2028 投放；若 2028 年纤价回落一半，光传输分部毛利率可能从 63% 回到 30–40%。",
+    "运营商份额流失：中国移动 2026/27 集采四大厂份额 60%→38.8%，总量 −30%，国内运营商收入难增长。",
+    "美国 FCC 拟禁中国新型号光收发器：直接影响长芯博创（长飞持股 19%，权益约 68 亿元），若其股价回撤 30%，长飞权益约 −20 亿元。",
+    "税率：母公司高新技术企业资质 2026-11-14 到期未公告续期，失败则税率 15%→25%，估算影响净利约 6 亿/年。",
+    "汇率与贸易：海外收入占比 42.3%，H1 汇兑损失 1.125 亿；欧盟反倾销复审维持 39.4–88% 税率，印度对印尼工厂产品同样征税。"
+  ],
+  "buy_zones": {
+    "value": {
+      "price": 57.5,
+      "rationale": "基准情景 HK$67.7 × 0.85，留 15% 安全边际"
+    },
+    "growth": {
+      "price": 72.0,
+      "rationale": "基准 2027E 净利 85 亿 → EPS 约 HK$12.0 × 6 倍周期峰值 PE"
+    },
+    "technical": {
+      "price": 84.4,
+      "rationale": "MA20 84.4 回踩不破且放量，才算反抽延续；跌破则看 11-25 低点 67.45"
+    },
+    "youzi": {
+      "price": 79.0,
+      "rationale": "港股无龙虎榜；以 11-30 跳空缺口上沿 78.95 回补确认作短线位"
+    }
+  },
+  "friendly": {
+    "scenarios": {
+      "entry_price": 85.8,
+      "cases": [
+        {
+          "name": "熊市情景",
+          "probability": "25%",
+          "return": -67.0,
+          "note": "2027–2030 净利 65/25/15/15 亿，终值 10x，HK$28.3"
+        },
+        {
+          "name": "基准情景",
+          "probability": "50%",
+          "return": -21.1,
+          "note": "85/55/40/40 亿，终值 12x，HK$67.7"
+        },
+        {
+          "name": "牛市情景",
+          "probability": "25%",
+          "return": 70.5,
+          "note": "110/100/90/90 亿，终值 13x，HK$146.3"
+        }
+      ]
+    },
+    "exit_triggers": [
+      "CRU 月度 G.652.D 价格连续两个月环比下跌 → 下修至熊情景（HK$28）",
+      "收盘跌破 11-25 低点 HK$67.45 → 反抽失败，减仓",
+      "2026 年度业绩预告净利低于 80 亿（隐含 Q4 < 19 亿）→ 峰值提前",
+      "高新技术企业资质未续期 → 下调净利约 6 亿/年",
+      "云厂商 2027 capex 指引同比转负 → 需求逻辑失效"
+    ],
+    "similar_stocks": [],
+    "agent_note": "情景由 agent 按 11% 贴现率与利润现金转化 80% 计算，替代脚本 5 档情景（原最坏 −243.8% 超出 −100% 下限，已作废）"
+  },
+  "fund_managers": [],
+  "dashboard": {
+    "core_conclusion": "长飞光纤光缆 · 持有（不追高）。现价 HK$85.80 对应 2026E 6.9 倍，但这是周期峰值盈利：Q3 毛利率 57.4%、单季净利 32.0 亿，而行业新增预制棒产能约 110% 将在 2027H2–2028 投放。按 11% 贴现率，熊/基准/牛情景每股 HK$28/68/146，概率加权约 HK$77.5，比现价低约 10%；现价要求 2029 年后稳态净利约 54 亿（前高 13 亿的 4 倍）。H 股比 A 股便宜 231%，持有 H 股的理由强于持有 A 股，但新仓等 HK$68 以下或纤价拐点明确后再加。",
+    "data_perspective": {
+      "trend": "Stage 1 底部",
+      "price": "¥85.8",
+      "volume": "—",
+      "chips": "非多头"
+    },
+    "intelligence": {
+      "news": "已采集 6 项催化剂事件",
+      "risks": [
+        "纤价拐点：亨通、烽火等公告新增预制棒约 14,700 吨（约现有产能 110%），2027H2–2028 投放；若 2028 年纤价回落一半，光传输分部毛利率可能从 63% 回到 30–40%。",
+        "运营商份额流失：中国移动 2026/27 集采四大厂份额 60%→38.8%，总量 −30%，国内运营商收入难增长。",
+        "美国 FCC 拟禁中国新型号光收发器：直接影响长芯博创（长飞持股 19%，权益约 68 亿元），若其股价回撤 30%，长飞权益约 −20 亿元。"
+      ],
+      "catalysts": [
+        "纳入恒生科技指数生效（12-04 收市后调仓）",
+        "中国电信 2026–2027 室外光缆集采定标",
+        "美国 FCC/商务部对中国光收发器禁令决定（影响长芯博创）"
+      ]
+    },
+    "battle_plan": {
+      "entry": "¥78.94",
+      "position": "分批建仓 · 勿满仓",
+      "stop": "¥72.93",
+      "target": "¥107.25"
+    }
+  },
+  "data_gaps": {
+    "coverage_pct": 89.0,
+    "total_gaps": 2,
+    "unresolved": 0,
+    "tasks": [
+      {
+        "dim": "10_valuation",
+        "field": "pe_quantile",
+        "label": "PE 5 年分位",
+        "severity": "optional",
+        "suggested_actions": [
+          "mx: '06869.HK PE 5年分位数'",
+          "ws: '06869.HK PE历史分位'"
+        ],
+        "status": "acknowledged",
+        "agent_note": "港股五年 PE 分位无免费稳定源；以 AH 比价与情景估值替代"
+      },
+      {
+        "dim": "10_valuation",
+        "field": "pb_quantile",
+        "label": "PB 5 年分位",
+        "severity": "optional",
+        "suggested_actions": [
+          "mx: '06869.HK PB 5年分位数'",
+          "ws: '06869.HK PB历史分位'"
+        ],
+        "status": "acknowledged",
+        "agent_note": "同上；PB 3.26x 按 9-30 归母权益 186.7 亿计算"
+      }
+    ]
+  }
+}

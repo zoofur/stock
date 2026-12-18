@@ -1,0 +1,44 @@
+{
+ "ticker": "06869.HK",
+ "name": "长飞光纤光缆",
+ "analysis_date": "2026-11-30",
+ "timezone": "Asia/Shanghai",
+ "quote_price": 85.8,
+ "source_snapshot_time": "2026-11-30 11:41（UZI 采集）；午间收市 86.20（11:59:59）",
+ "raw_fetched_at": "2026-11-30T11:41:21",
+ "overall_score": 52.6,
+ "verdict": "观望偏空 · 2 派看空",
+ "agent_rating": "持有（不追高）",
+ "panel": {
+  "long_active": 35,
+  "bullish": 6,
+  "neutral": 14,
+  "bearish": 15,
+  "skip": 29,
+  "short_active": 2,
+  "note": "66 套方法为模拟，非真人观点；游资 24 人、量化 4 人与江恩弃权"
+ },
+ "mechanical_review": {
+  "critical": 0,
+  "warning": 0,
+  "passed": true
+ },
+ "agent_corrections": [
+  "0_basic 名称由空补为长飞光纤光缆；市值由 281.4 亿（口径不明）改为 HK$710.3 亿（全股本 8.279 亿股 × HK$85.80）；PE-TTM 8.58→9.40、PB 2.97→3.26",
+  "1_financials 最新期改为 2026 前三季度（ROE 36.7%、净利率 32.0%、毛利率 55.3%），年度序列仍为 2020–2025",
+  "DCF 由 ¥27.51（2025 年 FCF 6.51 亿，未换算港元）改为 agent 重跑 HK$60.38；另给熊/基准/牛情景 HK$28.3/67.7/146.3",
+  "LBO 21.7% IRR 作废；首次覆盖由减持/TP 27.51 改为持有/HK$77.5；IC Memo 由回避改为持有",
+  "财报解读由 2025 年报改为 2026 三季报；催化剂日历替换为 6 项前瞻事件；通俗情景表改用 agent 情景，删去 −243.8% 最坏回报",
+  "5_chain、6_research、7/8/9/13/14 维度补入半年报、卖方与六维定性研究内容",
+  "HTML 去除外部字体与二维码远程图片"
+ ],
+ "files": [
+  "data/raw_data.json",
+  "data/dimensions.json",
+  "data/panel.json",
+  "data/agent_analysis.json",
+  "data/synthesis.json",
+  "data/valuation_scenarios.json",
+  "data/market_snapshot.json"
+ ]
+}

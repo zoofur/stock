@@ -1,0 +1,3051 @@
+{
+  "ticker": "01024.HK",
+  "market": "H",
+  "fetched_at": "2026-11-26T11:49:10",
+  "_profile_depth": "medium",
+  "dimensions": {
+    "0_basic": {
+      "ticker": "01024.HK",
+      "market": "H",
+      "data": {
+        "code": "01024.HK",
+        "industry": "媒体及娱乐",
+        "incorporation_country": "Cayman Islands 开曼群岛（英属）",
+        "incorporation_date": "2014-02-11",
+        "employees": "24202",
+        "auditor": "罗兵咸永道会计师事务所",
+        "year_end": "12-31",
+        "intro": "    快手科技是全球领先的内容社区和社交平台。本公司相信每个人都是独特的个体,每个人都各有所长,各有所需。本公司相信交流和互动可以创造价值。本公司持续改进生产工具和服务,让人们更便捷地记录和分享生活、呈现和发挥所长;本公司也提供更好的发现机制,让人们更高效地找到喜欢的创作者,以及他们创造的内容、商品和服务。本公司希望和所有价值创造者一起努力,为人们提供更丰富的选择。根据艾瑞谘询,截至2020年6月30日止六个月,全球范围内,本公司是以虚拟礼物打赏流水及直播平均月付费用户计最大的直播平台;以平均日活跃用户数计第二大的短视频平台;以及以商品交易总额计第二大的直播电商平台。",
+        "isin": "KYG532631028",
+        "lot_size": "100",
+        "issue_price": "115",
+        "is_south_bound_sh": true,
+        "is_south_bound_sz": true,
+        "pe_ttm": 7.07,
+        "pb": 0.89,
+        "market_cap_raw": 85698613000.0,
+        "market_cap": "857.0亿",
+        "_ranks": {
+          "code5": "01024",
+          "valuation": {
+            "pe_ttm": 7.069210124962,
+            "pe_ttm_rank": 19,
+            "pb_mrq": 0.891084855848,
+            "pb_mrq_rank": 58,
+            "ps_ttm": 0.516578390495,
+            "ps_ttm_rank": 42,
+            "pcf_ttm": 4.039705472707,
+            "pcf_ttm_rank": 21
+          },
+          "growth": {
+            "eps_yoy": -62.300319488818,
+            "eps_yoy_rank": 6,
+            "revenue_yoy": -2.291489031858,
+            "revenue_yoy_rank": 5
+          },
+          "scale": {
+            "market_cap": 60807525956.5759,
+            "market_cap_rank": 3,
+            "revenue": 100843000000.0,
+            "revenue_rank": 1,
+            "net_profit": 5088000000.0,
+            "net_profit_rank": 5
+          }
+        },
+        "_fallback_snap": "hk_combined(xq+em_profile+em_valuation)+tencent_qt",
+        "_em_spot_err": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。",
+        "price": 20.02,
+        "change_pct": 2.56,
+        "open": 19.96,
+        "prev_close": 19.52,
+        "high": 20.42,
+        "low": 19.55,
+        "name": "快手科技",
+        "price_snapshot_raw": 20.06,
+        "full_name": "快手科技（快手-W）",
+        "total_shares_yi": 42.8065,
+        "main_business": "短视频与直播社区；收入来自线上营销（广告）、直播打赏、其他服务（电商、可灵 AI、游戏等）",
+        "_agent_fix": "name 缺失补为快手科技；现价统一为同批 K 线最新价 20.02（实时报价接口另一时点为 20.06）；市值按 A+B 类总股本 42.81 亿股重算（脚本原值 608.1 亿仅含 B 类）。来源：港交所 2026-11-24 翌日披露报表"
+      },
+      "source": "akshare:H",
+      "fallback": false
+    },
+    "7_industry": {
+      "ticker": "01024.HK",
+      "data": {
+        "_disabled": "mini_racer skipped (env / sentinel)",
+        "growth": "快手线上营销 Q3 -11.1%，同季腾讯营销服务 +19%",
+        "tam": "内容电商 DAU：抖音 7.17 亿、快手 1.94 亿、小红书 1.20 亿（2026-10）",
+        "lifecycle": "成熟期 · 份额竞争",
+        "competition": "字节系占 Top50 App 时长 40.1%（一年前 33.3%）；视频号广告曝光 +50%",
+        "_agent_fix": "脚本自动兜底失败或抓到无关内容，agent 依据 QuestMobile / 腾讯与快手 Q3 业绩会 重写"
+      },
+      "source": "fetch_industry (skipped)+autofill_failed",
+      "fallback": false
+    },
+    "4_peers": {
+      "ticker": "01024.HK",
+      "data": {
+        "industry": "媒体及娱乐",
+        "self": {
+          "code": "01024.HK",
+          "industry": "媒体及娱乐",
+          "incorporation_country": "Cayman Islands 开曼群岛（英属）",
+          "incorporation_date": "2014-02-11",
+          "employees": "24202",
+          "auditor": "罗兵咸永道会计师事务所",
+          "year_end": "12-31",
+          "intro": "    快手科技是全球领先的内容社区和社交平台。本公司相信每个人都是独特的个体,每个人都各有所长,各有所需。本公司相信交流和互动可以创造价值。本公司持续改进生产工具和服务,让人们更便捷地记录和分享生活、呈现和发挥所长;本公司也提供更好的发现机制,让人们更高效地找到喜欢的创作者,以及他们创造的内容、商品和服务。本公司希望和所有价值创造者一起努力,为人们提供更丰富的选择。根据艾瑞谘询,截至2020年6月30日止六个月,全球范围内,本公司是以虚拟礼物打赏流水及直播平均月付费用户计最大的直播平台;以平均日活跃用户数计第二大的短视频平台;以及以商品交易总额计第二大的直播电商平台。",
+          "isin": "KYG532631028",
+          "lot_size": "100",
+          "issue_price": "115",
+          "is_south_bound_sh": true,
+          "is_south_bound_sz": true,
+          "pe_ttm": 7.069210124962,
+          "pb": 0.891084855848,
+          "market_cap_raw": 85698613000.0,
+          "market_cap": "857.0亿",
+          "_ranks": {
+            "code5": "01024",
+            "valuation": {
+              "pe_ttm": 7.069210124962,
+              "pe_ttm_rank": 19,
+              "pb_mrq": 0.891084855848,
+              "pb_mrq_rank": 58,
+              "ps_ttm": 0.516578390495,
+              "ps_ttm_rank": 42,
+              "pcf_ttm": 4.039705472707,
+              "pcf_ttm_rank": 21
+            },
+            "growth": {
+              "eps_yoy": -62.300319488818,
+              "eps_yoy_rank": 6,
+              "revenue_yoy": -2.291489031858,
+              "revenue_yoy_rank": 5
+            },
+            "scale": {
+              "market_cap": 60807525956.5759,
+              "market_cap_rank": 3,
+              "revenue": 100843000000.0,
+              "revenue_rank": 1,
+              "net_profit": 5088000000.0,
+              "net_profit_rank": 5
+            }
+          },
+          "_fallback_snap": "hk_combined(xq+em_profile+em_valuation)+tencent_qt",
+          "_em_spot_err": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。",
+          "price": 20.02,
+          "change_pct": 2.77,
+          "open": 19.96,
+          "prev_close": 19.52,
+          "high": 20.42,
+          "low": 19.55
+        },
+        "peer_table": [
+          {
+            "name": "01024.HK",
+            "code": "01024.HK",
+            "pe": "7.1",
+            "pb": "0.89",
+            "roe": "—",
+            "revenue_growth": "-2.3%",
+            "is_self": true
+          }
+        ],
+        "peer_comparison": [
+          {
+            "name": "PE-TTM 排名 (HK 全市场)",
+            "self": 19,
+            "peer": "—"
+          },
+          {
+            "name": "PB-MRQ 排名 (HK 全市场)",
+            "self": 58,
+            "peer": "—"
+          },
+          {
+            "name": "总市值排名 (HK 全市场)",
+            "self": 3,
+            "peer": "—"
+          },
+          {
+            "name": "营收 YoY 排名",
+            "self": 5,
+            "peer": "—"
+          }
+        ],
+        "rank": "HK 第 3 位（按总市值）",
+        "peers_top20_raw": [],
+        "_note": "HK peer LIST 需走 AASTOCKS Playwright 或问财；本字段提供 rank-in-universe 作替代",
+        "global_peer_comparison": {
+          "conclusion_status": "insufficient_target_profile",
+          "peer_count": 0
+        }
+      },
+      "source": "akshare:hk_valuation_comparison_em + scale_comparison_em + growth_comparison_em",
+      "fallback": false
+    },
+    "5_chain": {
+      "ticker": "01024.HK",
+      "data": {
+        "main_business_breakdown": [],
+        "main_business_raw": [],
+        "ths_zyjs": {},
+        "products": "快手 App / 快手极速版、直播、快手电商、磁力引擎广告、可灵 AI 视频生成",
+        "upstream": "带宽与 IDC、AI 算力（GPU 采购与租赁）、主播/MCN 与短剧内容方（收入分成）",
+        "downstream": "广告主（电商商家、短剧/游戏/AI 应用投放方）、直播付费用户、电商买家、可灵订阅与 API 客户",
+        "client_concentration": "—",
+        "supplier_concentration": "—",
+        "_note": "上下游基于主营/产品/经营范围推断，精确数据需年报附注",
+        "_agent_fix": "据三季报及业绩会成本口径补写（营业成本含收入分成、带宽、服务器托管）"
+      },
+      "source": "akshare:stock_zygc_em + stock_zyjs_ths",
+      "fallback": false
+    },
+    "6_research": {
+      "ticker": "01024.HK",
+      "data": {
+        "report_count": 6,
+        "consensus_tp_hkd": 33.48,
+        "median_tp_hkd": 29.99,
+        "rating_mix": "强买 10 / 买 2 / 持有 14 / 卖 0 / 强卖 3",
+        "post_q3": [
+          {
+            "broker": "大和",
+            "rating": "持有",
+            "tp_hkd": 20,
+            "prev": 37,
+            "date": "2026-11-23/24",
+            "url": "https://news.futunn.com/en/post/1005417383/major-brokerage-daiwa-cuts-kuaishou-01024-hk-target-price-to"
+          },
+          {
+            "broker": "招银国际",
+            "rating": "买入",
+            "tp_hkd": 32.8,
+            "prev": 63.8,
+            "date": "2026-11-23",
+            "url": "https://news.futunn.com/en/post/1005315553/major-brokerage-cmb-international-kuaishou-01024-hk-core-commercial-business"
+          },
+          {
+            "broker": "Jefferies",
+            "rating": "买入",
+            "tp_hkd": 48,
+            "prev": null,
+            "date": "2026-11-24",
+            "url": "https://stockanalysis.com/quote/hkg/1024/forecast/"
+          },
+          {
+            "broker": "野村",
+            "rating": "持有",
+            "tp_hkd": 23,
+            "prev": null,
+            "date": "2026-11-24",
+            "url": "https://stockanalysis.com/quote/hkg/1024/forecast/"
+          },
+          {
+            "broker": "广发证券",
+            "rating": "买入",
+            "tp_hkd": 32.36,
+            "prev": 46.13,
+            "date": "2026-11-22",
+            "url": "https://stockanalysis.com/quote/hkg/1024/forecast/"
+          },
+          {
+            "broker": "高盛",
+            "rating": "持有",
+            "tp_hkd": 29,
+            "prev": 34,
+            "date": "2026-11-21",
+            "url": "https://stockanalysis.com/quote/hkg/1024/forecast/"
+          }
+        ],
+        "_agent_fix": "脚本未取得 HK 研报；agent 汇总 Q3 后目标价（stockanalysis / 富途）",
+        "upside": "+49.8%"
+      },
+      "source": "n/a",
+      "fallback": false
+    },
+    "1_financials": {
+      "ticker": "01024.HK",
+      "data": {
+        "financial_years": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "revenue_history": [
+          587.76,
+          810.82,
+          941.83,
+          1134.7,
+          1268.98,
+          1427.76
+        ],
+        "net_profit_history": [
+          -1166.35,
+          -780.74,
+          -136.9,
+          63.96,
+          153.35,
+          186.17
+        ],
+        "roe_history": [
+          108.11,
+          135.83,
+          -32.24,
+          14.39,
+          27.61,
+          26.3
+        ],
+        "gross_margin_history": [
+          40.52,
+          41.97,
+          44.73,
+          50.58,
+          54.6,
+          55.02
+        ],
+        "net_margin_history": [
+          -198.44,
+          -96.29,
+          -14.53,
+          5.64,
+          12.09,
+          13.04
+        ],
+        "roe": "26.3%",
+        "roic": "14.3%",
+        "net_margin": "13.0%",
+        "gross_margin": "55.0%",
+        "revenue_growth_yoy": 12.51,
+        "revenue_growth": "+12.5%",
+        "revenue_growth_period": "2025-12-31",
+        "revenue_growth_basis": "reported_yoy",
+        "revenue_growth_source": "akshare.stock_financial_hk_analysis_indicator_em:OPERATE_INCOME_YOY",
+        "profit_growth": "21.4%",
+        "financial_health": {
+          "debt_ratio": 51.6,
+          "current_ratio": 1.15,
+          "roic": 14.3,
+          "fcf_margin": null
+        },
+        "eps": 4.35,
+        "bps": 18.5,
+        "currency": "人民币"
+      },
+      "source": "akshare:stock_financial_hk_report_em",
+      "fallback": false,
+      "error": null
+    },
+    "11_governance": {
+      "ticker": "01024.HK",
+      "data": {
+        "pledge": [],
+        "insider_trades_1y": [],
+        "qualitative_search": [
+          "01024.HK 关联交易 违规 处罚",
+          "01024.HK 股权激励"
+        ]
+      },
+      "source": "akshare:stock_gpzy_pledge_ratio_em + stock_ggcg_em",
+      "fallback": false
+    },
+    "8_materials": {
+      "ticker": "01024.HK",
+      "data": {
+        "core_material": "AI 算力（GPU/服务器）、带宽、内容分成",
+        "price_trend": "国产 AI 卡报价 +20-50%；中国 B300 服务器约 700 万元，近翻倍",
+        "price_history_12m": [],
+        "materials_detail": [],
+        "cost_share": "Q3 营业成本率 51.8%（去年 45.3%）；折旧 19.46 亿元（+89%）",
+        "import_dep": "英伟达 11-17 停止对华 H200 许可出货",
+        "industry_resolved": "01024.HK",
+        "_agent_fix": "脚本自动兜底失败或抓到无关内容，agent 依据 三季报 / TrendForce / Reuters 重写"
+      },
+      "source": "akshare:futures_main_sina + INDUSTRY_MATERIALS mapping+autofill_failed",
+      "fallback": false
+    },
+    "10_valuation": {
+      "ticker": "01024.HK",
+      "data": {
+        "_valuation_source": "basic",
+        "pe": "7.07",
+        "pb": "0.89",
+        "pe_quantile": "—",
+        "pb_quantile": "—"
+      },
+      "source": "basic (mini_racer-safe)",
+      "fallback": false
+    },
+    "13_policy": {
+      "ticker": "01024.HK",
+      "data": {
+        "policy_dir": "内容监管趋严：团播整治、《微短剧发展管理办法》9-01 施行",
+        "subsidy": "无直接补贴",
+        "monitoring": "2026-02-06 北京网信办罚款 1.191 亿元（色情低俗直播）",
+        "anti_trust": "《互联网平台价格行为规则》施行；7 家平台被罚没 35.97 亿元，名单无快手",
+        "snippets": {
+          "policy_dir": [],
+          "subsidy": [],
+          "monitoring": [],
+          "anti_trust": []
+        },
+        "year": 2026,
+        "industry": "媒体及娱乐",
+        "cfachina_titles_count": 0,
+        "_agent_fix": "脚本自动兜底失败或抓到无关内容，agent 依据 Global Times / Bloomberg / 网信办通报 重写"
+      },
+      "source": "web_search:ddgs + keyword sentiment + cfachina (v2.13.7 · 期货监管)+autofill_failed",
+      "fallback": false
+    },
+    "12_capital_flow": {
+      "data": {
+        "_disabled": "mini_racer skipped (env / sentinel)"
+      },
+      "source": "fetch_capital_flow (skipped)",
+      "fallback": true,
+      "error": "mini_racer disabled · crashes V8 on macOS Py 3.12/3.13"
+    },
+    "16_lhb": {
+      "ticker": "01024.HK",
+      "data": {
+        "_note": "lhb only A-share",
+        "status": "not_applicable",
+        "verified": false,
+        "lhb_count_30d": null
+      },
+      "source": "skip",
+      "fallback": false
+    },
+    "18_trap": {
+      "ticker": "01024.HK",
+      "data": {
+        "trap_level": "🟢 安全",
+        "trap_score": 9,
+        "signals_hit": "0/8",
+        "signals_hit_count": 0,
+        "signals_hit_detail": [],
+        "recommendation": "数据正常，未发现明显推广痕迹。",
+        "evidence_count": 0,
+        "high_risk_kw": "未发现",
+        "snippets": {
+          "signal_1": [],
+          "signal_2": [],
+          "signal_3": [],
+          "signal_4": [],
+          "signal_5": [],
+          "signal_6": [],
+          "signal_7": [],
+          "signal_8": []
+        }
+      },
+      "source": "web_search:ddgs + 8-signal keyword scan",
+      "fallback": false
+    },
+    "19_contests": {
+      "ticker": "01024.HK",
+      "data": {
+        "xueqiu_cubes": [],
+        "xueqiu_meta": {
+          "http_status": 200,
+          "source": "http",
+          "login_required": true,
+          "hint": "set UZI_XQ_LOGIN=1 + run `python -m lib.xueqiu_browser login` (one-time)"
+        },
+        "tgb_mentions": [],
+        "ths_simu": [
+          {
+            "note": "ths simu endpoint requires login or blocked"
+          }
+        ],
+        "dpswang": [],
+        "summary": {
+          "xueqiu_cubes_total": 0,
+          "high_return_cubes": 0,
+          "s_tier_holders": 0,
+          "a_tier_holders": 0,
+          "b_tier_holders": 0,
+          "tgb_mentions_count": 0,
+          "ths_evidence_count": 0,
+          "xueqiu_login_required": true,
+          "xueqiu_source": "http"
+        },
+        "fallback_queries": [
+          "淘股吧 实盘 1024 持仓",
+          "挑战者杯 1024",
+          "雪球 实盘组合 1024 50%",
+          "全国期货实盘大赛 1024"
+        ],
+        "_note": "⚠️ XueQiu cubes 接口 2026 起需登录。当前未启用 Playwright 登录，0 cube 收录。如需启用：export UZI_XQ_LOGIN=1 然后 python -m lib.xueqiu_browser login 一次性登录。或 --skip-login-sources 接受跳过（其他维度不影响）。"
+      },
+      "source": "xueqiu + taoguba + 10jqka + dpswang",
+      "fallback": true
+    },
+    "15_events": {
+      "ticker": "01024.HK",
+      "data": {
+        "_issuer_identity_version": 2,
+        "event_timeline": [
+          "2026-11-24T18:56 · 翌日披露報表",
+          "2026-11-23T19:31 · 翌日披露報表",
+          "2026-11-20T18:51 · 翌日披露報表",
+          "2026-11-19T16:34 · 截至2026年9月30日止三個月及九個月的業績公告",
+          "2026-11-06T16:30 · 董事會會議召開日期",
+          "2026-11-05T16:35 · 截至二零二六年十月三十一日止之股份發行人的證券變動月報表",
+          "2026-10-30T19:48 · 有關認購及授予回購權的須予披露交易及關連交易之進一步更新及完成交割",
+          "2026-10-30T19:42 · 翌日披露報表",
+          "2026-10-19T18:03 · 授出受限制股份單位",
+          "2026-10-07T16:35 · 截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+          "2026-09-28T19:21 · 翌日披露報表",
+          "2026-09-25T19:54 · 翌日披露報表",
+          "2026-09-24T19:43 · 翌日披露報表",
+          "2026-09-23T19:33 · 翌日披露報表",
+          "2026-09-21T19:37 · 翌日披露報表",
+          "2026-09-18T19:46 · 翌日披露報表",
+          "2026-09-17T18:47 · 翌日披露報表",
+          "2026-09-16T20:26 · 翌日披露報表",
+          "2026-09-11T20:59 · 翌日披露報表",
+          "2026-09-10T18:57 · 翌日披露報表"
+        ],
+        "recent_notices": [
+          {
+            "date": "2026-11-24T18:56",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400937_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-23T19:31",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301403_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-20T18:51",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001230_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-19T16:34",
+            "title": "截至2026年9月30日止三個月及九個月的業績公告",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900311_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-06T16:30",
+            "title": "董事會會議召開日期",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600383_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-05T16:35",
+            "title": "截至二零二六年十月三十一日止之股份發行人的證券變動月報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110500825_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-30T19:48",
+            "title": "有關認購及授予回購權的須予披露交易及關連交易之進一步更新及完成交割",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002124_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-30T19:42",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002094_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-19T18:03",
+            "title": "授出受限制股份單位",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1019/2026101900002_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-07T16:35",
+            "title": "截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1007/2026100700815_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-28T19:21",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0928/2026092801588_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-25T19:54",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0925/2026092501064_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-24T19:43",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092401924_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-23T19:33",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092301390_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-21T19:37",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0921/2026092101408_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-18T19:46",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801423_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-17T18:47",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091701364_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-16T20:26",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0916/2026091601296_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-11T20:59",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101682_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-10T18:57",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091001344_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "01024",
+            "issuer_name": "快手－Ｗ 快手－ＷＲ",
+            "issuer_verified": true
+          }
+        ],
+        "recent_news": [],
+        "disclosures_count": 20,
+        "news_count": 0,
+        "catalyst": [],
+        "catalysts": [],
+        "warnings": [],
+        "_note": "仅包含公司归属已核验的公告及新闻；缺失公告不代表没有风险。"
+      },
+      "source": "hkexnews + company-matched web_search",
+      "fallback": false
+    },
+    "3_macro": {
+      "ticker": "01024.HK",
+      "data": {
+        "rate_cycle": "中性（2026 货币政策）",
+        "fx_trend": "中性（人民币走势）",
+        "geo_risk": "中性（地缘风险）",
+        "commodity": "中性（大宗周期）",
+        "industry_macro_impact": "中性",
+        "web_search_snippets": {
+          "rate_cycle": [],
+          "us_rate": [],
+          "fx_trend": [],
+          "geo_risk": [
+            {
+              "title": "2026年中美经贸关系前景：挑战中的稳定因素｜国际 - 今日头条",
+              "body": "May 6, 2026 · 2026年2月20日，美国最高法院裁定总统无权在缺少国会授权的情况下依据《国际紧急经济权力法》（IEEPA）单方面征收广泛关税，否决特朗普政府以“国家紧急状态”为由加征的所谓全球“对等关税”和“芬太尼关税”的合法性。",
+              "url": "https://www.toutiao.com/article/7636750492688826922/"
+            },
+            {
+              "title": "环球财经丨低开趋稳的2025与渐进重塑的2026：中美经贸关系年度回顾与...",
+              "body": "Mar 27, 2026 · 在这个意义上，2025年中美贸易战“低开趋稳”的过程既是中美贸易冲突的爆发和阶段缓和，更是中国对双边经贸基本关系的重塑，还意味着中美某种 ...",
+              "url": "https://news.qq.com/rain/a/20260327A068XT00"
+            },
+            {
+              "title": "2026年中美贸易争端大事记（持续更新中）-国际金融与经济研究中心",
+              "body": "2026年11月21日： 2026年11月18日至19日，亚太经合组织第三十三次领导人非正式会议在深圳举行。11月21日，APEC正式公布2026年领导人宣言《深圳展望：建设亚太共同体，促进共同繁荣》。宣言围绕贸易与投资、互联互通、创新和经济增长四个领域提出合作方向，强调增强供应链韧性、推进亚太自由贸易 ...",
+              "url": "https://cifer.pbcsf.tsinghua.edu.cn/info/1161/3631.htm"
+            }
+          ],
+          "commodity": [],
+          "industry_macro": []
+        },
+        "year": 2026,
+        "industry": "媒体及娱乐",
+        "_autofill_failed": {
+          "query": "2026 中国 利率 货币政策 降息 汇率 大宗商品 宏观环境",
+          "reason": "MX/ddgs 都没有返回内容"
+        }
+      },
+      "source": "web_search:ddgs + heuristic sentiment+autofill_failed",
+      "fallback": true
+    },
+    "2_kline": {
+      "ticker": "01024.HK",
+      "data": {
+        "kline_count": 493,
+        "indicators": {
+          "last_close": 20.020000457763672,
+          "ma5": 19.95800018310547,
+          "ma10": 22.233000183105467,
+          "ma20": 25.186500072479248,
+          "ma60": 28.41550006866455,
+          "ma120": 35.2004166285197,
+          "ma200": 42.41934999465943,
+          "above_ma20": false,
+          "above_ma200": false,
+          "ma_bull_alignment": false,
+          "macd_dif": -2.3947764326031873,
+          "macd_dea": -1.763494089055859,
+          "macd_hist": -1.2625646870946565,
+          "macd_golden_cross": false,
+          "rsi_14": 6.457924576860648,
+          "kdj_k": 7.3,
+          "kdj_d": 9.4,
+          "kdj_j": 3.0,
+          "obv": 1430556.0,
+          "obv_trend_up": false,
+          "williams_r": -93.4,
+          "year_high": 82.94999694824219,
+          "year_low": 19.520000457763672,
+          "pct_from_year_high": -75.86497746316321,
+          "stage": 4,
+          "vol_5_vs_20": 1.7123224865829683,
+          "vcp_score": 0.482803192140811
+        },
+        "stage": "Stage 4 下跌",
+        "ma_align": "非多头",
+        "macd": "水下",
+        "rsi": "6",
+        "chip_distribution": {},
+        "candles_60d": [
+          {
+            "date": "2026-09-02",
+            "open": 34.4,
+            "close": 33.64,
+            "high": 34.42,
+            "low": 33.46
+          },
+          {
+            "date": "2026-09-03",
+            "open": 33.42,
+            "close": 32.76,
+            "high": 33.6,
+            "low": 32.66
+          },
+          {
+            "date": "2026-09-04",
+            "open": 33.14,
+            "close": 33.66,
+            "high": 34.24,
+            "low": 33.14
+          },
+          {
+            "date": "2026-09-07",
+            "open": 33.7,
+            "close": 33.98,
+            "high": 34.12,
+            "low": 33.5
+          },
+          {
+            "date": "2026-09-08",
+            "open": 33.92,
+            "close": 33.04,
+            "high": 34.0,
+            "low": 33.02
+          },
+          {
+            "date": "2026-09-09",
+            "open": 33.0,
+            "close": 32.32,
+            "high": 33.08,
+            "low": 31.94
+          },
+          {
+            "date": "2026-09-10",
+            "open": 31.8,
+            "close": 31.66,
+            "high": 31.8,
+            "low": 31.3
+          },
+          {
+            "date": "2026-09-11",
+            "open": 31.02,
+            "close": 31.26,
+            "high": 31.68,
+            "low": 30.94
+          },
+          {
+            "date": "2026-09-14",
+            "open": 30.96,
+            "close": 30.58,
+            "high": 31.18,
+            "low": 30.4
+          },
+          {
+            "date": "2026-09-15",
+            "open": 30.68,
+            "close": 29.8,
+            "high": 30.9,
+            "low": 29.76
+          },
+          {
+            "date": "2026-09-16",
+            "open": 29.8,
+            "close": 29.66,
+            "high": 29.94,
+            "low": 29.16
+          },
+          {
+            "date": "2026-09-17",
+            "open": 29.2,
+            "close": 29.94,
+            "high": 30.48,
+            "low": 29.14
+          },
+          {
+            "date": "2026-09-18",
+            "open": 29.94,
+            "close": 30.74,
+            "high": 30.78,
+            "low": 29.94
+          },
+          {
+            "date": "2026-09-21",
+            "open": 30.78,
+            "close": 30.82,
+            "high": 30.88,
+            "low": 30.5
+          },
+          {
+            "date": "2026-09-22",
+            "open": 31.22,
+            "close": 31.22,
+            "high": 32.04,
+            "low": 31.06
+          },
+          {
+            "date": "2026-09-23",
+            "open": 31.0,
+            "close": 30.78,
+            "high": 31.16,
+            "low": 30.44
+          },
+          {
+            "date": "2026-09-24",
+            "open": 30.7,
+            "close": 30.5,
+            "high": 30.8,
+            "low": 30.38
+          },
+          {
+            "date": "2026-09-25",
+            "open": 30.42,
+            "close": 30.02,
+            "high": 30.42,
+            "low": 29.36
+          },
+          {
+            "date": "2026-09-28",
+            "open": 30.2,
+            "close": 30.7,
+            "high": 30.98,
+            "low": 29.8
+          },
+          {
+            "date": "2026-09-29",
+            "open": 30.7,
+            "close": 30.24,
+            "high": 30.7,
+            "low": 30.12
+          },
+          {
+            "date": "2026-09-30",
+            "open": 30.18,
+            "close": 30.94,
+            "high": 30.98,
+            "low": 29.66
+          },
+          {
+            "date": "2026-10-02",
+            "open": 30.4,
+            "close": 29.58,
+            "high": 30.4,
+            "low": 29.36
+          },
+          {
+            "date": "2026-10-05",
+            "open": 29.58,
+            "close": 29.5,
+            "high": 29.58,
+            "low": 28.84
+          },
+          {
+            "date": "2026-10-06",
+            "open": 29.5,
+            "close": 30.18,
+            "high": 30.54,
+            "low": 29.5
+          },
+          {
+            "date": "2026-10-07",
+            "open": 30.1,
+            "close": 29.7,
+            "high": 30.32,
+            "low": 29.38
+          },
+          {
+            "date": "2026-10-08",
+            "open": 29.82,
+            "close": 28.54,
+            "high": 30.24,
+            "low": 28.52
+          },
+          {
+            "date": "2026-10-09",
+            "open": 28.68,
+            "close": 30.1,
+            "high": 30.14,
+            "low": 28.58
+          },
+          {
+            "date": "2026-10-12",
+            "open": 30.44,
+            "close": 29.26,
+            "high": 30.44,
+            "low": 29.2
+          },
+          {
+            "date": "2026-10-13",
+            "open": 28.76,
+            "close": 29.16,
+            "high": 29.16,
+            "low": 28.24
+          },
+          {
+            "date": "2026-10-14",
+            "open": 29.0,
+            "close": 29.52,
+            "high": 30.34,
+            "low": 28.66
+          },
+          {
+            "date": "2026-10-15",
+            "open": 28.8,
+            "close": 28.58,
+            "high": 28.88,
+            "low": 28.32
+          },
+          {
+            "date": "2026-10-16",
+            "open": 29.36,
+            "close": 29.3,
+            "high": 30.34,
+            "low": 29.16
+          },
+          {
+            "date": "2026-10-20",
+            "open": 29.0,
+            "close": 28.7,
+            "high": 29.0,
+            "low": 28.38
+          },
+          {
+            "date": "2026-10-21",
+            "open": 29.0,
+            "close": 28.04,
+            "high": 29.04,
+            "low": 28.02
+          },
+          {
+            "date": "2026-10-22",
+            "open": 28.0,
+            "close": 26.78,
+            "high": 28.0,
+            "low": 26.68
+          },
+          {
+            "date": "2026-10-23",
+            "open": 26.86,
+            "close": 27.9,
+            "high": 28.0,
+            "low": 26.74
+          },
+          {
+            "date": "2026-10-26",
+            "open": 27.9,
+            "close": 27.6,
+            "high": 28.04,
+            "low": 27.38
+          },
+          {
+            "date": "2026-10-27",
+            "open": 27.7,
+            "close": 27.2,
+            "high": 27.96,
+            "low": 27.04
+          },
+          {
+            "date": "2026-10-28",
+            "open": 27.18,
+            "close": 27.08,
+            "high": 27.64,
+            "low": 26.94
+          },
+          {
+            "date": "2026-10-29",
+            "open": 27.1,
+            "close": 26.22,
+            "high": 27.1,
+            "low": 26.16
+          },
+          {
+            "date": "2026-10-30",
+            "open": 25.94,
+            "close": 26.52,
+            "high": 27.02,
+            "low": 25.88
+          },
+          {
+            "date": "2026-11-02",
+            "open": 26.8,
+            "close": 27.44,
+            "high": 27.72,
+            "low": 26.5
+          },
+          {
+            "date": "2026-11-03",
+            "open": 27.38,
+            "close": 27.52,
+            "high": 28.14,
+            "low": 27.24
+          },
+          {
+            "date": "2026-11-04",
+            "open": 27.24,
+            "close": 28.0,
+            "high": 28.06,
+            "low": 26.78
+          },
+          {
+            "date": "2026-11-05",
+            "open": 28.5,
+            "close": 29.4,
+            "high": 29.62,
+            "low": 28.46
+          },
+          {
+            "date": "2026-11-06",
+            "open": 28.28,
+            "close": 28.92,
+            "high": 29.52,
+            "low": 28.2
+          },
+          {
+            "date": "2026-11-09",
+            "open": 29.2,
+            "close": 28.82,
+            "high": 29.72,
+            "low": 28.68
+          },
+          {
+            "date": "2026-11-10",
+            "open": 29.02,
+            "close": 28.98,
+            "high": 29.36,
+            "low": 28.62
+          },
+          {
+            "date": "2026-11-11",
+            "open": 28.84,
+            "close": 28.66,
+            "high": 28.84,
+            "low": 28.36
+          },
+          {
+            "date": "2026-11-12",
+            "open": 28.48,
+            "close": 27.14,
+            "high": 28.5,
+            "low": 27.0
+          },
+          {
+            "date": "2026-11-13",
+            "open": 26.9,
+            "close": 25.92,
+            "high": 27.0,
+            "low": 25.84
+          },
+          {
+            "date": "2026-11-16",
+            "open": 25.98,
+            "close": 25.3,
+            "high": 26.04,
+            "low": 25.26
+          },
+          {
+            "date": "2026-11-17",
+            "open": 25.0,
+            "close": 24.24,
+            "high": 25.0,
+            "low": 24.06
+          },
+          {
+            "date": "2026-11-18",
+            "open": 24.14,
+            "close": 24.04,
+            "high": 24.36,
+            "low": 23.78
+          },
+          {
+            "date": "2026-11-19",
+            "open": 23.58,
+            "close": 23.04,
+            "high": 23.6,
+            "low": 22.6
+          },
+          {
+            "date": "2026-11-20",
+            "open": 21.1,
+            "close": 20.42,
+            "high": 22.1,
+            "low": 19.73
+          },
+          {
+            "date": "2026-11-23",
+            "open": 19.8,
+            "close": 20.1,
+            "high": 20.42,
+            "low": 19.45
+          },
+          {
+            "date": "2026-11-24",
+            "open": 20.72,
+            "close": 19.73,
+            "high": 20.9,
+            "low": 19.33
+          },
+          {
+            "date": "2026-11-25",
+            "open": 19.67,
+            "close": 19.52,
+            "high": 20.86,
+            "low": 19.46
+          },
+          {
+            "date": "2026-11-26",
+            "open": 19.96,
+            "close": 20.02,
+            "high": 20.42,
+            "low": 19.55
+          }
+        ],
+        "ma20_60d": [
+          37.6,
+          37.03,
+          36.5,
+          35.98,
+          35.5,
+          35.04,
+          34.58,
+          34.14,
+          33.67,
+          33.19,
+          32.78,
+          32.6,
+          32.41,
+          32.3,
+          32.2,
+          32.06,
+          31.9,
+          31.73,
+          31.59,
+          31.37,
+          31.23,
+          31.07,
+          30.86,
+          30.67,
+          30.51,
+          30.32,
+          30.24,
+          30.14,
+          30.07,
+          30.06,
+          30.0,
+          29.97,
+          29.87,
+          29.73,
+          29.51,
+          29.36,
+          29.22,
+          29.08,
+          28.9,
+          28.69,
+          28.47,
+          28.37,
+          28.27,
+          28.16,
+          28.14,
+          28.16,
+          28.1,
+          28.08,
+          28.06,
+          27.94,
+          27.81,
+          27.61,
+          27.38,
+          27.18,
+          27.0,
+          26.62,
+          26.25,
+          25.87,
+          25.5,
+          25.19
+        ],
+        "ma60_60d": [
+          41.81,
+          41.62,
+          41.41,
+          41.22,
+          41.0,
+          40.77,
+          40.56,
+          40.28,
+          40.01,
+          39.74,
+          39.52,
+          39.3,
+          39.11,
+          38.94,
+          38.78,
+          38.6,
+          38.4,
+          38.19,
+          37.93,
+          37.76,
+          37.55,
+          37.34,
+          37.11,
+          36.89,
+          36.65,
+          36.38,
+          36.1,
+          35.87,
+          35.6,
+          35.34,
+          35.11,
+          34.88,
+          34.65,
+          34.41,
+          34.15,
+          33.9,
+          33.65,
+          33.37,
+          33.07,
+          32.75,
+          32.43,
+          32.15,
+          31.88,
+          31.61,
+          31.38,
+          31.17,
+          30.97,
+          30.79,
+          30.6,
+          30.39,
+          30.2,
+          30.06,
+          29.89,
+          29.74,
+          29.57,
+          29.35,
+          29.12,
+          28.89,
+          28.66,
+          28.42
+        ],
+        "close_60d": [
+          33.64,
+          32.76,
+          33.66,
+          33.98,
+          33.04,
+          32.32,
+          31.66,
+          31.26,
+          30.58,
+          29.8,
+          29.66,
+          29.94,
+          30.74,
+          30.82,
+          31.22,
+          30.78,
+          30.5,
+          30.02,
+          30.7,
+          30.24,
+          30.94,
+          29.58,
+          29.5,
+          30.18,
+          29.7,
+          28.54,
+          30.1,
+          29.26,
+          29.16,
+          29.52,
+          28.58,
+          29.3,
+          28.7,
+          28.04,
+          26.78,
+          27.9,
+          27.6,
+          27.2,
+          27.08,
+          26.22,
+          26.52,
+          27.44,
+          27.52,
+          28.0,
+          29.4,
+          28.92,
+          28.82,
+          28.98,
+          28.66,
+          27.14,
+          25.92,
+          25.3,
+          24.24,
+          24.04,
+          23.04,
+          20.42,
+          20.1,
+          19.73,
+          19.52,
+          20.02
+        ],
+        "kline_stats": {
+          "ytd_return": "-68.5%",
+          "volatility": "51.1%",
+          "max_drawdown": "-76.5%"
+        }
+      },
+      "source": "akshare:stock_zh_a_hist + stock_cyq_em (+ 6 path fallback chain)",
+      "fallback": false
+    },
+    "17_sentiment": {
+      "ticker": "01024.HK",
+      "data": {
+        "xueqiu_heat": "热度 100",
+        "thermometer_value": 100,
+        "guba_volume": "0 条结果",
+        "big_v_mentions": "—",
+        "sentiment_data_available": true,
+        "positive_pct": "100.0%",
+        "sentiment_label": "乐观",
+        "platform_snippets": {
+          "xueqiu": [
+            {
+              "title": "快手-W (01024) 股票股价_股价行情_财报_数据报告 - 雪球",
+              "body": "快手-W的新闻 大和：快手第三季业绩令人失望 削目标价46%至20港元 维持“持有”评级 来源：港股一线 大和发表研究报告，维持快手（1024.HK）“持有”评级，但下调其目标价约46%，由37港元大幅降至20港元，反映核心业务目标市盈率由6倍降至3倍，以及“可灵AI”目标市销率由15倍降至8倍，同时将 ...",
+              "url": "https://xueqiu.com/S/01024"
+            },
+            {
+              "title": "快手-W (01024) 股票股价_股价行情_财报_数据报告 - 雪球",
+              "body": "快手-W的最新讨论 讨论 知名不具z 4分钟前 $快手-W (01024)$ adr跌10% 这是以倒闭定价？ 查看全文 讨论 周伟-xm 7分钟前 $小米集团-W (01810)$ $快手-W (01024)$ 刚上市的时候快手市值是小米的好几倍，现在市值竟然只有小米的八分之一。 查看全文 讨论 希望和等待8816 8分钟前 $快手-W (01024)$ 很多人都是焦虑股价 ...",
+              "url": "https://xueqiu.com/S/01024/relevant"
+            },
+            {
+              "title": "||#24555;手-W (01024)$ 港股快手（1024.HK）多周期波浪时空量化与 AI 资产...",
+              "body": "Jun 5, 2026 · 港股快手（1024.HK）多周期波浪时空量化与 AI 资产估值重构终极研究报告 第一章 宏观视域下的生态演进与资产错配 在 2026 年第二季度的港股科技板块中， 快手-W （1024.HK）正处于极端资本错配带来的战略低估临界点。",
+              "url": "https://xueqiu.com/6276555557/392972201"
+            }
+          ],
+          "guba": [],
+          "zhihu": [
+            {
+              "title": "1024复盘 - 知乎 - 知乎专栏",
+              "body": "1024三周期多头选出来的票 周二大盘先还会延续二次回踩走势的，下方 支撑位是2953点和2934点。其中2934点支撑位很关键，多头必会全力失守的。有效守住的话，就可构筑完成一个日线的底背离结构了。而如果有效失守了…",
+              "url": "https://zhuanlan.zhihu.com/p/576888123"
+            },
+            {
+              "title": "Kim的交易之路 的想法: 1024 10月第3？周 | 有个安慰奖 减法做到极致...",
+              "body": "1024 10月第3？周 | 有个安慰奖 减法做到极致了 这个月只买了一个股票 是好是坏？",
+              "url": "https://www.zhihu.com/pin/1965072525349356297"
+            },
+            {
+              "title": "1024.HK Kuaishou Technology（快手－W） 股票分析与跟踪 · 最新 AI评...",
+              "body": "Nov 8, 2026 · 我们认为 Kuaishou Technology（快手－W，1024.HK）的短视频与直播流量护城河仍在，但盈利增速放缓、AI 与资本开支投入压缩利润率，可灵 AI 商业化兑现是关键变量，投入回报不及预期是主要风险。",
+              "url": "https://app.mdalpha.ai/library/symbol/zh-CN/1024.HK"
+            }
+          ],
+          "weibo": [],
+          "xiaohongshu": [
+            {
+              "title": "小红书 - 你的生活兴趣社区",
+              "body": "在小红书，分享照片和视频，分享购物心得，记录生活故事，和最会生活的人做朋友。",
+              "url": "https://www.xiaohongshu.com/"
+            },
+            {
+              "title": "小红书 (临时) (XIAOHS) 股票股价_股价行情_财报_数据报告 - 雪球",
+              "body": "雪球为您提供小红书 (临时) (XIAOHS)股票实时行情,资金流向,新闻资讯,研究报告,社区互动,交易信息,个股点评,公告,财务指标分析等与小红书 (临时) (XIAOHS)股票相关的信息与服务.",
+              "url": "https://xueqiu.com/S/XIAOHS"
+            },
+            {
+              "title": "小红书概念 (GN886098)_行情_九方智投",
+              "body": "3 hours ago · 九方智投提供小红书概念 (GN886098)股票的行情走势、五档盘口、逐笔交易等实时行情数据，及小红书概念 (GN886098)的新闻资讯、公司公告、研究报告、F10资料、行业资讯、资金流分析、阶段涨幅、所属板块、财务指标、机构观点、估值水平、股圈互动等与小红书概念 (GN886098)有关的信息和服务。",
+              "url": "https://stock.9fzt.com/plate/XBHS.GN_GN886098.html"
+            }
+          ],
+          "big_v": [
+            {
+              "title": "GitHub - khoirulo/caoliu1024: 草榴社区 · GitHub",
+              "body": "草榴社区. Contribute to khoirulo/caoliu1024 development by creating an account on GitHub.",
+              "url": "https://github.com/khoirulo/caoliu1024"
+            },
+            {
+              "title": "【图片】最近转发机和之前不太一样，很多正好是1024，看看大D老师的分...",
+              "body": "Oct 10, 2025 · 结合ai的分析简单推测一下： 转发机也是分价位分档次的，现在发疯的1024转和之前的4.1k转和4.1w转肯定不是同一种，虽然转的次数少，但是覆盖范围明显变大了 不知道是社管的转发机在回避平台监管，还是因为木出买的是性价比套餐",
+              "url": "https://tieba.baidu.com/p/10111700577"
+            },
+            {
+              "title": "AI向量模型中的维度，1024维度和2048维度有什么区别_mb63df62508d1a9...",
+              "body": "Jan 26, 2026 · 这是一个非常核心且实际的问题。简单来说， 1024维和2048维的区别主要体现在模型的“容量”、“表达能力”、“计算成本”和“对数据量的需求”上。你可以把维度想象成描述一个事物所用的词汇量：词汇量越大，描述就越精确、越细腻，但同时也更费口舌，而且需要更渊博的知识（更多数据）来 ...",
+              "url": "https://blog.51cto.com/u_15954840/14458964"
+            }
+          ]
+        },
+        "platform_hits": {
+          "xueqiu": 4,
+          "guba": 0,
+          "zhihu": 4,
+          "weibo": 0,
+          "xiaohongshu": 4,
+          "big_v": 4
+        },
+        "total_mentions": 16,
+        "hot_trend_mentions": {
+          "stock_name": "1024",
+          "keywords_used": [
+            "1024",
+            "10",
+            "24"
+          ],
+          "platforms_checked": 6,
+          "platforms_ok": 6,
+          "mentions": {
+            "weibo": [],
+            "zhihu": [
+              {
+                "rank": 13,
+                "title": "网红甲亢哥百米跑出 10.35 秒，前 15 米加速度比博尔特还快，这一成绩含金量如何？",
+                "url": "https://www.zhihu.com/question/2108516163269439800",
+                "hot_score": 0,
+                "platform": "zhihu",
+                "extra": "134 万热度"
+              },
+              {
+                "rank": 15,
+                "title": "2627 赛季 NBA 杯小组赛东部 B 组热火 104-111 76 人，如何评价这场比赛？",
+                "url": "https://www.zhihu.com/question/2109168121198142837",
+                "hot_score": 0,
+                "platform": "zhihu",
+                "extra": "121 万热度"
+              },
+              {
+                "rank": 29,
+                "title": "曼联队长 B 费本赛季 12 场比赛 10 场 0 球 0 助，状态为何断崖式下滑？",
+                "url": "https://www.zhihu.com/question/2100351378958955720",
+                "hot_score": 0,
+                "platform": "zhihu",
+                "extra": "85 万热度"
+              },
+              {
+                "rank": 31,
+                "title": "商品房楼板国标普遍仅 10-12cm，为什么不统一再加厚 15cm？加厚楼板能否彻底解决楼层噪音困扰？",
+                "url": "https://www.zhihu.com/question/2066353729507422598",
+                "hot_score": 0,
+                "platform": "zhihu",
+                "extra": "77 万热度"
+              }
+            ],
+            "baidu": [],
+            "douyin": [],
+            "toutiao": [
+              {
+                "rank": 26,
+                "title": "巴航天员专属食品库有100多个品类",
+                "url": "https://www.toutiao.com/trending/7711571357863673898/",
+                "hot_score": 2191579,
+                "platform": "toutiao",
+                "extra": ""
+              }
+            ],
+            "bilibili": [
+              {
+                "rank": 40,
+                "title": "挑战在GTA6生存100小时",
+                "url": "https://search.bilibili.com/all?keyword=挑战在GTA6生存100小时",
+                "hot_score": 385237,
+                "platform": "bilibili",
+                "extra": ""
+              }
+            ]
+          },
+          "total_hits": 6,
+          "by_platform_count": {
+            "weibo": 0,
+            "zhihu": 4,
+            "baidu": 0,
+            "douyin": 0,
+            "toutiao": 1,
+            "bilibili": 1
+          }
+        },
+        "hot_trend_hit_count": 6,
+        "news_multi_source": {
+          "stock_name": "1024",
+          "stock_code": "1024",
+          "sources": {
+            "jin10": [],
+            "em_kuaixun": [
+              {
+                "source": "em_kuaixun",
+                "title": "11月26日午间涨停分析",
+                "body": "【11月26日午间涨停分析】今日午盘全市场共52股涨停，连板股总数10只，24股封板未遂，封板率为68%（不含ST股、退市股）。焦点股方面，水产板块好当家11天7板，芯片产业链的全筑股份8天6板，机器人概念股克来机电5连板。",
+                "url": "http://finance.eastmoney.com/a/202611263940472919.html",
+                "publish_time": "2026-11-26 11:41:46",
+                "raw_ts": 0.0
+              }
+            ],
+            "em_stock_ann": [],
+            "ths_news_today": []
+          },
+          "total_hits": 1,
+          "sources_ok": 1
+        },
+        "news_sources_ok": 1,
+        "news_total_hits": 1
+      },
+      "source": "web_search:ddgs + hottrend (6 热榜) + news_providers (v2.13.7 · 4 新闻源)",
+      "fallback": false
+    },
+    "14_moat": {
+      "ticker": "01024.HK",
+      "data": {
+        "intangible": "了解01024.HK 快手－W公司的背景資訊，包括其發展歷程、廣泛的業務範圍及在市場中的領導地位。etnet 助您深入認識這家領先企業的實力及市場影響力。",
+        "switching": "—",
+        "network": "—",
+        "scale": "—",
+        "scores": {
+          "intangible": 6,
+          "switching": 5,
+          "network": 5,
+          "scale": 5
+        },
+        "scores_available": true,
+        "scores_evidence": {
+          "intangible": true,
+          "switching": false,
+          "network": false,
+          "scale": false
+        },
+        "scores_note": null,
+        "rd_summary": "—",
+        "web_search_snippets": {
+          "intangible": [
+            {
+              "title": "01024.HK 快手－W | KUAISHOU-W | 公司資料 - 公司背景 - etnet 經濟...",
+              "body": "了解01024.HK 快手－W公司的背景資訊，包括其發展歷程、廣泛的業務範圍及在市場中的領導地位。etnet 助您深入認識這家領先企業的實力及市場影響力。",
+              "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_ci_brief.php?code=1024"
+            },
+            {
+              "title": "【更新】2024-1990上市公司技术创新、创新专利数据、企业创新数据（专...",
+              "body": "Jul 17, 2025 · 本人汇总整理了2024-1990年上市公司技术创新、创新专利数据，包括上市公司专利申请量、上市公司专利授权量。数据是最新的且准确无误，已经整理为Excel表格形式供大家使用。各个指标都对应着各自的数据内容、数据解释 ...",
+              "url": "https://www.sohu.com/a/914729065_121606629"
+            }
+          ],
+          "switching": [],
+          "network": [],
+          "scale": [],
+          "rd": []
+        },
+        "moat_framework": [
+          "intangible",
+          "switching",
+          "network",
+          "scale",
+          "efficient_scale"
+        ]
+      },
+      "source": "web_search:ddgs + keyword scoring",
+      "fallback": false
+    },
+    "9_futures": {
+      "ticker": "01024.HK",
+      "data": {
+        "linked_contract": "无直接期货品种；以 DRAM 合约价与恒生科技期货为参照",
+        "contract_trend": "DRAM Q4 合约价预计环比 +10-15%；恒生科技 11 月期货月内约 -10.4%",
+        "note": "媒体及娱乐 行业与期货市场无强相关品种",
+        "_agent_fix": "脚本自动兜底失败或抓到无关内容，agent 依据 TrendForce / Barchart 重写"
+      },
+      "source": "INDUSTRY_FUTURES mapping+autofill:ddgs",
+      "fallback": false
+    },
+    "20_valuation_models": {
+      "data": {
+        "dcf": {
+          "method": "DCF (2-stage + Gordon Growth terminal)",
+          "wacc_breakdown": {
+            "wacc": 0.1015,
+            "cost_of_equity": 0.109,
+            "after_tax_kd": 0.0338,
+            "equity_weight": 0.9,
+            "debt_weight": 0.1,
+            "inputs": {
+              "rf": 0.025,
+              "erp": 0.06,
+              "beta": 1.4,
+              "kd_pretax": 0.045,
+              "tax": 0.25
+            }
+          },
+          "base_fcf_yi": 46.74,
+          "projected_fcf_yi": [
+            50.479,
+            54.518,
+            58.879,
+            63.589,
+            68.676,
+            70.737,
+            72.859,
+            75.045,
+            77.296,
+            79.615
+          ],
+          "pv_fcf_yi": [
+            45.828,
+            44.934,
+            44.056,
+            43.196,
+            42.353,
+            39.604,
+            37.033,
+            34.629,
+            32.381,
+            30.28
+          ],
+          "year_labels": [
+            "Y1",
+            "Y2",
+            "Y3",
+            "Y4",
+            "Y5",
+            "Y6",
+            "Y7",
+            "Y8",
+            "Y9",
+            "Y10"
+          ],
+          "pv_explicit_yi": 394.294,
+          "terminal_value_yi": 878.81,
+          "tv_pv_yi": 334.234,
+          "tv_pct_of_ev": 45.9,
+          "enterprise_value_yi": 728.528,
+          "net_debt_yi": -987.2,
+          "equity_value_yi": 1715.728,
+          "net_debt_bridge_note": "",
+          "shares_yi": 42.806,
+          "intrinsic_per_share": 40.08,
+          "current_price": 20.02,
+          "safety_margin_pct": 100.2,
+          "verdict": "🟢 深度低估 — 安全边际充足",
+          "sensitivity_table": {
+            "wacc_axis": [
+              "8.2%",
+              "9.2%",
+              "10.2%",
+              "11.2%",
+              "12.2%"
+            ],
+            "g_axis": [
+              "0.0%",
+              "0.5%",
+              "1.0%",
+              "1.5%",
+              "2.0%"
+            ],
+            "values_per_share": [
+              [
+                43.62,
+                44.35,
+                45.19,
+                46.16,
+                47.28
+              ],
+              [
+                41.19,
+                41.72,
+                42.32,
+                43.0,
+                43.77
+              ],
+              [
+                39.24,
+                39.64,
+                40.08,
+                40.57,
+                41.13
+              ],
+              [
+                37.65,
+                37.96,
+                38.29,
+                38.66,
+                39.06
+              ],
+              [
+                36.34,
+                36.57,
+                36.82,
+                37.1,
+                37.41
+              ]
+            ],
+            "center_cell": 40.08
+          },
+          "assumptions": {
+            "stage1_growth": 0.08,
+            "stage2_growth": 0.03,
+            "stage1_years": 5,
+            "stage2_years": 5,
+            "terminal_g": 0.01,
+            "beta": 1.4,
+            "tax": 0.25,
+            "target_debt_ratio": 0.1
+          },
+          "methodology_log": [
+            "Step 1 · WACC: CAPM k_e=10.90%, 税后 k_d=3.38%, 加权 WACC=10.15%",
+            "Step 2 · 基期 FCF=46.74 亿",
+            "Step 3 · 两段增长 8% (5年) → 3% (5年)",
+            "Step 4 · 显式期 PV 合计 394.3 亿",
+            "Step 5 · 终值 @ g=1.0% → PV=334.2 亿（占 EV 的 46%）",
+            "Step 6 · EV 728.5 亿 − 净债 -987.2 亿 = 股权价值 1715.7 亿",
+            "Step 7 · 每股内在价值 HK$40.08（当前价 HK$20.02，安全边际 +100.2%）"
+          ],
+          "agent_adjusted": true,
+          "agent_note": "Agent 重算：港元口径；基期 FCF 取正常化 40 亿元人民币（2025 年扣租赁 FCF 79.5 亿，2026 前三季约 -102 亿）；净现金含定存与理财，扣借款 273.1 亿与可灵赎回负债 153.6 亿；股本 42.81 亿股。脚本原值 171.91 因股本少算、FCF 用 2025 OCF 且未扣净债而失真。",
+          "scenarios_hkd": {
+            "burn": 19.7,
+            "bear": 26.6,
+            "base": 40.1,
+            "bull": 55.5
+          }
+        },
+        "comps": {
+          "method": "Comparable Company Analysis (peer multiples)",
+          "target": {
+            "name": "—",
+            "ticker": "01024.HK",
+            "pe": 7.069210124962,
+            "pb": 0.891084855848,
+            "ps": 0.42591191796940664,
+            "roe": null,
+            "net_margin": 13.0,
+            "revenue_growth": 14.875539388617476,
+            "market_cap_yi": 857.0,
+            "price": 20.06,
+            "eps": 6.141375102779147,
+            "bvps": null
+          },
+          "peers": [],
+          "peer_count": 0,
+          "peer_stats": {},
+          "target_percentile": {},
+          "implied_price": {},
+          "current_price": 20.06,
+          "valuation_verdict": "⚪ 同行样本不足 · 无法对标",
+          "methodology_log": [
+            "Step 1 · 有效同行池 n=0（已剔除目标公司自身）",
+            "Step 2 · 有效同行少于 2 家，跳过分位数与估值结论"
+          ]
+        },
+        "three_statement": {
+          "method": "3-Statement Projection (5-year, linked)",
+          "years": [
+            "Y1",
+            "Y2",
+            "Y3",
+            "Y4",
+            "Y5"
+          ],
+          "income_statement": {
+            "revenue": [
+              1599.09,
+              1759.0,
+              1899.72,
+              2013.7,
+              2114.39
+            ],
+            "cogs": [
+              1039.41,
+              1143.35,
+              1234.82,
+              1308.91,
+              1374.35
+            ],
+            "gross_profit": [
+              559.68,
+              615.65,
+              664.9,
+              704.8,
+              740.04
+            ],
+            "opex": [
+              287.84,
+              316.62,
+              341.95,
+              362.47,
+              380.59
+            ],
+            "ebit": [
+              271.85,
+              299.03,
+              322.95,
+              342.33,
+              359.45
+            ],
+            "tax": [
+              67.96,
+              74.76,
+              80.74,
+              85.58,
+              89.86
+            ],
+            "net_income": [
+              203.88,
+              224.27,
+              242.21,
+              256.75,
+              269.58
+            ]
+          },
+          "cash_flow": {
+            "net_income": [
+              203.88,
+              224.27,
+              242.21,
+              256.75,
+              269.58
+            ],
+            "dep_amort": [
+              63.96,
+              70.36,
+              75.99,
+              80.55,
+              84.58
+            ],
+            "nwc_change": [
+              17.13,
+              15.99,
+              14.07,
+              11.4,
+              10.07
+            ],
+            "ocf": [
+              250.71,
+              278.64,
+              304.13,
+              325.9,
+              344.09
+            ],
+            "capex": [
+              79.95,
+              87.95,
+              94.99,
+              100.69,
+              105.72
+            ],
+            "fcf": [
+              170.76,
+              190.69,
+              209.14,
+              225.21,
+              238.37
+            ]
+          },
+          "balance_sheet": {
+            "equity_rollforward": [
+              886.31,
+              1110.58,
+              1352.79,
+              1609.54,
+              1879.12
+            ]
+          },
+          "assumptions": {
+            "revenue_growth_y1": 0.12,
+            "revenue_growth_y2": 0.1,
+            "revenue_growth_y3": 0.08,
+            "revenue_growth_y4": 0.06,
+            "revenue_growth_y5": 0.05,
+            "gross_margin": 0.35,
+            "opex_pct_revenue": 0.18,
+            "tax_rate": 0.25,
+            "capex_pct_revenue": 0.05,
+            "dep_pct_revenue": 0.04,
+            "nwc_pct_revenue": 0.1
+          },
+          "growth_path": [
+            "12%",
+            "10%",
+            "8%",
+            "6%",
+            "5%"
+          ],
+          "methodology_log": [
+            "Step 1 · 基期营收 1427.8 亿 · 5 年增速路径 ['12%', '10%', '8%', '6%', '5%']",
+            "Step 2 · 毛利率假设 35% · 运营费率 18%",
+            "Step 3 · Y5 营收 2114.4 亿 · 净利 269.6 亿",
+            "Step 4 · 5 年累计 FCF 1034.2 亿"
+          ]
+        },
+        "lbo": {},
+        "summary": {
+          "dcf_intrinsic": 40.08,
+          "dcf_safety_margin_pct": 100.2,
+          "dcf_verdict": "🟢 深度低估 — 安全边际充足",
+          "lbo_irr_pct": null,
+          "lbo_verdict": "⚪ 不适用 · 市值低于净现金（隐含 EV≈-111 亿元），且同股不同权无法私有化",
+          "comps_verdict": "⚪ 同行样本不足 · 无法对标",
+          "agent_note": "DCF/LBO 已由 agent 重算或作废，见 dcf.agent_note / lbo.agent_note"
+        }
+      },
+      "source": "compute:fin_models (DCF/Comps/3-stmt/LBO)",
+      "fallback": false
+    },
+    "21_research_workflow": {
+      "data": {
+        "initiating_coverage": {
+          "method": "Initiating Coverage (JPM/GS/MS style)",
+          "company": {
+            "name": "快手科技",
+            "code": "01024.HK",
+            "industry": "媒体及娱乐"
+          },
+          "headline": {
+            "rating": "持有（左侧观察）",
+            "target_price": 29.99,
+            "current_price": 20.06,
+            "upside_pct": 49.8,
+            "report_date": "2026-11-26"
+          },
+          "executive_summary": "快手科技（01024.HK）现价 HK$20.02，市值约 HK$857 亿，低于扣除借款与可灵赎回负债后的净现金（约 HK$23.1/股）。三季度收入 -11.1%、归母转亏，管理层预计四季度继续承压。参照 29 家机构目标价中位数 HK$29.99，给予持有（左侧观察）。",
+          "investment_thesis": [
+            {
+              "pillar": "盈利质量优秀",
+              "evidence": "过去 5 年有 3 年 ROE > 15%，体现真实回报能力",
+              "weight": "High"
+            }
+          ],
+          "key_risks": [
+            {
+              "risk": "ROE 波动大",
+              "severity": "Medium",
+              "detail": "5 年 ROE 最低点 -32.2%"
+            },
+            {
+              "risk": "近期动量弱",
+              "severity": "Low",
+              "detail": "较 60 日高点 -42%"
+            },
+            {
+              "risk": "宏观 / 行业需求下行",
+              "severity": "Medium",
+              "detail": "景气周期风险"
+            }
+          ],
+          "valuation_bridge": [
+            {
+              "method": "DCF 基准",
+              "value": 40.1,
+              "rationale": "WACC 约 10%、g 1%、FCF 正常化 40 亿元"
+            },
+            {
+              "method": "DCF 熊市",
+              "value": 26.6,
+              "rationale": "2027 FCF -60 亿起步，WACC 12%"
+            },
+            {
+              "method": "烧钱情景",
+              "value": 19.7,
+              "rationale": "三年再烧约 300 亿后每年 FCF 20 亿"
+            },
+            {
+              "method": "卖方中位数",
+              "value": 29.99,
+              "rationale": "29 家机构，区间 10-80.98"
+            }
+          ],
+          "financial_snapshot": {
+            "revenue_history_yi": [
+              810.82,
+              941.83,
+              1134.7,
+              1268.98,
+              1427.76
+            ],
+            "net_profit_history_yi": [
+              -780.74,
+              -136.9,
+              63.96,
+              153.35,
+              186.17
+            ],
+            "roe_history": [
+              135.83,
+              -32.24,
+              14.39,
+              27.61,
+              26.3
+            ]
+          },
+          "coverage_universe_pos": {
+            "analyst_count": 0.0,
+            "ratings": {},
+            "consensus": "—"
+          },
+          "methodology_log": [
+            "Task 1 · 公司研究 — 业务/管理层/行业扫描 ✓",
+            "Task 2 · 财务模型 — 5 年历史 + 3 年预测 ✓",
+            "Task 3 · 估值分析 — 2 种方法混合 ✓",
+            "Agent 复核 · 评级改为持有（左侧观察），参考目标价 HK$29.99（29 家机构中位数）"
+          ]
+        },
+        "earnings_analysis": {
+          "method": "Post-Earnings Analysis",
+          "headline": "双超预期：营收 +5.3% / 净利 +5.3%",
+          "latest": {
+            "revenue_yi": 1427.76,
+            "net_profit_yi": 186.17,
+            "revenue_yoy_pct": 12.5,
+            "net_profit_yoy_pct": 21.4
+          },
+          "consensus": {
+            "rev": 1356.3719999999998,
+            "ni": 176.86149999999998
+          },
+          "beat_miss": {
+            "revenue_vs_consensus_pct": 5.3,
+            "revenue_tag": "🟢 大幅超预期",
+            "net_profit_vs_consensus_pct": 5.3,
+            "net_profit_tag": "🟢 大幅超预期"
+          },
+          "thesis_impact": "💪 强化看多",
+          "methodology_log": [
+            "Step 1 · 最新季度营收 1427.8 亿 vs 共识 1356.4 → 🟢 大幅超预期",
+            "Step 2 · 最新季度净利 186.2 亿 vs 共识 176.9 → 🟢 大幅超预期",
+            "Step 3 · 同比：营收 +12.5% · 净利 +21.4%",
+            "Step 4 · 结论：双超预期：营收 +5.3% / 净利 +5.3%"
+          ]
+        },
+        "catalyst_calendar": {
+          "method": "Catalyst Calendar",
+          "generated_at": "2026-11-26",
+          "events": [
+            {
+              "date": "2026-10-07",
+              "event": "T16:35 · 截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-10-19",
+              "event": "T18:03 · 授出受限制股份單位",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-10-30",
+              "event": "T19:48 · 有關認購及授予回購權的須予披露交易及關連交易之進一步更新及完成交割",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-10-30",
+              "event": "T19:42 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-05",
+              "event": "T16:35 · 截至二零二六年十月三十一日止之股份發行人的證券變動月報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-06",
+              "event": "T16:30 · 董事會會議召開日期",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-19",
+              "event": "T16:34 · 截至2026年9月30日止三個月及九個月的業績公告",
+              "category": "past",
+              "impact": "medium"
+            },
+            {
+              "date": "2026-11-20",
+              "event": "T18:51 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-23",
+              "event": "T19:31 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-24",
+              "event": "T18:56 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "股东大会 / 投资者关系活动",
+              "category": "corporate",
+              "impact": "medium"
+            },
+            {
+              "date": "2027-01-07",
+              "event": "美联储 FOMC 会议 (参考)",
+              "category": "macro",
+              "impact": "low"
+            },
+            {
+              "date": "2027-01-25",
+              "event": "行业展会 / 新品发布窗口",
+              "category": "industry",
+              "impact": "medium"
+            },
+            {
+              "date": "2027-03-31",
+              "event": "季报披露（预计 2027 Q1）",
+              "category": "earnings",
+              "impact": "high",
+              "expectation": "关注营收/净利超预期与否"
+            }
+          ],
+          "high_impact_count": 1,
+          "past_event_count": 10,
+          "forward_event_count": 0,
+          "next_30d": [
+            {
+              "date": "2026-10-07",
+              "event": "T16:35 · 截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-10-19",
+              "event": "T18:03 · 授出受限制股份單位",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-10-30",
+              "event": "T19:48 · 有關認購及授予回購權的須予披露交易及關連交易之進一步更新及完成交割",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-10-30",
+              "event": "T19:42 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-05",
+              "event": "T16:35 · 截至二零二六年十月三十一日止之股份發行人的證券變動月報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-06",
+              "event": "T16:30 · 董事會會議召開日期",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-19",
+              "event": "T16:34 · 截至2026年9月30日止三個月及九個月的業績公告",
+              "category": "past",
+              "impact": "medium"
+            },
+            {
+              "date": "2026-11-20",
+              "event": "T18:51 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-23",
+              "event": "T19:31 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-11-24",
+              "event": "T18:56 · 翌日披露報表",
+              "category": "past",
+              "impact": "low"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "股东大会 / 投资者关系活动",
+              "category": "corporate",
+              "impact": "medium"
+            }
+          ],
+          "methodology_log": [
+            "Step 1 · 从 15_events 提取 10 条历史事件",
+            "Step 2 · 预排 0 个未来节点（季报/股东会/展会/FOMC）",
+            "Step 3 · 共 14 个节点，其中 1 个高影响"
+          ]
+        },
+        "thesis_tracker": {
+          "method": "Thesis Tracker",
+          "direction": "long",
+          "pillars": [
+            {
+              "pillar": "营收增速 > 15%",
+              "original_target": "维持 15%+",
+              "current_status": "14.9%",
+              "trend": "concerning",
+              "verdict": "⚠️"
+            },
+            {
+              "pillar": "ROE > 15%",
+              "original_target": "15%+",
+              "current_status": "0.0%",
+              "trend": "concerning",
+              "verdict": "⚠️"
+            },
+            {
+              "pillar": "技术面处于 Stage 2",
+              "original_target": "Stage 2 上升",
+              "current_status": "Stage 4 下跌",
+              "trend": "watch",
+              "verdict": "⚠️"
+            },
+            {
+              "pillar": "估值合理 (PE < 40)",
+              "original_target": "< 40",
+              "current_status": "7",
+              "trend": "stable",
+              "verdict": "✅"
+            },
+            {
+              "pillar": "FCF 为正",
+              "original_target": "持续正 FCF",
+              "current_status": "负",
+              "trend": "concerning",
+              "verdict": "⚠️"
+            }
+          ],
+          "pillars_passed": 1,
+          "pillars_total": 5,
+          "thesis_intact_pct": 20.0,
+          "conviction": "Broken",
+          "recommended_action": "Exit",
+          "methodology_log": [
+            "Step 1 · 构建 5 条核心假设支柱",
+            "Step 2 · 当前命中 1/5，完好率 20.0%",
+            "Step 3 · 信念度 Broken，建议 Exit"
+          ]
+        },
+        "morning_note": {
+          "method": "Morning Note",
+          "date": "2026-11-26",
+          "top_call": "— · 技术面 Stage 4 下跌，暂观望",
+          "recommendation": "无明确信号",
+          "bullets": [
+            "【价格】HK$20.02 · 隐含 EV≈-111 亿元 · 2026E 经调整 PE 约 8.6x",
+            "【技术面】Stage 4 下跌 · 均线 非多头",
+            "【资金面】龙虎榜 None 次 · 主力资金 —",
+            "【舆情】热度 100 · 乐观"
+          ],
+          "methodology_log": [
+            "Step 1 · 扫描技术面 + 资金面 + 舆情",
+            "Step 2 · Top Call: — · 技术面 Stage 4 下跌，暂观望"
+          ]
+        },
+        "idea_screens": {
+          "value": {
+            "method": "Idea Screen (value)",
+            "checks": [
+              {
+                "criterion": "PE < 15",
+                "pass": true
+              },
+              {
+                "criterion": "PB < 1.5",
+                "pass": true
+              },
+              {
+                "criterion": "股息率 > 3%",
+                "pass": false
+              },
+              {
+                "criterion": "FCF > 0",
+                "pass": false
+              },
+              {
+                "criterion": "资产负债率 < 50%",
+                "pass": false
+              }
+            ],
+            "passed": 2,
+            "total": 5,
+            "pass_rate_pct": 40.0,
+            "fits_screen": false,
+            "verdict": "🟡 部分命中 (2/5)",
+            "methodology_log": [
+              "Step 1 · value 筛选 — 5 条标准",
+              "Step 2 · 命中 2/5 (40.0%)"
+            ]
+          },
+          "growth": {
+            "method": "Idea Screen (growth)",
+            "checks": [
+              {
+                "criterion": "营收增速 > 15%",
+                "pass": false
+              },
+              {
+                "criterion": "净利增速 > 20%",
+                "pass": false
+              },
+              {
+                "criterion": "毛利率扩张",
+                "pass": false
+              },
+              {
+                "criterion": "ROE > 15%",
+                "pass": false
+              }
+            ],
+            "passed": 0,
+            "total": 4,
+            "pass_rate_pct": 0.0,
+            "fits_screen": false,
+            "verdict": "🟡 部分命中 (0/4)",
+            "methodology_log": [
+              "Step 1 · growth 筛选 — 4 条标准",
+              "Step 2 · 命中 0/4 (0.0%)"
+            ]
+          },
+          "quality": {
+            "method": "Idea Screen (quality)",
+            "checks": [
+              {
+                "criterion": "ROE 连续 5 年 > 15%",
+                "pass": false
+              },
+              {
+                "criterion": "净利率 > 15%",
+                "pass": false
+              },
+              {
+                "criterion": "FCF 持续为正",
+                "pass": false
+              },
+              {
+                "criterion": "资产负债率 < 50%",
+                "pass": false
+              },
+              {
+                "criterion": "护城河 ≥ 28/40",
+                "pass": false
+              }
+            ],
+            "passed": 0,
+            "total": 5,
+            "pass_rate_pct": 0.0,
+            "fits_screen": false,
+            "verdict": "🟡 部分命中 (0/5)",
+            "methodology_log": [
+              "Step 1 · quality 筛选 — 5 条标准",
+              "Step 2 · 命中 0/5 (0.0%)"
+            ]
+          },
+          "gulp": {
+            "method": "Idea Screen (gulp)",
+            "checks": [
+              {
+                "criterion": "PEG < 1.5",
+                "pass": true
+              },
+              {
+                "criterion": "营收增速 > 15%",
+                "pass": false
+              },
+              {
+                "criterion": "ROE > 15%",
+                "pass": false
+              },
+              {
+                "criterion": "Stage 2",
+                "pass": false
+              }
+            ],
+            "passed": 1,
+            "total": 4,
+            "pass_rate_pct": 25.0,
+            "fits_screen": false,
+            "verdict": "🟡 部分命中 (1/4)",
+            "methodology_log": [
+              "Step 1 · gulp 筛选 — 4 条标准",
+              "Step 2 · 命中 1/4 (25.0%)"
+            ]
+          }
+        },
+        "sector_overview": {
+          "method": "Sector Overview",
+          "industry": "媒体及娱乐",
+          "market_size": {
+            "tam": "—",
+            "growth": "—",
+            "lifecycle": "—"
+          },
+          "value_chain": {
+            "upstream": "—",
+            "company": [],
+            "downstream": "—"
+          },
+          "competitive_map": [
+            {
+              "name": "01024.HK",
+              "code": "01024.HK",
+              "pe": "7.1",
+              "pb": "0.89",
+              "roe": "—",
+              "revenue_growth": "-2.3%",
+              "is_self": true
+            }
+          ],
+          "peer_count": 1,
+          "methodology_log": [
+            "Step 1 · 行业=媒体及娱乐，生命周期=—",
+            "Step 2 · TAM — · 增速 —",
+            "Step 3 · 识别同行 1 家"
+          ]
+        },
+        "summary": {
+          "rec_rating": "持有（左侧观察）",
+          "target_price": 29.99,
+          "upside_pct": 49.8,
+          "thesis_intact_pct": 20.0,
+          "next_high_impact_event": "T16:35 · 截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+          "earnings_headline": "双超预期：营收 +5.3% / 净利 +5.3%",
+          "screens_passed": 0
+        }
+      },
+      "source": "compute:research_workflow (7 research products)",
+      "fallback": false
+    },
+    "22_deep_methods": {
+      "data": {
+        "ic_memo": {
+          "method": "Investment Committee Memo",
+          "sections": {
+            "I_exec_summary": {
+              "headline": "🟡 有条件观察 · 现金托底但主业失血",
+              "recommendation": "首笔不超过目标仓位三分之一；Q4 资本开支下调兑现后再加",
+              "top_3_risks": []
+            },
+            "II_company_overview": {
+              "name": "快手科技",
+              "industry": "媒体及娱乐",
+              "business_model": [],
+              "market_cap_yi": 857.0,
+              "revenue_last_yi": 1427.76
+            },
+            "III_industry_market": {
+              "industry_name": "媒体及娱乐",
+              "tam": "—",
+              "growth": "—",
+              "lifecycle": "—"
+            },
+            "IV_financial_analysis": {
+              "roe_5yr": [
+                135.83,
+                -32.24,
+                14.39,
+                27.61,
+                26.3
+              ],
+              "revenue_hist_yi": [
+                810.82,
+                941.83,
+                1134.7,
+                1268.98,
+                1427.76
+              ],
+              "net_profit_hist_yi": [
+                -780.74,
+                -136.9,
+                63.96,
+                153.35,
+                186.17
+              ],
+              "net_margin": 13.0,
+              "debt_ratio": 51.6,
+              "fcf_positive": false
+            },
+            "V_valuation": {
+              "dcf": {
+                "intrinsic_per_share": 40.08,
+                "safety_margin_pct": 100.2,
+                "verdict": "🟢 深度低估 — 安全边际充足（agent 重算）"
+              },
+              "comps": {
+                "target_percentile": {},
+                "implied_price": {},
+                "verdict": "⚪ 同行样本不足 · 无法对标"
+              }
+            },
+            "VI_risks_mitigants": [],
+            "VII_returns_scenarios": [
+              {
+                "scenario": "Bull (乐观)",
+                "price_target": 55.5,
+                "return_pct": 177.2,
+                "probability_pct": 15,
+                "assumptions": "2027 FCF 30 亿起步、2031 年 120 亿；可灵完成重组与 IPO"
+              },
+              {
+                "scenario": "Base (中性)",
+                "price_target": 40.1,
+                "return_pct": 100.2,
+                "probability_pct": 35,
+                "assumptions": "正常化 FCF 40 亿元、WACC 约 10%、g 1%"
+              },
+              {
+                "scenario": "Bear (悲观)",
+                "price_target": 26.6,
+                "return_pct": 32.9,
+                "probability_pct": 30,
+                "assumptions": "2027 FCF -60 亿，2030 年后 30 亿零增长"
+              },
+              {
+                "scenario": "Burn (烧钱)",
+                "price_target": 19.7,
+                "return_pct": -1.6,
+                "probability_pct": 20,
+                "assumptions": "三年再烧约 300 亿元，之后每年 FCF 20 亿"
+              }
+            ],
+            "VIII_recommendation": "可批准但建议分批建仓，控制初始仓位"
+          },
+          "methodology_log": [
+            "Step 1 · 汇总公司/行业/财务快照",
+            "Step 2 · 结合 DCF/Comps 形成估值结论",
+            "Step 3 · 构建三情景回报",
+            "Step 4 · 出具建议: 可批准但建议分批建仓，控制初始仓位"
+          ]
+        },
+        "unit_economics": {
+          "method": "Margin Decomposition",
+          "business_type": "non-recurring",
+          "revenue_yi": 1427.76,
+          "gross_margin_pct": 55.0,
+          "opex_pct_of_rev": 42.0,
+          "net_margin_pct": 13.0,
+          "waterfall": [
+            {
+              "stage": "收入",
+              "value": 100,
+              "label": "100%"
+            },
+            {
+              "stage": "毛利",
+              "value": 55.0,
+              "label": "55%"
+            },
+            {
+              "stage": "税前",
+              "value": 17.333333333333332,
+              "label": "17%"
+            },
+            {
+              "stage": "净利",
+              "value": 13.0,
+              "label": "13%"
+            }
+          ],
+          "methodology_log": [
+            "Step 1 · 营收 1427.8 亿",
+            "Step 2 · 毛利率 55% · 运营费率 42% · 净利率 13%"
+          ]
+        },
+        "value_creation_plan": {
+          "method": "Value Creation Plan (EBITDA Bridge)",
+          "current_ebitda_yi": 310.28,
+          "current_margin_pct": 21.7,
+          "levers": [
+            {
+              "category": "Revenue · Organic Growth",
+              "lever": "现有市场渗透率提升",
+              "current_state": "市场份额 ~—%",
+              "target_state": "5 年内提升 3pp",
+              "ebitda_impact_yi": 10.71,
+              "timeline": "Y1-Y5",
+              "confidence": "Medium"
+            },
+            {
+              "category": "Revenue · Cross-Sell",
+              "lever": "新产品交叉销售",
+              "current_state": "核心产品",
+              "target_state": "5 年新增 20% 营收占比",
+              "ebitda_impact_yi": 57.11,
+              "timeline": "Y2-Y5",
+              "confidence": "Medium"
+            },
+            {
+              "category": "Margin · Pricing Power",
+              "lever": "定价优化",
+              "current_state": "毛利率 55%",
+              "target_state": "+300bps",
+              "ebitda_impact_yi": 42.83,
+              "timeline": "Y1-Y3",
+              "confidence": "High"
+            },
+            {
+              "category": "Margin · COGS",
+              "lever": "采购集中 + 供应链优化",
+              "current_state": "多点采购",
+              "target_state": "−200bps COGS",
+              "ebitda_impact_yi": 28.56,
+              "timeline": "Y1-Y2",
+              "confidence": "High"
+            },
+            {
+              "category": "Capital Efficiency",
+              "lever": "营运资本优化",
+              "current_state": "存货周转 —",
+              "target_state": "存货周转 +20%",
+              "ebitda_impact_yi": 14.28,
+              "timeline": "Y1-Y3",
+              "confidence": "Medium"
+            }
+          ],
+          "total_uplift_yi": 153.49,
+          "target_ebitda_yi": 463.77,
+          "target_margin_pct": 32.5,
+          "hundred_day_priorities": [
+            "Day 30 · 财务 QoE 验证",
+            "Day 60 · 新管理层招募",
+            "Day 90 · 季度 KPI 仪表盘上线"
+          ],
+          "methodology_log": [
+            "Step 1 · 现 EBITDA 310.3 亿 (22% 利润率)",
+            "Step 2 · 5 大杠杆合计加厚 153.5 亿",
+            "Step 3 · 目标 EBITDA 463.8 亿 (32%)"
+          ],
+          "agent_note": "脚本 EBITDA 310 亿为 2025 年净利反推值；2026Q3 单季经调整 EBITDA 仅 38.94 亿元，该计划仅作方法演示，不进入结论"
+        },
+        "dd_checklist": {
+          "method": "Due Diligence Checklist",
+          "workstreams": [
+            {
+              "workstream": "财务尽调 (Financial DD)",
+              "items": [
+                {
+                  "item": "5 年营收 / 净利历史",
+                  "status": "✅ 已有数据"
+                },
+                {
+                  "item": "ROE / 毛利 / 净利率",
+                  "status": "❌ 缺失"
+                },
+                {
+                  "item": "资产负债率",
+                  "status": "✅ 已有数据"
+                },
+                {
+                  "item": "自由现金流",
+                  "status": "❌ 缺失"
+                },
+                {
+                  "item": "审计意见 / 会计政策",
+                  "status": "⚪ 需人工核查"
+                }
+              ]
+            },
+            {
+              "workstream": "商业尽调 (Commercial DD)",
+              "items": [
+                {
+                  "item": "市场规模 (TAM)",
+                  "status": "❌ 缺失"
+                },
+                {
+                  "item": "竞争格局",
+                  "status": "✅ 已有数据"
+                },
+                {
+                  "item": "客户集中度",
+                  "status": "⚪ 需年报披露"
+                },
+                {
+                  "item": "上下游分析",
+                  "status": "✅ 已有数据"
+                }
+              ]
+            },
+            {
+              "workstream": "法律尽调 (Legal DD)",
+              "items": [
+                {
+                  "item": "股权结构",
+                  "status": "❌ 缺失"
+                },
+                {
+                  "item": "重大诉讼",
+                  "status": "⚪ 需披露核查"
+                },
+                {
+                  "item": "关联交易",
+                  "status": "⚪ 需年报披露"
+                },
+                {
+                  "item": "股权质押 / 内部交易",
+                  "status": "❌ 缺失"
+                }
+              ]
+            },
+            {
+              "workstream": "运营尽调 (Operational DD)",
+              "items": [
+                {
+                  "item": "护城河评估",
+                  "status": "✅ 已有数据"
+                },
+                {
+                  "item": "研发投入",
+                  "status": "⚪ 需年报披露"
+                },
+                {
+                  "item": "管理层背景",
+                  "status": "⚪ 需人工核查"
+                },
+                {
+                  "item": "ESG 评级",
+                  "status": "⚪ 需第三方数据"
+                }
+              ]
+            },
+            {
+              "workstream": "市场尽调 (Market DD)",
+              "items": [
+                {
+                  "item": "政策环境",
+                  "status": "✅ 已有数据"
+                },
+                {
+                  "item": "舆情扫描",
+                  "status": "✅ 已有数据"
+                },
+                {
+                  "item": "事件驱动监控",
+                  "status": "❌ 缺失"
+                },
+                {
+                  "item": "杀猪盘排查",
+                  "status": "✅ 已有数据"
+                }
+              ]
+            }
+          ],
+          "total_items": 21,
+          "items_auto_verified": 8,
+          "completion_pct": 38.0,
+          "manual_review_required": 13,
+          "methodology_log": [
+            "Step 1 · 生成 5 大工作流 21 条清单",
+            "Step 2 · 自动命中 8 条 (38.0%)",
+            "Step 3 · 剩余 13 条需人工复核"
+          ]
+        },
+        "competitive_analysis": {
+          "method": "Competitive Analysis (Porter + BCG)",
+          "data_quality": "unavailable",
+          "porter_note": "护城河有效评分不足，Porter 五力与行业吸引力暂不评估",
+          "porter_five_forces": {},
+          "industry_attractiveness_pct": null,
+          "bcg_position": {
+            "category": "未评估",
+            "market_share_pct": null,
+            "market_growth_pct": null,
+            "strategic_action": "市场份额或行业增速缺失，暂不判断"
+          },
+          "methodology_log": [
+            "Step 1 · 护城河有效评分不足，Porter 五力未评估",
+            "Step 2 · BCG 定位 未评估 — 市场份额或行业增速缺失，暂不判断"
+          ]
+        },
+        "portfolio_rebalance": {
+          "method": "Portfolio Rebalance Analysis",
+          "portfolio_total_yuan": 10000.0,
+          "drift_rows": [
+            {
+              "asset_class": "A股蓝筹",
+              "target_pct": 30,
+              "current_pct": 0.0,
+              "drift_pct": -30.0,
+              "dollar_drift_yuan": -3000.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "A股成长",
+              "target_pct": 25,
+              "current_pct": 100.0,
+              "drift_pct": 75.0,
+              "dollar_drift_yuan": 7500.0,
+              "action": "减持"
+            },
+            {
+              "asset_class": "港股",
+              "target_pct": 15,
+              "current_pct": 0.0,
+              "drift_pct": -15.0,
+              "dollar_drift_yuan": -1500.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "美股",
+              "target_pct": 10,
+              "current_pct": 0.0,
+              "drift_pct": -10.0,
+              "dollar_drift_yuan": -1000.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "债券/货币",
+              "target_pct": 15,
+              "current_pct": 0.0,
+              "drift_pct": -15.0,
+              "dollar_drift_yuan": -1500.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "现金",
+              "target_pct": 5,
+              "current_pct": 0.0,
+              "drift_pct": -5.0,
+              "dollar_drift_yuan": -500.0,
+              "action": "维持"
+            }
+          ],
+          "needs_rebalance": true,
+          "rebalance_trades": [
+            {
+              "asset_class": "A股蓝筹",
+              "target_pct": 30,
+              "current_pct": 0.0,
+              "drift_pct": -30.0,
+              "dollar_drift_yuan": -3000.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "A股成长",
+              "target_pct": 25,
+              "current_pct": 100.0,
+              "drift_pct": 75.0,
+              "dollar_drift_yuan": 7500.0,
+              "action": "减持"
+            },
+            {
+              "asset_class": "港股",
+              "target_pct": 15,
+              "current_pct": 0.0,
+              "drift_pct": -15.0,
+              "dollar_drift_yuan": -1500.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "美股",
+              "target_pct": 10,
+              "current_pct": 0.0,
+              "drift_pct": -10.0,
+              "dollar_drift_yuan": -1000.0,
+              "action": "买入"
+            },
+            {
+              "asset_class": "债券/货币",
+              "target_pct": 15,
+              "current_pct": 0.0,
+              "drift_pct": -15.0,
+              "dollar_drift_yuan": -1500.0,
+              "action": "买入"
+            }
+          ],
+          "methodology_log": [
+            "Step 1 · 组合总值 ¥10,000",
+            "Step 2 · 6 个资产类别漂移检查",
+            "Step 3 · 需再平衡: True"
+          ]
+        },
+        "summary": {
+          "ic_recommendation": "🟡 建议通过 (CONDITIONAL PASS)",
+          "bcg_position": "未评估",
+          "industry_attractiveness": null,
+          "dd_completion_pct": 38.0,
+          "value_creation_uplift_yi": 153.49,
+          "unit_economics_verdict": "—"
+        }
+      },
+      "source": "compute:deep_analysis_methods (6 PE/IB/WM methods)",
+      "fallback": false
+    }
+  },
+  "fund_managers": [],
+  "similar_stocks": [],
+  "_integrity": {
+    "ok": false,
+    "critical_missing": true,
+    "missing_critical": [
+      {
+        "dim": "0_basic",
+        "path": "name",
+        "label": "公司名称"
+      }
+    ],
+    "missing_optional": [
+      {
+        "dim": "10_valuation",
+        "path": "pe_quantile",
+        "label": "PE 5 年分位"
+      },
+      {
+        "dim": "10_valuation",
+        "path": "pb_quantile",
+        "label": "PB 5 年分位"
+      },
+      {
+        "dim": "7_industry",
+        "path": "growth",
+        "label": "行业增速"
+      }
+    ],
+    "missing_enrichment": [],
+    "fallback_dims": [
+      {
+        "dim": "7_industry",
+        "reason": "unknown"
+      },
+      {
+        "dim": "6_research",
+        "reason": "unknown"
+      },
+      {
+        "dim": "8_materials",
+        "reason": "unknown"
+      },
+      {
+        "dim": "13_policy",
+        "reason": "unknown"
+      },
+      {
+        "dim": "12_capital_flow",
+        "reason": "unknown"
+      },
+      {
+        "dim": "19_contests",
+        "reason": "unknown"
+      },
+      {
+        "dim": "3_macro",
+        "reason": "unknown"
+      },
+      {
+        "dim": "9_futures",
+        "reason": "unknown"
+      }
+    ],
+    "coverage_pct": 78.0,
+    "passed_checks": 14,
+    "total_checks": 18
+  }
+}
