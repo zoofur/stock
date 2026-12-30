@@ -41,9 +41,16 @@ nav { min-height: 80px; }
 nav a:last-child, .notes, footer, .info { font-size: 14px; color: var(--muted); }
 .head { margin: 42px 0 6px; justify-content: start; gap: 8px 22px; }
 h1 { font-size: 36px; letter-spacing: -.035em; }
+.views { display: flex; order: 1; border: 1px solid var(--edge); border-radius: 7px; }
+.views button { display: flex; gap: 6px; align-items: center; border: 0; border-radius: 5px; min-height: 40px; }
+.views button:hover { background: var(--line); }
+.views button[aria-pressed="true"] { background: var(--ink); color: var(--field); }
+.views svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 .head p, .notes p { color: var(--muted); font-size: 14px; }
 .notes { max-width: 84ch; margin-left: auto; }
-.notes[open] { flex-basis: 100%; margin-left: 0; }
+.notes[open] { flex-basis: 100%; max-width: 100%; margin-left: 0; order: 2; }
+.notes[open] p { max-width: 84ch; }
+.head:has(.notes[open]) .views { margin-left: auto; }
 .notes summary { width: fit-content; min-height: 38px; padding-block: 5px; color: var(--accent); }
 .notes p { margin-bottom: 6px; }
 .notes a { margin-right: 8px; }
@@ -53,6 +60,8 @@ h1 { font-size: 36px; letter-spacing: -.035em; }
 .periods [aria-pressed="true"], .periods [aria-pressed="true"]:hover { background: var(--ink); color: var(--field); }
 .fields { display: grid; grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)) auto auto; gap: 10px; }
 .fields > * { width: 100%; min-width: 0; }
+.monthly .fields { grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)) auto; }
+.monthly input[name="day"], .legend button { display: none; }
 @media (forced-colors: none) {
   .fields select {
     appearance: none;
@@ -61,9 +70,76 @@ h1 { font-size: 36px; letter-spacing: -.035em; }
     background: var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23182b3f' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
   }
 }
+/* 月份只改变日期范围，筛选项和下方解读与列表共用。 */
+#month-tools, .month-nav, .month-totals, .legend { display: flex; align-items: center; flex-wrap: wrap; }
+#month-tools { margin: 20px 0 14px; gap: 10px; justify-content: space-between; }
+.month-nav { gap: 6px; }
+.month-nav button { min-width: 42px; background: transparent; }
+.month-nav button:hover { background: var(--field); }
+.month-nav button:disabled { opacity: .4; cursor: default; }
+#prev::before, #next::before, .month-picker span::after {
+  content: ""; display: inline-block; width: 7px; height: 7px;
+  border: solid currentColor; border-width: 0 1.6px 1.6px 0; vertical-align: 2px;
+}
+#prev::before { transform: translateX(2px) rotate(135deg); }
+#next::before { transform: translateX(-2px) rotate(-45deg); }
+.month-picker { position: relative; text-align: center; }
+.month-picker span { display: none; font-weight: 600; font-size: 21px; line-height: 44px; min-width: 156px; }
+.month-picker span::after { transform: rotate(45deg); margin-left: 12px; vertical-align: 5px; }
+.month-picker.native span { display: block; }
+.month-picker.native input { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; opacity: 0; }
+.month-picker.native:focus-within { outline: 2px solid var(--accent); border-radius: 4px; }
+.month-picker:hover { color: var(--accent); }
+.month-totals, .legend { gap: 6px 20px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.month-totals span, .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.month-totals b { font-weight: 500; }
+[data-level="重大"] { --dot: #b44936; }
+[data-level="重要"] { --dot: #c47518; }
+[data-level="关注"] { --dot: #79838c; }
+.month-totals [data-level]::before, .preview::before {
+  content: ""; width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--dot);
+}
+#calendar { margin-top: 18px; }
+.weekdays, #days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.weekdays { text-align: center; border-top: 1px solid var(--ink); font-size: 13px; font-weight: 500; padding: 7px 0; }
+.weekdays span:nth-child(n+6) { color: var(--muted); }
+#days { gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.outside { background: #efeee9; }
+.day {
+  position: relative; display: flex; flex-direction: column; gap: 4px; text-align: left; color: var(--muted);
+  border: 0; border-radius: 0; padding: 5px 8px 8px; line-height: 1.4; min-height: 58px; min-width: 0;
+}
+.day:nth-child(7n), .day:nth-child(7n-1) { background: #f6f5f0; }
+.day.has-events { color: var(--ink); }
+.day.as-of, .legend .as-of::before { background: #e3eff8; }
+.day.scheduled, .legend .scheduled::before { border: 1px solid var(--accent); }
+.day.awaiting, .legend .awaiting::before, .month-totals .awaiting::before { border: 1px dashed var(--amber); }
+.day.scheduled, .day.awaiting { margin: -1px; }
+.day:hover { background: #eef3f5; }
+.day:focus-visible, .day[aria-pressed="true"] { outline: 2px solid var(--ink); outline-offset: -2px; z-index: 1; }
+.day[aria-pressed="true"] { background: #e6ecef; }
+.day-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 2px; }
+.day-top time { font-size: 15px; font-variant-numeric: tabular-nums; }
+.has-events time { font-weight: 600; }
+.day-top small, .more { color: var(--accent); font-size: 12px; }
+.preview { display: flex; align-items: start; gap: 5px; font-size: 12px; line-height: 1.35; }
+.preview::before { margin-top: 5px; }
+.preview + .preview { margin-top: 3px; }
+.preview span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; text-wrap: pretty; }
+.more { padding-left: 13px; }
+.legend { justify-content: flex-end; margin-top: 8px; color: var(--muted); font-size: 12px; }
+.legend span::before, .month-totals .awaiting::before { content: ""; width: 12px; height: 12px; border-radius: 2px; }
+.legend .as-of::before { border: 1px solid #aac5da; }
 .info { padding: 14px 0; }
 .info button { padding: 0; min-height: 36px; color: var(--accent); border: 0; background: transparent; }
+#expand { margin-left: auto; }
 #feed { border-top: 1px solid var(--ink); }
+.group-title { font-size: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+#calendar:not([hidden]) ~ #feed article { padding-block: 16px 10px; }
+#calendar:not([hidden]) ~ #feed .when time { display: none; }
+.earlier { padding-left: 12px; border-left: 2px solid var(--accent); margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+.earlier > span { display: block; font-weight: 600; color: var(--ink); }
+.earlier > span:last-child { margin-top: 8px; }
 article { scroll-margin-top: 18px; display: grid; grid-template-columns: 164px minmax(0, 1fr); gap: 24px; padding: 26px 0 18px; border-bottom: 1px solid var(--line); }
 article:target { border-top: 2px solid var(--accent); }
 .when { font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
@@ -75,6 +151,9 @@ article:target { border-top: 2px solid var(--accent); }
 .labels b { color: var(--teal); font-weight: 500; }
 h2 { font-size: 21px; }
 .fact { margin-top: 6px; max-width: 88ch; }
+.check { margin-top: 6px; font-size: 14px; color: var(--muted); }
+[data-range~="pending"] .check, [data-range~="pending"] .labels > span:first-of-type { color: var(--amber); }
+.analysis p + h3 { margin-top: 16px; }
 .story summary { font-size: 14px; color: var(--accent); min-height: 44px; padding: 10px 0; }
 .story summary span { color: var(--muted); margin-left: 16px; }
 .analysis { background: var(--field); border-left: 3px solid var(--teal); padding: 16px 20px; margin: 4px 0 10px; font-size: 15px; }
@@ -88,20 +167,63 @@ li b { font-size: 13px; color: var(--muted); font-weight: 400; margin: 0 12px; w
 #empty { padding: 48px 0; text-align: center; }
 #empty p { margin: 8px 0 18px; color: var(--muted); }
 footer { padding-block: 28px; }
+@media (min-width: 801px) {
+  .head:has(+ #month-tools:not([hidden])) { margin-top: 20px; }
+  #month-tools { margin: 12px 0 10px; }
+  #calendar { margin-top: 12px; }
+}
+@media (min-width: 801px) and (max-height: 800px) {
+  .preview span { -webkit-line-clamp: 1; }
+}
 @media (max-width: 950px) {
   .fields { grid-template-columns: repeat(3, minmax(0,1fr)); }
   article { grid-template-columns: 120px minmax(0,1fr); gap: 16px; }
+  .head { gap: 6px 14px; }
+  .head h1 { font-size: 30px; }
+  .views { margin-left: auto; }
+  .notes { order: 2; margin-left: 0; }
+  .day { padding-inline: 6px; }
+  .month-totals { gap: 10px; }
+}
+@media (max-width: 800px) {
+  .monthly .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .monthly .fields button { display: none; }
+  .legend { margin-top: 0; }
+  .legend button { display: block; min-height: 44px; padding: 0; margin-right: auto; background: transparent; border: 0; color: var(--accent); font-size: 13px; }
+  .day { min-height: 58px; padding: 6px 2px; gap: 2px; }
+  .day-top { justify-content: center; gap: 3px; }
+  .day-top small { font-size: 10px; line-height: 15px; min-width: 15px; background: #e5edf4; border-radius: 4px; text-align: center; }
+  .day-top small span, .preview span, .more { display: none; }
+  .marks { display: flex; justify-content: center; gap: 3px; }
+  .preview::before { width: 5px; height: 5px; margin-top: 1px; }
+  .preview + .preview { margin-top: 0; }
+  .month-totals { width: 100%; justify-content: space-between; }
 }
 @media (max-width: 650px) {
   .shell { width: calc(100% - 40px); }
   nav { min-height: 64px; }
-  .head { margin-top: 24px; gap: 6px; }
+  .head { margin-top: 18px; gap: 4px; }
   .notes { margin-left: 0; }
-  h1 { font-size: 29px; }
+  .head h1 { font-size: 26px; }
+  .head > p { order: 2; font-size: 12px; }
+  .notes { margin-left: auto; font-size: 12px; }
+  .views button { padding-inline: 9px; }
+  .views svg { display: none; }
+  #month-tools { margin: 8px 0 12px; }
+  .month-nav { width: 100%; }
+  #current { margin-left: auto; }
+  .month-picker span { min-width: 132px; font-size: 18px; }
+  .month-totals { font-size: 12px; gap: 4px; }
+  .month-totals span { gap: 3px; }
+  #calendar { margin-top: 12px; }
+  .legend { gap: 12px; }
+  .weekdays { font-size: 12px; }
+  .info { gap: 0 10px; font-size: 13px; }
+  .info button { font-size: 13px; }
   .fields { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
   .fields > * { padding-inline: 6px; }
   .periods { gap: 0; margin: 14px 0 10px; justify-content: space-between; }
-  .periods button { padding-inline: 6px; font-size: 13px; }
+  .periods button { padding-inline: 4px; font-size: 13px; }
   .info { padding-block: 6px; }
   article { display: block; padding-block: 18px 12px; }
   .when { flex-direction: row; align-items: center; gap: 12px; }
@@ -113,42 +235,94 @@ footer { padding-block: 28px; }
   .sources { display: grid; gap: 2px; }
   .sources a { padding-block: 8px; }
 }
+@media (max-width: 374px) {
+  .head h1 { font-size: 23px; }
+  .views button { padding-inline: 7px; }
+  .notes { margin-left: 0; }
+  .month-picker span { min-width: 110px; font-size: 16px; }
+  .month-picker span::after { margin-left: 6px; }
+  .month-nav { gap: 3px; }
+  .month-totals .awaiting::before { display: none; }
+  .month-totals span { gap: 2px; }
+  .day-top { gap: 1px; }
+  .day-top time { font-size: 14px; }
+  .day-top small { min-width: 13px; }
+  .periods { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .periods button { grid-column: span 2; }
+  .periods button:nth-last-child(-n+2) { grid-column: span 3; }
+}
   </style>
 </head>
 <body>
   <header id="top"><nav class="shell"><a class="brand" href="../index.html">研究档案</a><a href="../index.html#reports">查看公司报告</a></nav></header>
   <main class="shell">
     <div class="head"><h1>投资事件日历</h1>
+      <div class="views" role="group" aria-label="事件视图" hidden>
+        <button type="button" data-view="list" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h1m3 0h10M3 10h1m3 0h10M3 15h1m3 0h10"/></svg>列表</button>
+        <button type="button" data-view="month" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v4m8-4v4M2 8h16M6 12h1m3 0h1m3 0h.5M6 15h1m3 0h1"/></svg>月历</button>
+      </div>
     <!-- meta:start -->
-      <p>北京时间 2026 年 12 月 30 日 17:10 截止</p>
+      <p data-as-of="2026-12-30">北京时间 2026 年 12 月 30 日 18:38 截止</p>
       <details class="notes"><summary>收录口径与底稿</summary>
-        <p>按首页 19 家公司核对沪深 12 个、香港 13 个上市代码的公告目录，双重上市合并。另查主管部门发布、公司路演及行业研究。只收录有原文且与研究有关的变化，未收录不代表没有公告。12 月 30 日晚间披露尚未覆盖。</p>
+        <p>本次仅核查 19 家关注公司的 2026 年年报日程。已录入上交所 9 家公司的 A 股预约披露日，未确认其余 10 家的年报日期。港股年度业绩董事会日期不计入年报日程。上次全面汇总截至 12 月 30 日 17:10，覆盖沪深 12 个、香港 13 个上市代码及政策、公司路演和行业研究。18:15 补查保利物业临时股东会和长飞三季度业绩说明会。其余晚间披露未补查。</p>
+        <p>月历标出披露、实质进展和有效日程，同一事件每月只计一次。全月列表按本月最后一个相关日期分组，点选日期可查看当天所有记录。</p>
+        <p>时间窗口随本地汇总更新。日程到期后，结果不明的事项留在“待核实”。重复核查不改变事件日期。</p>
         <p>近七日含截点当天。未来七日从次日算起，同一事项可同时有本周进展和未来日程，全部列表只计一次。双市场公告按较早披露日列示，后续有实质进展则更新日期。市场日程不计入公司条数。</p>
         <p>重大、重要、关注为研究优先级。影响方向和程度是 AI 判断，原报告保留当时结论。</p>
         <a href="data/202612.json">2026 年 12 月底稿</a>
       </details>
     <!-- meta:end -->
     </div>
+    <div id="month-tools" hidden>
+      <div class="month-nav" role="group" aria-label="月份导航">
+        <button type="button" id="prev" aria-label="上月"></button>
+        <label class="month-picker">
+          <span aria-hidden="true"></span>
+          <input type="month" aria-label="选择年月" min="0001-01" max="9999-12" placeholder="YYYY-MM">
+        </label>
+        <button type="button" id="next" aria-label="下月"></button>
+        <button type="button" id="current" title="回到汇总截点所在月">本月</button>
+      </div>
+      <div class="month-totals" aria-live="polite">
+        <strong>全月 <span id="total"></span></strong>
+        <span data-level="重大">重大 <b></b></span>
+        <span data-level="重要">重要 <b></b></span>
+        <span data-level="关注">关注 <b></b></span>
+        <span class="awaiting">待核实 <b></b></span>
+      </div>
+    </div>
     <form id="filters" hidden>
     <!-- controls:start -->
       <div class="periods">
-        <button type="button" data-period="" aria-pressed="true">全部 22</button>
+        <button type="button" data-period="" aria-pressed="true">全部 31</button>
         <button type="button" data-period="today" aria-pressed="false">当日 2</button>
-        <button type="button" data-period="week" aria-pressed="false">近七日 19</button>
+        <button type="button" data-period="week" aria-pressed="false">近七日 28</button>
         <button type="button" data-period="next" aria-pressed="false">未来七日 4</button>
+        <button type="button" data-period="pending" aria-pressed="false">待核实 1</button>
       </div>
       <div class="fields">
-        <select name="company" aria-label="公司"><option value="">全部公司</option><option value="06869.HK">长飞光纤光缆 06869.HK</option><option value="01024.HK">快手科技 01024.HK</option><option value="600584.SH">长电科技 600584.SH</option><option value="09999.HK">网易 09999.HK</option><option value="06049.HK">保利物业 06049.HK</option><option value="09988.HK">阿里巴巴 09988.HK</option><option value="00700.HK">腾讯控股 00700.HK</option><option value="603650.SH">彤程新材 603650.SH</option><option value="00981.HK">中芯国际 00981.HK</option><option value="00168.HK">青岛啤酒 00168.HK</option><option value="06862.HK">海底捞 06862.HK</option><option value="000636.SZ">风华高科 000636.SZ</option><option value="002156.SZ">通富微电 002156.SZ</option><option value="603893.SH">瑞芯微 603893.SH</option><option value="688008.SH">澜起科技 688008.SH</option><option value="603986.SH">兆易创新 603986.SH</option><option value="603125.SH">常青科技 603125.SH</option><option value="001309.SZ">德明利 001309.SZ</option><option value="02498.HK">速腾聚创 02498.HK</option></select> <select name="sector" aria-label="行业"><option value="">全部行业</option><option value="互联网">互联网</option><option value="光通信">光通信</option><option value="半导体制造">半导体制造</option><option value="半导体封测">半导体封测</option><option value="存储芯片">存储芯片</option><option value="市场日程">市场日程</option><option value="智能驾驶">智能驾驶</option><option value="服务器芯片">服务器芯片</option><option value="消费电子">消费电子</option><option value="物业服务">物业服务</option></select> <select name="kind" aria-label="类型"><option value="">全部类型</option><option value="公司治理">公司治理</option><option value="公司经营">公司经营</option><option value="市场日程">市场日程</option><option value="投资者关系">投资者关系</option><option value="政策法规">政策法规</option><option value="股东行为">股东行为</option><option value="行业变化">行业变化</option><option value="资本运作">资本运作</option><option value="风险事件">风险事件</option></select> <select name="level" aria-label="级别"><option value="">全部级别</option><option value="重大">重大</option><option value="重要">重要</option><option value="关注">关注</option></select>
+        <select name="company" aria-label="公司"><option value="">全部公司</option><option value="06869.HK">长飞光纤光缆 06869.HK</option><option value="01024.HK">快手科技 01024.HK</option><option value="600584.SH">长电科技 600584.SH</option><option value="09999.HK">网易 09999.HK</option><option value="06049.HK">保利物业 06049.HK</option><option value="09988.HK">阿里巴巴 09988.HK</option><option value="00700.HK">腾讯控股 00700.HK</option><option value="603650.SH">彤程新材 603650.SH</option><option value="00981.HK">中芯国际 00981.HK</option><option value="00168.HK">青岛啤酒 00168.HK</option><option value="06862.HK">海底捞 06862.HK</option><option value="000636.SZ">风华高科 000636.SZ</option><option value="002156.SZ">通富微电 002156.SZ</option><option value="603893.SH">瑞芯微 603893.SH</option><option value="688008.SH">澜起科技 688008.SH</option><option value="603986.SH">兆易创新 603986.SH</option><option value="603125.SH">常青科技 603125.SH</option><option value="001309.SZ">德明利 001309.SZ</option><option value="02498.HK">速腾聚创 02498.HK</option></select> <select name="sector" aria-label="行业"><option value="">全部行业</option><option value="互联网">互联网</option><option value="光通信">光通信</option><option value="半导体制造">半导体制造</option><option value="半导体封测">半导体封测</option><option value="存储芯片">存储芯片</option><option value="市场日程">市场日程</option><option value="智能驾驶">智能驾驶</option><option value="服务器芯片">服务器芯片</option><option value="消费电子">消费电子</option><option value="物业服务">物业服务</option><option value="电子材料">电子材料</option><option value="精细化工">精细化工</option><option value="食品饮料">食品饮料</option></select> <select name="kind" aria-label="类型"><option value="">全部类型</option><option value="公司治理">公司治理</option><option value="公司经营">公司经营</option><option value="市场日程">市场日程</option><option value="年报披露">年报披露</option><option value="投资者关系">投资者关系</option><option value="政策法规">政策法规</option><option value="股东行为">股东行为</option><option value="行业变化">行业变化</option><option value="资本运作">资本运作</option><option value="风险事件">风险事件</option></select> <select name="level" aria-label="级别"><option value="">全部级别</option><option value="重大">重大</option><option value="重要">重要</option><option value="关注">关注</option></select>
         <input name="day" type="date" aria-label="信息或日程日期">
         <button type="reset">清除筛选</button>
       </div>
     <!-- controls:end -->
     </form>
+    <section id="calendar" aria-label="事件月历" hidden>
+      <div class="weekdays" aria-hidden="true">
+        <span>周一</span><span>周二</span><span>周三</span><span>周四</span><span>周五</span><span>周六</span><span>周日</span>
+      </div>
+      <div id="days" role="group" aria-label="选择日期"></div>
+      <div class="legend">
+        <button type="reset" form="filters">清除筛选</button>
+        <span class="as-of">汇总日</span><span class="scheduled">未来日程</span><span class="awaiting">待核实</span>
+      </div>
+    </section>
     <div class="info" hidden>
       <p role="status" aria-live="polite"></p>
+      <button type="button" id="whole" hidden>查看全月</button>
       <button type="button" id="expand">展开全部解读</button>
     </div>
-    <noscript>以下为本期及历史归档，展开条目可看 AI 解读与来源。筛选需启用 JavaScript。</noscript>
+    <noscript>以下为本期及历史归档，展开条目可看 AI 解读与来源。月历和筛选需启用 JavaScript。</noscript>
     <div id="feed">
     <!-- entries:start -->
       <article id="gb-47955" data-company="02498.HK" data-sector="智能驾驶" data-level="重大" data-kind="政策法规" data-day="2026-12-30 2027-01-01" data-display="2026-12-30" data-range="today week next">
@@ -168,12 +342,12 @@ footer { padding-block: 28px; }
           </details>
         </div>
       </article>
-      <article id="poly-egm-202612" data-company="06049.HK" data-sector="物业服务" data-level="重要" data-kind="公司治理" data-day="2026-12-15 2026-12-30" data-display="2026-12-30" data-range="today week">
+      <article id="poly-egm-202612" data-company="06049.HK" data-sector="物业服务" data-level="重要" data-kind="公司治理" data-day="2026-12-15 2026-12-30" data-display="2026-12-30" data-range="today week pending">
         <div class="when"><time datetime="2026-12-30">2026-12-30</time><span>重要</span></div>
         <div class="story">
-          <div class="labels"><b>公司治理</b><span>待核结果</span><span>信息日期 2026-12-15　日程 2026-12-30</span></div>
+          <div class="labels"><b>公司治理</b><span>待核实</span><span>信息日期 2026-12-15　日程 2026-12-30</span></div>
           <h2>保利物业临时股东会，关联交易上限待核</h2>
-          <p class="fact">按通知，会议定于 12 月 30 日 10 时召开，议题包括 2027 至 2029 年物业管理、案场协销及其他增值服务关联交易的年度上限。截至本期截点，尚未核实表决结果。</p>
+          <p class="fact">按通知，会议定于 12 月 30 日 10 时召开，议题包括 2027 至 2029 年物业管理、案场协销及其他增值服务关联交易的年度上限。截至本期截点，尚未核实表决结果。</p><p class="check">核查于 2026-12-30 18:15　复查披露易 12 月 15 日至 30 日保利物业公告，尚未检索到本次投票结果。继续跟踪各项议案及表决比例。</p>
           <details>
             <summary>AI 解读与原文<span>保利物业</span></summary>
             <div class="analysis">
@@ -409,15 +583,15 @@ footer { padding-block: 28px; }
       <article id="yofc-q3-call" data-company="06869.HK" data-sector="光通信" data-level="重要" data-kind="投资者关系" data-day="2026-12-25" data-display="2026-12-25" data-range="week">
         <div class="when"><time datetime="2026-12-25">2026-12-25</time><span>重要</span></div>
         <div class="story">
-          <div class="labels"><b>投资者关系</b><span>会后实录</span></div>
+          <div class="labels"><b>投资者关系</b><span>已发生</span></div>
           <h2>长飞业绩会称订单饱满，数据中心光纤供应仍紧</h2>
-          <p class="fact">管理层称产能利用率仍高，AI 数据中心相关产品供应偏紧，暂未看到客户需求出现趋势性变化。公司表示运营商本轮普通光缆集采单价较上轮提高，同时提示毛利率会受供需和产品组合影响。</p>
+          <p class="fact">长飞在三季度业绩说明会上称，订单饱满，产能利用率保持高位，AI 数据中心相关产品供应仍紧，暂未观察到客户需求趋势变化。运营商本轮普通光缆集采单价较上轮提高。公司披露 2026 年前三季度毛利率约 55.3%，第三季度约 57.4%，后续仍受供需和产品结构影响。</p><p class="check">核查于 2026-12-30 18:15　已核对 12 月 25 日会后实录，管理层未给出具体产能利用率或未来毛利率承诺。</p>
           <details>
             <summary>AI 解读与原文<span>长飞光纤光缆</span></summary>
             <div class="analysis">
-              <h3>AI 影响分析　短中期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>偏正面，影响程度高</b>短期需求得到管理层反馈支持，集采报价仍需按中标份额、实际交付和结算口径核对。</li></ul>
-              <p><strong>研究判断</strong>近期订单支撑景气判断，但三季度毛利率不能直接外推。需结合同业扩产和现金回收检验利润持续性。</p>
-              <p><strong>后续观察</strong>关注光棒新增供给、运营商订单交付、应收和存货周转。</p>
+              <h3>AI 影响分析　短中期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>偏正面，影响程度高</b>订单和产能利用率支持短期需求判断。集采报价还需结合中标份额、交付和结算核对，不能直接计作收入。</li></ul>
+              <p><strong>研究判断</strong>暂不调整 11 月 30 日报告中 2027 年归母净利润 85 亿元、现金转化率 80% 的基准假设。单季毛利率不足以证明高售价能持续，订单反馈也未验证回款。这些假设来自原报告，并非公司指引。</p>
+              <p><strong>后续观察</strong>跟踪光棒扩产、运营商交付单价与产品结构，用应收账款、存货周转和经营现金流验证现金转化率。</p><h3>此前记录</h3><ul><li data-date="2026-12-25" data-title="长飞业绩会称订单饱满，数据中心光纤供应仍紧">2026-12-25　会后实录　管理层称产能利用率仍高，AI 数据中心相关产品供应偏紧，暂未看到客户需求出现趋势性变化。公司表示运营商本轮普通光缆集采单价较上轮提高，同时提示毛利率会受供需和产品组合影响。<p><strong>原判断</strong>近期订单支撑景气判断，但三季度毛利率不能直接外推。需结合同业扩产和现金回收检验利润持续性。</p></li></ul>
               <div class="sources"><a href="https://roadshow.cnstock.com/fbh/cfgx202603" target="_blank" rel="noopener noreferrer">中国证券网路演实录 2026-12-25</a> <a href="https://static.cninfo.com.cn/finalpage/2026-12-19/1225733080.PDF" target="_blank" rel="noopener noreferrer">巨潮资讯会议预告 2026-12-19</a></div>
             </div>
           </details>
@@ -470,6 +644,159 @@ footer { padding-block: 28px; }
               <p><strong>研究判断</strong>不改变对服务器平台升级的判断，分开核算股份支付费用和股数。</p>
               <p><strong>后续观察</strong>核对年报激励成本及加权平均股数。</p>
               <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401053_c.pdf" target="_blank" rel="noopener noreferrer">港交所归属结果 2026-12-24</a> <a href="https://pdf.dfcfw.com/pdf/H2_AN202612241833097588_1.pdf" target="_blank" rel="noopener noreferrer">A 股公告 2026-072（东财转载） 2026-12-25</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-601869-2026" data-company="06869.HK" data-sector="光通信" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-03-27" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-03-27</span></div>
+          <h2>长飞光纤光缆 2026 年 A 股年报预约披露</h2>
+          <p class="fact">长飞光纤光缆（601869.SH）预约于 2027 年 3 月 27 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>长飞光纤光缆</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>待观察，影响程度中</b>光纤价格和产品结构决定毛利率能否维持。</li></ul>
+              <p><strong>研究判断</strong>在核实回款和库存前，维持原有盈利假设。</p>
+              <p><strong>后续观察</strong>对照三季报，核查光传输产品毛利率、应收账款、存货和经营现金流。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（601869，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-600600-2026" data-company="00168.HK" data-sector="食品饮料" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-03-31" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-03-31</span></div>
+          <h2>青岛啤酒 2026 年 A 股年报预约披露</h2>
+          <p class="fact">青岛啤酒（600600.SH）预约于 2027 年 3 月 31 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>青岛啤酒</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=00168.HK#company-00168.HK">青岛啤酒</a><b>待观察，影响程度中</b>销量和吨酒收入影响利润，现金流决定分红空间。</li></ul>
+              <p><strong>研究判断</strong>预约未提供分红方案，暂不调整股息假设。</p>
+              <p><strong>后续观察</strong>核对销量、吨酒收入、扣非净利润及自由现金流对派息的覆盖程度。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（600600，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-688008-2026" data-company="688008.SH" data-sector="服务器芯片" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-03-31" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-03-31</span></div>
+          <h2>澜起科技 2026 年 A 股年报预约披露</h2>
+          <p class="fact">澜起科技（688008.SH）预约于 2027 年 3 月 31 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>澜起科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=688008.SH#company-688008.SH">澜起科技</a><b>待观察，影响程度中</b>互连类芯片的收入和毛利率影响主营利润。</li></ul>
+              <p><strong>研究判断</strong>维持原有盈利判断，待年报验证利润增长能否带来相应回款。</p>
+              <p><strong>后续观察</strong>比较互连类芯片收入增速、扣非净利润与经营现金流。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（688008，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-688981-2026" data-company="00981.HK" data-sector="半导体制造" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-03-31" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-03-31</span></div>
+          <h2>中芯国际 2026 年 A 股年报预约披露</h2>
+          <p class="fact">中芯国际（688981.SH）预约于 2027 年 3 月 31 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>中芯国际</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=00981.HK#company-00981.HK">中芯国际</a><b>待观察，影响程度中</b>产能利用率和折旧费用影响晶圆代工毛利率。</li></ul>
+              <p><strong>研究判断</strong>沿用原毛利率假设，待披露后对照四季度指引。</p>
+              <p><strong>后续观察</strong>核对四季度收入、毛利率和全年资本开支、经营现金流。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（688981，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-603986-2026" data-company="603986.SH" data-sector="存储芯片" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-04-01" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-04-01</span></div>
+          <h2>兆易创新 2026 年 A 股年报预约披露</h2>
+          <p class="fact">兆易创新（603986.SH）预约于 2027 年 4 月 1 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>兆易创新</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=603986.SH#company-603986.SH">兆易创新</a><b>待观察，影响程度中</b>存储产品毛利率和投资损益对利润的影响需分开评估。</li></ul>
+              <p><strong>研究判断</strong>继续以扣非利润观察主营表现，暂不调整估值。</p>
+              <p><strong>后续观察</strong>核对存储芯片毛利率、存货跌价准备及归母与扣非净利润差额。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（603986，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-600584-2026" data-company="600584.SH" data-sector="半导体封测" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-04-10" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-04-10</span></div>
+          <h2>长电科技 2026 年 A 股年报预约披露</h2>
+          <p class="fact">长电科技（600584.SH）预约于 2027 年 4 月 10 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>长电科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=600584.SH#company-600584.SH">长电科技</a><b>待观察，影响程度中</b>封测产能利用率会影响单位成本和毛利率。</li></ul>
+              <p><strong>研究判断</strong>暂不提高先进封装业务的利润贡献假设。</p>
+              <p><strong>后续观察</strong>核对收入与扣非净利润增速、毛利率、资本开支和经营现金流。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（600584，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-603125-2026" data-company="603125.SH" data-sector="精细化工" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-04-16" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-04-16</span></div>
+          <h2>常青科技 2026 年 A 股年报预约披露</h2>
+          <p class="fact">常青科技（603125.SH）预约于 2027 年 4 月 16 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>常青科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=603125.SH#company-603125.SH">常青科技</a><b>待观察，影响程度中</b>新增产能的销量和毛利决定扩产回报。</li></ul>
+              <p><strong>研究判断</strong>维持原有扩产回报假设，待核实投产和销售进度。</p>
+              <p><strong>后续观察</strong>核对在建工程转固、产销量、毛利率和经营现金流。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（603125，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-603893-2026" data-company="603893.SH" data-sector="消费电子" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-04-20" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-04-20</span></div>
+          <h2>瑞芯微 2026 年 A 股年报预约披露</h2>
+          <p class="fact">瑞芯微（603893.SH）预约于 2027 年 4 月 20 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>瑞芯微</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=603893.SH#company-603893.SH">瑞芯微</a><b>待观察，影响程度中</b>应收款和存货变化会影响芯片业务的现金回收。</li></ul>
+              <p><strong>研究判断</strong>维持原利润率判断，待核实四季度回款。</p>
+              <p><strong>后续观察</strong>比较经营现金流与净利润，检查应收账款和存货周转。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（603893，2026 年年报） 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="annual-603650-2026" data-company="603650.SH" data-sector="电子材料" data-level="重要" data-kind="年报披露" data-day="2026-12-24 2027-04-26" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>年报披露</b><span>已预约</span><span>信息日期 2026-12-24　日程 2027-04-26</span></div>
+          <h2>彤程新材 2026 年 A 股年报预约披露</h2>
+          <p class="fact">彤程新材（603650.SH）预约于 2027 年 4 月 26 日披露 2026 年 A 股年度报告。</p><p class="check">核查于 2026-12-30 18:38　上交所首次预约日未变，实际披露日尚为空，未列具体时刻。</p>
+          <details>
+            <summary>AI 解读与原文<span>彤程新材</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=603650.SH#company-603650.SH">彤程新材</a><b>待观察，影响程度中</b>电子材料业务利润和扩产支出共同影响自由现金流。</li></ul>
+              <p><strong>研究判断</strong>维持原估值假设，待验证电子材料业务的盈利持续性。</p>
+              <p><strong>后续观察</strong>核对电子材料分部利润、资本开支和自由现金流。</p>
+              <div class="sources"><a href="https://www.sse.com.cn/disclosure/listedinfo/periodic/index.shtml" target="_blank" rel="noopener noreferrer">上交所定期报告预约情况（603650，2026 年年报） 2026-12-24</a></div>
             </div>
           </details>
         </div>
@@ -542,24 +869,60 @@ footer { padding-block: 28px; }
   const feed = document.getElementById('feed');
   const entries = Array.from(feed.querySelectorAll('article'));
   const empty = document.getElementById('empty');
+  const views = document.querySelector('.views');
+  const calendar = document.getElementById('calendar');
+  const tools = document.getElementById('month-tools');
+  const picker = tools.querySelector('input');
+  const grid = document.getElementById('days');
+  const whole = document.getElementById('whole');
+  const asOf = document.querySelector('[data-as-of]').dataset.asOf;
+  const levels = Array.from(tools.querySelectorAll('[data-level]'));
+  const weekday = Array.from(document.querySelectorAll('.weekdays span'), el => el.textContent);
+  const dayInput = form.elements.day;
+  let month = asOf.slice(0, 7);
   let range = '';
   let visible = [];
 
+  // 日期索引来自已有正文。保留每个历史披露日，只有最新版本的日程有效。
+  const dates = new Map();
+  for (const row of entries) {
+    const [date, on] = row.dataset.day.split(' ');
+    const past = new Map();
+    for (const old of row.querySelectorAll('li[data-date]')) {
+      if (old.dataset.date !== date && !past.has(old.dataset.date)) past.set(old.dataset.date, old);
+    }
+    const days = new Set([date, ...past.keys()]);
+    if (on) days.add(on);
+    const pending = row.dataset.range.includes('pending') ? (on || date) : '';
+    dates.set(row, {date, on, days, past, pending, title: row.querySelector('h2').textContent});
+  }
+
+  function validMonth(value) {
+    return /^(?!0000)\d{4}-(0[1-9]|1[0-2])$/.test(value);
+  }
+
   function readUrl() {
     const params = new URL(location.href).searchParams;
+    calendar.hidden = params.get('view') !== 'month';
     range = periods.find(b => b.dataset.period === params.get('range'))?.dataset.period || '';
     for (const field of fields) {
       field.value = params.get(field.name) || '';
       if (field.selectedIndex === -1) field.selectedIndex = 0;
     }
-    if (form.elements.day.value) range = '';
+    if (dayInput.value.length > 10) dayInput.value = '';
+    const requested = dayInput.value.slice(0, 7) || params.get('month');
+    month = validMonth(requested) ? requested : asOf.slice(0, 7);
+    if (dayInput.value || !calendar.hidden) range = '';
   }
 
   function writeUrl() {
     const url = new URL(location.href);
     url.hash = '';
     url.search = '';
-    if (range) url.searchParams.set('range', range);
+    if (!calendar.hidden) {
+      url.searchParams.set('view', 'month');
+      url.searchParams.set('month', month);
+    } else if (range) url.searchParams.set('range', range);
     for (const field of fields) {
       if (field.value) url.searchParams.set(field.name, field.value);
     }
@@ -572,30 +935,161 @@ footer { padding-block: 28px; }
     expand.textContent = visible.every(row => row.querySelector('details').open) ? '收起全部解读' : '展开全部解读';
   }
 
-  // 同一记录可在披露日和实施日命中。切换窗口时只改变排序和显示的主日期。
-  function render() {
-    const day = form.elements.day.value;
-    const active = fields.filter(f => f.name !== 'day' && f.value);
-    const matches = entries.filter(row => active.every(f => row.dataset[f.name].split(/[ 、]/).includes(f.value)));
+  // 同一事项的披露日、日程和后续进展都可查阅，列表保持原有七日窗口。
+  function listRows(matches, day) {
     for (const b of periods) {
       const period = b.dataset.period;
       b.setAttribute('aria-pressed', String(!day && period === range));
       const count = matches.filter(row => !period || row.dataset.range.split(' ').includes(period)).length;
       b.textContent = b.textContent.replace(/\d+$/, count);
     }
-    for (const row of entries) row.hidden = true;
-    visible = matches.filter(row => {
-      const match = day ? row.dataset.day.split(' ').includes(day) : !range || row.dataset.range.split(' ').includes(range);
-      row.hidden = !match;
-      if (row.hidden) return false;
+    const result = new Map();
+    for (const row of matches) {
+      const {days, on} = dates.get(row);
+      if (day ? !days.has(day) : range && !row.dataset.range.split(' ').includes(range)) continue;
+      result.set(row, day || (range === 'next' ? on : row.dataset.display));
+    }
+    return result;
+  }
+
+  function span(text, className) {
+    const el = document.createElement('span');
+    el.textContent = text;
+    if (className) el.className = className;
+    return el;
+  }
+
+  function dayCell(date, rows, selected) {
+    const cell = document.createElement('button');
+    cell.type = 'button';
+    cell.className = 'day';
+    cell.dataset.day = date;
+    cell.setAttribute('aria-pressed', String(date === selected));
+    const top = span('', 'day-top');
+    const time = document.createElement('time');
+    time.dateTime = date;
+    time.textContent = Number(date.slice(-2));
+    top.append(time);
+    cell.append(top);
+    const labels = [date, rows.length + ' 条事件'];
+    if (date === asOf) {
+      cell.classList.add('as-of');
+      labels.push('汇总日');
+    }
+    if (rows.length) {
+      cell.classList.add('has-events');
+      const count = document.createElement('small');
+      count.append(String(rows.length), span(' 条'));
+      top.append(count);
+      const marks = span('', 'marks');
+      for (const row of rows) {
+        const {on, past, pending, title} = dates.get(row);
+        const headline = past.get(date)?.dataset.title || title;
+        if (date === on && on > asOf) cell.classList.add('scheduled');
+        if (date === pending) cell.classList.add('awaiting');
+        if (marks.childElementCount >= 3) continue;
+        const preview = span('', 'preview');
+        preview.dataset.level = row.dataset.level;
+        preview.append(span(headline.split('，')[0]));
+        marks.append(preview);
+        labels.push(row.dataset.level + '，' + headline);
+      }
+      cell.append(marks);
+      if (rows.length > 3) cell.append(span('+ 其余 ' + (rows.length - 3) + ' 条', 'more'));
+      if (cell.classList.contains('scheduled')) labels.push('未来日程');
+      if (cell.classList.contains('awaiting')) labels.push('待核实');
+      cell.title = labels.join('\n');
+    }
+    cell.setAttribute('aria-label', labels.join('，'));
+    return cell;
+  }
+
+  // 日期均为北京时间的自然日。仅用 UTC 做日历运算，避免浏览器时区造成日期偏移。
+  function monthRows(matches, day) {
+    const [year, number] = month.split('-').map(Number);
+    picker.value = month;
+    picker.previousElementSibling.textContent = year + ' 年 ' + number + ' 月';
+    document.getElementById('prev').disabled = month === '0001-01';
+    document.getElementById('next').disabled = month === '9999-12';
+    const days = new Map();
+    const result = new Map();
+    const ordered = levels.flatMap(el => matches.filter(row => row.dataset.level === el.dataset.level));
+    // 日期格按日收录。全月明细按当月最后一次出现的日期分组，每个 ID 只展示一篇。
+    for (const row of ordered) {
+      for (const date of dates.get(row).days) {
+        if (date.slice(0, 7) !== month) continue;
+        if (!days.has(date)) days.set(date, []);
+        days.get(date).push(row);
+        if (date > (result.get(row) || '')) result.set(row, date);
+      }
+    }
+    const all = Array.from(result.keys());
+    document.getElementById('total').textContent = all.length;
+    for (const el of levels) {
+      el.querySelector('b').textContent = all.filter(row => row.dataset.level === el.dataset.level).length;
+    }
+    tools.querySelector('.awaiting b').textContent = all.filter(row => dates.get(row).pending.startsWith(month)).length;
+
+    const focus = document.activeElement.dataset.day;
+    const cells = document.createDocumentFragment();
+    const cursor = new Date(month + '-01T00:00:00Z');
+    const offset = (cursor.getUTCDay() + 6) % 7;
+    for (let i = 0; i < offset; i++) cells.append(span('', 'outside'));
+    while (cursor.getUTCMonth() === number - 1) {
+      const date = cursor.toISOString().slice(0, 10);
+      cells.append(dayCell(date, days.get(date) || [], day));
+      cursor.setUTCDate(cursor.getUTCDate() + 1);
+    }
+    while (cells.childElementCount % 7) cells.append(span('', 'outside'));
+    grid.replaceChildren(cells);
+    if (focus) grid.querySelector('[data-day="' + focus + '"]')?.focus({preventScroll: true});
+    return day ? new Map((days.get(day) || []).map(row => [row, day])) : result;
+  }
+
+  function render() {
+    const monthly = !calendar.hidden;
+    const day = dayInput.value;
+    tools.hidden = !monthly;
+    form.classList.toggle('monthly', monthly);
+    form.querySelector('.periods').hidden = monthly;
+    whole.hidden = !monthly || !day;
+    for (const button of views.children) {
+      button.setAttribute('aria-pressed', String(button.dataset.view === (monthly ? 'month' : 'list')));
+    }
+    const active = fields.filter(f => f.name !== 'day' && f.value);
+    const matches = entries.filter(row => active.every(f => row.dataset[f.name].split(/[ 、]/).includes(f.value)));
+    const result = monthly ? monthRows(matches, day) : listRows(matches, day);
+    visible = Array.from(result.keys());
+    if (monthly || range === 'next') visible.sort((a, b) => result.get(a).localeCompare(result.get(b)));
+    for (const row of entries) row.hidden = !result.has(row);
+    for (const extra of feed.querySelectorAll('.group-title, .earlier')) extra.remove();
+    let last = '';
+    for (const row of visible) {
+      const date = result.get(row);
+      if (monthly && date !== last) {
+        const heading = document.createElement('h2');
+        heading.className = 'group-title';
+        const pos = (new Date(date + 'T00:00:00Z').getUTCDay() + 6) % 7;
+        heading.textContent = date + '　' + weekday[pos];
+        feed.append(heading);
+        last = date;
+      }
       const time = row.querySelector('time');
-      const selected = day || (range === 'next' ? row.dataset.day.split(' ')[1] : row.dataset.display);
-      time.dateTime = time.textContent = selected;
-      return true;
-    });
-    if (range === 'next') visible.sort((a, b) => a.dataset.day.split(' ')[1].localeCompare(b.dataset.day.split(' ')[1]));
-    for (const row of visible) feed.append(row);
-    info.querySelector('p').textContent = '共 ' + visible.length + ' 条事件';
+      time.dateTime = time.textContent = date;
+      // 回看旧披露时，先展示当时的事实和判断，再展示最新进展。
+      const old = dates.get(row).past.get(date);
+      if (old) {
+        const prior = document.createElement('div');
+        prior.className = 'earlier';
+        prior.append(span(old.dataset.title), ...old.cloneNode(true).childNodes,
+                     span('最新记录 · ' + dates.get(row).date));
+        row.querySelector('.story').prepend(prior);
+      }
+      feed.append(row);
+    }
+    const prefix = monthly ? (day ? '当日' : '全月') : '共';
+    info.querySelector('p').textContent = prefix + ' ' + visible.length + ' 条事件';
+    empty.querySelector('h2').textContent = monthly ? (day ? '当天暂无匹配事件' : '本月暂无匹配事件') : '没有匹配的事件';
     empty.hidden = visible.length > 0;
     syncButton();
   }
@@ -615,13 +1109,63 @@ footer { padding-block: 28px; }
     render();
   }
 
+  function changeMonth(value) {
+    if (!validMonth(value)) {
+      picker.value = month;
+      return;
+    }
+    month = value;
+    dayInput.value = '';
+    update();
+  }
+
+  // 支持原生月份选择器时，点击整个年月标题即可打开。其余浏览器保留输入框。
+  if (picker.type === 'month' && picker.showPicker) {
+    picker.parentElement.classList.add('native');
+    picker.addEventListener('click', event => {
+      event.preventDefault();
+      try { picker.showPicker(); }
+      catch { picker.parentElement.classList.remove('native'); }
+    });
+  }
+  picker.addEventListener('change', () => changeMonth(picker.value));
+  for (const direction of ['prev', 'next']) {
+    document.getElementById(direction).addEventListener('click', () => {
+      const cursor = new Date(month + '-01T00:00:00Z');
+      cursor.setUTCMonth(cursor.getUTCMonth() + (direction === 'next' ? 1 : -1));
+      changeMonth(cursor.toISOString().slice(0, 7));
+    });
+  }
+  document.getElementById('current').addEventListener('click', () => changeMonth(asOf.slice(0, 7)));
+  whole.addEventListener('click', () => changeMonth(month));
+  views.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button || button.getAttribute('aria-pressed') === 'true') return;
+    calendar.hidden = button.dataset.view !== 'month';
+    range = '';
+    if (dayInput.value) month = dayInput.value.slice(0, 7);
+    update();
+  });
+  grid.addEventListener('click', event => {
+    const cell = event.target.closest('button');
+    if (!cell) return;
+    dayInput.value = cell.dataset.day === dayInput.value ? '' : cell.dataset.day;
+    range = '';
+    update();
+    if (dayInput.value && info.getBoundingClientRect().bottom > innerHeight - 160) {
+      window.scrollBy(0, info.getBoundingClientRect().bottom - innerHeight + 160);
+    }
+  });
   for (const b of periods) b.addEventListener('click', () => {
     range = b.dataset.period;
     form.elements.day.value = '';
     update();
   });
   form.addEventListener('change', event => {
-    if (event.target.name === 'day') range = '';
+    if (event.target === dayInput) {
+      range = '';
+      if (dayInput.value) month = dayInput.value.slice(0, 7);
+    }
     update();
   });
   form.addEventListener('reset', event => {
@@ -637,7 +1181,7 @@ footer { padding-block: 28px; }
   });
   feed.addEventListener('toggle', syncButton, true);
   window.addEventListener('popstate', restore);
-  form.hidden = info.hidden = false;
+  form.hidden = info.hidden = views.hidden = false;
   restore();
 })();
   </script>
