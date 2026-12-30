@@ -25,6 +25,8 @@
   --color-accent: oklch(40% 0.075 250);
   --color-accent-ink: oklch(99% 0.003 85);
   --color-focus: oklch(46% 0.14 250);
+  --color-alert: #993d2c;
+  --color-calendar: #20655e;
   --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-display: var(--font-body);
   --space-2xs: 4px;
@@ -61,22 +63,44 @@ button:active, .read-link:active { transform: translateY(1px); }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
 p { text-wrap: pretty; }
-.shell { width: calc(100% - var(--space-xl) * 2); max-width: var(--content-width); margin-inline: auto; }
+.shell { width: calc(100% - clamp(32px, 8vw, 80px)); max-width: var(--content-width); margin-inline: auto; }
 .skip { position: absolute; inset: var(--space-xs) auto auto var(--space-xs); z-index: 10; padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-accent-ink); transform: translateY(-160%); }
 .skip:focus-visible { transform: none; }
 .site-header { border-bottom: 1px solid var(--color-rule); }
-.nav { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); }
-.brand { font-size: 19px; font-weight: 600; text-decoration: none; }
+.nav { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); }
+.brand { display: inline-flex; align-items: center; min-height: var(--control-size); font-size: 19px; font-weight: 600; text-decoration: none; }
 .repo-link { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: var(--control-size); font-size: var(--text-label); color: var(--color-muted); text-decoration: none; }
 .repo-link:hover, .repo-link:active { color: var(--color-accent); }
 .icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.intro { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-xl); padding-block: var(--space-2xl) var(--space-xl); }
+.intro { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-lg); padding-block: 32px var(--space-lg); }
 h1 { font-size: var(--text-display); line-height: 1.3; letter-spacing: -0.035em; }
-.intro-copy { margin-top: var(--space-sm); color: var(--color-muted); }
+.intro-copy { margin-top: var(--space-2xs); color: var(--color-muted); }
 .overview { display: flex; gap: var(--space-lg); align-items: center; flex-shrink: 0; padding-bottom: var(--space-2xs); font-size: var(--text-label); color: var(--color-muted); }
 .overview span + span { border-left: 1px solid var(--color-rule); padding-left: var(--space-lg); }
 .overview strong { color: var(--color-ink); font-size: 22px; font-weight: 500; font-variant-numeric: tabular-nums; margin-right: var(--space-2xs); }
-.filters { margin-bottom: var(--space-lg); }
+.week { border-block: 1px solid var(--color-ink-2); padding-block: var(--space-sm) var(--space-md); margin-bottom: var(--space-lg); }
+.week-top, .week h3, .event-link { display: flex; align-items: baseline; gap: var(--space-sm); }
+.week-top { flex-wrap: wrap; align-items: center; margin-bottom: var(--space-xs); }
+.week-top p, .week h3 small, .event-link time { font-size: var(--text-small); color: var(--color-muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.week-top a, .event-count { color: var(--color-accent); font-size: var(--text-label); }
+.week-top a { display: inline-flex; align-items: center; min-height: var(--control-size); }
+.week-top a:first-of-type { margin-left: auto; }
+.week-top .calendar-link { padding: 8px 14px; border-radius: var(--radius-control); color: var(--color-accent-ink); background: var(--color-ink); text-decoration: none; }
+.calendar-link:hover { background: var(--color-accent); }
+.week-body { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr); gap: clamp(16px, 3vw, 36px); }
+.week-body > div + div { border-left: 1px solid var(--color-rule); padding-left: clamp(16px, 3vw, 36px); }
+.week h3 { flex-wrap: wrap; row-gap: 0; font-size: var(--text-body); color: var(--color-alert); margin-bottom: 4px; }
+.week h3 a, .event-link { text-decoration: none; }
+.week h3 a:hover, .event-link:hover span { text-decoration: underline; }
+.week-body > div + div h3 { color: var(--color-calendar); }
+.event-link { font-size: 15px; padding-block: 7px; line-height: 1.55; }
+.event-link span { text-wrap: balance; overflow-wrap: anywhere; }
+.event-link + .event-link { border-top: 1px solid var(--color-rule); }
+.event-link time { flex: none; min-width: 43px; }
+.event-count { display: inline-flex; align-items: center; min-height: var(--control-size); font-size: var(--text-small); }
+.event-count.quiet { color: var(--color-muted); }
+.week-toggle { display: none; }
+.filters { margin-bottom: var(--space-md); }
 .search-row { display: flex; gap: var(--space-sm); }
 .search-field { position: relative; flex: 1; min-width: 0; }
 .search-field .icon { position: absolute; inset: 12px auto auto var(--space-md); color: var(--color-muted); pointer-events: none; }
@@ -86,7 +110,7 @@ input:hover, select:hover { border-color: var(--color-ink-2); }
 input:focus-visible, select:focus-visible { outline-offset: 2px; }
 .sort-field { display: flex; align-items: center; gap: var(--space-xs); }
 select { min-height: var(--control-size); max-width: 100%; border: 1px solid var(--color-field-border); border-radius: var(--radius-control); background: var(--color-paper-2); color: var(--color-ink-2); padding-inline: var(--space-sm); font-size: var(--text-label); }
-.filter-bottom { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-lg); }
+.filter-bottom { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-md); }
 .type-filters { display: flex; flex-wrap: wrap; gap: var(--space-2xs); }
 .filter { border: 0; border-radius: var(--radius-control); padding: var(--space-xs) var(--space-sm); min-height: var(--control-size); background: transparent; color: var(--color-muted); font-size: var(--text-label); }
 .filter:hover { background: var(--color-paper-3); }
@@ -94,13 +118,13 @@ select { min-height: var(--control-size); max-width: 100%; border: 1px solid var
 .filter-count { margin-left: var(--space-xs); font-variant-numeric: tabular-nums; }
 .result-count { color: var(--color-muted); font-size: var(--text-small); white-space: nowrap; }
 .archive { border-top: 1px solid var(--color-ink-2); }
-.company { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: var(--space-xl); border-bottom: 1px solid var(--color-rule); }
+.company { display: grid; grid-template-columns: clamp(144px, 16vw, 190px) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); border-bottom: 1px solid var(--color-rule); }
 .company-heading { padding-block: 28px var(--space-lg); }
 h2 { font-size: var(--text-company); line-height: 1.5; }
 .company-code { margin-top: var(--space-2xs); font-size: var(--text-small); color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .company-count { display: block; margin-top: var(--space-sm); color: var(--color-muted); font-size: var(--text-small); }
-.report { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; align-items: start; gap: var(--space-lg); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
-.report:last-child { border-bottom: 0; }
+.report { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; align-items: start; gap: clamp(12px, 2vw, 24px); padding-block: var(--space-lg); }
+.report:not([hidden]) ~ .report:not([hidden]) { border-top: 1px solid var(--color-rule); }
 .report-date { padding-top: var(--space-2xs); font-variant-numeric: tabular-nums; line-height: 1.5; }
 .date-year { display: block; color: var(--color-muted); font-size: var(--text-small); }
 .date-day { display: block; font-size: 19px; color: var(--color-ink-2); }
@@ -111,7 +135,7 @@ h3 a { text-decoration: none; }
 h3 a:hover { color: var(--color-accent); text-decoration: underline; }
 .report-type { color: var(--color-muted); background: var(--color-paper-3); border-radius: 4px; padding: 2px var(--space-xs); font-size: 12px; white-space: nowrap; }
 .report-code { color: var(--color-muted); font-size: var(--text-small); }
-.report-summary { margin-top: var(--space-xs); color: var(--color-muted); font-size: var(--text-body); line-height: 1.7; }
+.report-summary { margin-top: var(--space-xs); color: var(--color-muted); font-size: var(--text-body); line-height: 1.7; overflow-wrap: anywhere; }
 .read-link { display: inline-flex; align-items: center; justify-content: center; min-height: var(--control-size); padding-inline: var(--space-md); margin-top: var(--space-2xs); border: 1px solid var(--color-rule); border-radius: var(--radius-control); font-size: var(--text-label); font-weight: 500; text-decoration: none; white-space: nowrap; }
 .read-link:hover { border-color: var(--color-accent); }
 .materials { margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-small); }
@@ -120,7 +144,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
 .materials ul { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-md); padding: 0 0 var(--space-xs); margin: 0; list-style: none; font-size: var(--text-label); }
 .materials a { display: inline-flex; align-items: center; min-height: var(--control-size); color: var(--color-accent); }
 .materials a:hover, .materials a:active { text-decoration-thickness: 2px; }
-.empty { padding-block: var(--space-2xl); text-align: center; border-top: 1px solid var(--color-rule); }
+.empty { padding-block: var(--space-2xl); text-align: center; }
 .empty p { margin-block: var(--space-sm) var(--space-lg); color: var(--color-muted); }
 .clear { border: 1px solid var(--color-field-border); border-radius: var(--radius-control); background: var(--color-paper-2); color: var(--color-ink); min-height: var(--control-size); padding-inline: var(--space-md); }
 .clear:hover { border-color: var(--color-accent); }
@@ -129,38 +153,82 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
 .site-footer a { display: inline-flex; align-items: center; min-height: var(--control-size); white-space: nowrap; }
 .site-footer a:hover, .site-footer a:active { color: var(--color-accent); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: clip; clip-path: inset(50%); white-space: nowrap; border: 0; }
-@media (max-width: 900px) {
-  .company { grid-template-columns: 148px minmax(0, 1fr); gap: var(--space-lg); }
-  .report { gap: var(--space-md); }
+@media (max-width: 980px) {
+  /* 阅读按钮只占标题行，摘要、底稿可以用足日期右侧的宽度。 */
+  .report { row-gap: 0; padding-block: var(--space-md); }
+  .report-date { grid-area: 1 / 1 / 4; }
+  .report-body { display: contents; }
+  .report-heading { grid-area: 1 / 2; align-self: center; gap: var(--space-xs); }
+  .read-link { grid-area: 1 / 3; margin: 0; padding-inline: var(--space-sm); }
+  .report-summary, .materials { grid-column: 2 / -1; }
+  .company-heading { padding-block: var(--space-lg) var(--space-md); }
+  .week-body, .week h3, .event-link { gap: 0 var(--space-xs); }
+  .week-body > div + div { padding-left: var(--space-md); }
+  .event-link time { min-width: 38px; }
 }
-@media (max-width: 650px) {
-  :root { --text-display: 30px; --text-company: 20px; }
-  .shell { width: calc(100% - var(--space-lg) * 2); }
-  .nav { min-height: 72px; }
-  .intro { flex-direction: column; align-items: start; gap: var(--space-lg); padding-block: var(--space-xl); }
-  .intro-copy { max-width: 28ch; }
-  .overview { gap: var(--space-md); }
-  .overview span + span { padding-left: var(--space-md); }
-  .search-row { gap: var(--space-xs); }
-  input[type="search"] { font-size: var(--text-body); }
-  select { width: 104px; padding-inline: var(--space-xs); }
-  .filter-bottom { flex-direction: column; align-items: start; gap: var(--space-sm); margin-top: var(--space-md); }
-  .type-filters { width: 100%; gap: 0; justify-content: space-between; }
-  .filter { padding-inline: var(--space-xs); font-size: var(--text-small); }
-  .filter-count { margin-left: var(--space-2xs); }
+@media (max-width: 780px) {
   .company { display: block; }
-  .company-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-sm); padding-block: var(--space-lg) 0; }
+  .company-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 0 var(--space-sm); padding-block: var(--space-md) 0; }
   .company-code { margin: 0; }
   .company-count { margin: 0 0 0 auto; }
-  .report { grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-sm); padding-block: var(--space-lg); }
-  .report-date { grid-column: 1 / -1; display: flex; align-items: baseline; gap: var(--space-xs); padding-top: 0; }
-  .date-day, .date-year { font-size: var(--text-small); color: var(--color-muted); }
-  .report-body { grid-column: 1; }
-  .read-link { grid-column: 2; margin: 0; padding-inline: var(--space-sm); }
-  .report-heading { gap: var(--space-xs); }
-  .report-summary { margin-top: var(--space-sm); }
-  .materials { margin-top: var(--space-xs); }
+  .report { padding-top: var(--space-xs); }
+  .report:not([hidden]) ~ .report:not([hidden]) { padding-top: var(--space-md); }
+}
+@media (max-width: 680px) {
+  :root { --text-display: 30px; --text-company: 20px; }
+  .nav { min-height: 56px; }
+  .intro { padding-block: var(--space-md); flex-wrap: wrap; gap: var(--space-xs); }
+  .intro-copy { font-size: var(--text-label); }
+  .overview { gap: var(--space-md); padding: 0; }
+  .overview span + span { padding-left: var(--space-md); }
+  .overview strong { font-size: var(--text-title); }
+  .week { padding-block: var(--space-xs) 0; margin-bottom: var(--space-md); }
+  .week-top { display: grid; grid-template-columns: 1fr auto; gap: 0 var(--space-xs); margin-bottom: 0; }
+  .week-top .calendar-link { grid-area: 1 / 2; padding-inline: 10px; }
+  .week-top a:first-of-type { justify-self: center; margin: 0; }
+  .week-body { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); }
+  .week-body > div + div { border: 0; padding: 0; }
+  .week-body.collapsed .event-link:nth-of-type(n+3) { display: none; }
+  .week-toggle { display: flex; align-items: center; justify-content: center; gap: var(--space-xs); width: 100%; min-height: var(--control-size); border: 0; border-top: 1px solid var(--color-rule); background: transparent; color: var(--color-accent); font-size: var(--text-label); }
+  .week-toggle::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+  .week-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
+  .filters { margin-bottom: var(--space-sm); }
+  .search-row { gap: var(--space-xs); }
+  select { padding-inline: var(--space-xs); }
+  .filter-bottom { margin-top: var(--space-sm); }
+  .filter { padding-inline: var(--space-xs); font-size: var(--text-small); }
+  .filter-count { margin-left: var(--space-2xs); }
   .site-footer { flex-direction: column; gap: var(--space-xs); }
+}
+@media (max-width: 560px) {
+  .filter-bottom { flex-direction: column; align-items: start; gap: var(--space-xs); }
+  .type-filters { width: 100%; gap: 0; justify-content: space-between; }
+  .company-heading { display: grid; grid-template-columns: 1fr auto; }
+  .company-code, .event-count { justify-self: end; }
+  .company-count { margin: 0; }
+  .report { grid-template-columns: minmax(0, 1fr) auto; }
+  .report-date { grid-area: 1 / 1; display: flex; align-items: baseline; gap: var(--space-xs); padding-top: 0; }
+  .date-day, .date-year { font-size: var(--text-small); color: var(--color-muted); }
+  .report-heading { grid-area: 2 / 1; margin-top: var(--space-2xs); }
+  .read-link { grid-area: 1 / 2 / 3; align-self: center; }
+  .report-summary, .materials { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .intro { align-items: center; }
+  .overview { flex-direction: column; gap: 0; }
+  .overview span + span { padding: 0; border: 0; }
+}
+@media (max-width: 360px) {
+  .nav { min-height: 52px; }
+  .intro { padding-block: var(--space-sm); }
+  .intro-copy { font-size: var(--text-small); }
+  .filter { padding-inline: var(--space-2xs); }
+  .week-top p { font-size: 12px; }
+  .search-field .icon { left: var(--space-xs); }
+  input[type="search"] { padding-inline: 36px var(--space-xs); }
+}
+@media (pointer: coarse) {
+  .event-link { min-height: var(--control-size); padding-block: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   button:active, .read-link:active, .skip { transform: none; }
@@ -172,7 +240,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
   <a class="skip" href="#reports">跳到报告列表</a>
   <header class="site-header" id="top">
     <nav class="nav shell" aria-label="主导航">
-      <a class="brand" href="./">研究档案</a>
+      <a class="brand" href="index.html">研究档案</a>
       <a class="repo-link" href="https://github.com/zoofur/stock">GitHub 仓库<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h5v5m0-5-9 9"/><path d="M20 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5"/></svg></a>
     </nav>
   </header>
@@ -181,9 +249,36 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       <div><h1>股票研究档案</h1><p class="intro-copy">财报、估值与判断，按时间归档。</p></div>
       <div class="overview" aria-label="归档概览"><span><strong id="company-total">19</strong> 家公司</span><span><strong id="report-total">26</strong> 份报告</span></div>
     </header>
+    <!-- week:start -->
+    <section class="week" aria-labelledby="week-title">
+      <div class="week-top">
+        <h2 id="week-title">投资事件日历</h2>
+        <p>截至 2026.12.30 17:10（北京）</p>
+        <a href="events/index.html?range=today">当日动态 2 条</a>
+        <a class="calendar-link" href="events/index.html">查看全部事件</a>
+      </div>
+      <div class="week-body" id="week-events">
+        <div>
+          <h3><a href="events/index.html?range=week">近七日 19 条</a><a href="events/index.html?range=week&amp;level=重大">重大 6 条</a><small>12.24 – 12.30</small></h3>
+          <a class="event-link" href="events/index.html?range=week#memory-1q27"><time datetime="2026-12-29">12.29</time><span>机构预计一季度 DRAM 与 NAND 合约价分化</span></a>
+          <a class="event-link" href="events/index.html?range=week#renewal-2027"><time datetime="2026-12-29">12.29</time><span>2027 年“两新”政策覆盖新能源车与清洁机器人</span></a>
+          <a class="event-link" href="events/index.html?range=week#us-s6088"><time datetime="2026-12-28">12.28</time><span>美国芯片出口管制法案推进，中方回应</span></a>
+          <a class="event-link" href="events/index.html?range=week#jcet-b2"><time datetime="2026-12-26">12.26</time><span>长电先进厂房发生火情，部分洁净室受影响</span></a>
+        </div>
+        <div>
+          <h3><a href="events/index.html?range=next">未来七日提醒 4 条</a><small>12.31 – 01.06</small></h3>
+          <a class="event-link" href="events/index.html?range=next#hk-half-20261231"><time datetime="2026-12-31">12.31</time><span>港股半日交易，下午休市</span></a>
+          <a class="event-link" href="events/index.html?range=next#gb-47955"><time datetime="2027-01-01">01.01</time><span>组合驾驶辅助系统强制国标将实施</span></a>
+          <a class="event-link" href="events/index.html?range=next#anti-gambling-852"><time datetime="2027-01-01">01.01</time><span>《跨境赌博防治条例》施行</span></a>
+          <a class="event-link" href="events/index.html?range=next#new-year-2027"><time datetime="2027-01-01">01.01</time><span>沪深港元旦休市，1 月 4 日恢复交易</span></a>
+        </div>
+      </div>
+      <button class="week-toggle" type="button" aria-controls="week-events" aria-expanded="false" hidden>展开更多事件</button>
+    </section>
+    <!-- week:end -->
     <div class="filters" id="filters" hidden>
       <div class="search-row">
-        <div class="search-field"><label class="sr-only" for="search">搜索公司、代码或报告</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" name="q" type="search" placeholder="名称或代码" autocomplete="off" maxlength="120"></div>
+        <div class="search-field"><label class="sr-only" for="search">搜索公司、代码或报告标题</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" name="q" type="search" placeholder="公司、代码或标题" autocomplete="off" maxlength="120"></div>
         <div class="sort-field"><label class="sr-only" for="sort">日期排序</label><select id="sort" name="sort"><option value="newest">最近优先</option><option value="oldest">最早优先</option></select></div>
       </div>
       <div class="filter-bottom">
@@ -197,9 +292,10 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </div>
     <noscript><p>全部报告如下；搜索与筛选需启用 JavaScript。</p></noscript>
-    <div class="archive" id="reports" aria-label="报告列表" tabindex="-1">
+    <div class="archive" id="reports" role="region" aria-label="报告列表" tabindex="-1">
+    <section class="empty" id="empty" hidden><h2>没有找到相关报告</h2><p>试试公司名、股票代码或报告标题，或清除筛选。</p><button class="clear" id="clear" type="button">清除筛选</button></section>
     <section class="company" aria-labelledby="company-06869.HK">
-      <header class="company-heading"><h2 id="company-06869.HK">长飞光纤光缆</h2><p class="company-code">06869.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-06869.HK">长飞光纤光缆</h2><p class="company-code">06869.HK</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=06869.HK">4 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-30" data-kind="analysis" data-search="长飞光纤光缆 长飞光纤 长飞 YOFC 06869.HK 06869 6869 601869.SH 601869 光纤 光缆 预制棒 空芯光纤 AI 数据中心 AH溢价 恒生科技 深度分析">
           <time class="report-date" datetime="2026-11-30"><span class="date-year">2026</span><span class="date-day">11.30</span></time>
@@ -214,7 +310,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
     </section>
 
     <section class="company" aria-labelledby="company-01024.HK">
-      <header class="company-heading"><h2 id="company-01024.HK">快手科技</h2><p class="company-code">01024.HK</p><span class="company-count">2 份报告</span></header>
+      <header class="company-heading"><h2 id="company-01024.HK">快手科技</h2><p class="company-code">01024.HK</p><span class="company-count">2 份报告</span><a class="event-count" href="events/index.html?company=01024.HK">3 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-26" data-kind="analysis" data-search="快手科技 快手-W 01024.HK 01024 1024 Kuaishou 可灵 Kling 深度分析 净现金 回购 短视频 直播 电商 广告 抖音 视频号">
           <time class="report-date" datetime="2026-11-26"><span class="date-year">2026</span><span class="date-day">11.26</span></time>
@@ -238,7 +334,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
     </section>
 
     <section class="company" aria-labelledby="company-600584.SH">
-      <header class="company-heading"><h2 id="company-600584.SH">长电科技</h2><p class="company-code">600584.SH</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-600584.SH">长电科技</h2><p class="company-code">600584.SH</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=600584.SH">1 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-25" data-kind="analysis" data-search="长电科技 600584.SH 600584 长电 JCET changdian 深度分析 封装测试 先进封装 OSAT 华润 定增 三季报">
           <time class="report-date" datetime="2026-11-25"><span class="date-year">2026</span><span class="date-day">11.25</span></time>
@@ -253,7 +349,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
     </section>
 
     <section class="company" aria-labelledby="company-09999.HK">
-      <header class="company-heading"><h2 id="company-09999.HK">网易</h2><p class="company-code">09999.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-09999.HK">网易</h2><p class="company-code">09999.HK</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=09999.HK">1 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-24" data-kind="analysis" data-search="网易 網易 NetEase NTES 09999.HK 09999 9999 游戏 股息 无限大 2026 三季报 深度分析">
           <time class="report-date" datetime="2026-11-24"><span class="date-year">2026</span><span class="date-day">11.24</span></time>
@@ -268,7 +364,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
     </section>
 
     <section class="company" aria-labelledby="company-06049.HK">
-      <header class="company-heading"><h2 id="company-06049.HK">保利物业</h2><p class="company-code">06049.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-06049.HK">保利物业</h2><p class="company-code">06049.HK</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=06049.HK">1 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-23" data-kind="analysis" data-search="保利物业 保利物業 Poly Property Services 06049.HK 06049 6049 物管 物业管理 股息 回款 2026 中报 深度分析">
           <time class="report-date" datetime="2026-11-23"><span class="date-year">2026</span><span class="date-day">11.23</span></time>
@@ -282,7 +378,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </section>
     <section class="company" aria-labelledby="company-09988.HK">
-      <header class="company-heading"><h2 id="company-09988.HK">阿里巴巴</h2><p class="company-code">09988.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-09988.HK">阿里巴巴</h2><p class="company-code">09988.HK</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=09988.HK">2 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-19" data-kind="earnings" data-search="阿里巴巴 阿里 Alibaba BABA 09988.HK 09988 9988 89988 淘宝 闪购 AI 云 千问 2026 三季报 FY2027 Q2 财报更新">
           <time class="report-date" datetime="2026-11-19"><span class="date-year">2026</span><span class="date-day">11.19</span></time>
@@ -296,7 +392,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </section>
     <section class="company" aria-labelledby="company-00700.HK">
-      <header class="company-heading"><h2 id="company-00700.HK">腾讯控股</h2><p class="company-code">00700.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-00700.HK">腾讯控股</h2><p class="company-code">00700.HK</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=00700.HK">4 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-18" data-kind="earnings" data-search="腾讯控股 腾讯 00700.HK 00700 0700 700 80700 Tencent 微信 游戏 广告 腾讯云 AI 2026 三季报 解读 财报更新">
           <time class="report-date" datetime="2026-11-18"><span class="date-year">2026</span><span class="date-day">11.18</span></time>
@@ -310,12 +406,12 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </section>
     <section class="company" aria-labelledby="company-603650.SH">
-      <header class="company-heading"><h2 id="company-603650.SH">彤程新材</h2><p class="company-code">603650.SH</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-603650.SH">彤程新材</h2><p class="company-code">603650.SH</p><span class="company-count">1 份报告</span><span class="event-count quiet">暂无事件</span></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-18" data-kind="analysis" data-search="彤程新材 603650.SH 603650 09607.HK 09607 9607 Red Avenue 光刻胶 电子材料 A股 港股 三季报 深度分析">
           <time class="report-date" datetime="2026-11-18"><span class="date-year">2026</span><span class="date-day">11.18</span></time>
           <div class="report-body">
-            <div class="report-heading"><h3><a href="彤程新材_603650.SH/20261118/full-report-standalone.html">深度分析</a></h3><span class="report-type">深度分析</span></div>
+            <div class="report-heading"><h3><a href="彤程新材_603650.SH/20261118/full-report-standalone.html">深度分析</a></h3></div>
             <p class="report-summary">前三季度电子材料利润增长 292.74%，近 12 个月简式自由现金流为 −2.93 亿元。含 A/H 估值对照。</p>
             <details class="materials"><summary>来源与底稿</summary><ul><li><a href="https://github.com/zoofur/stock/blob/master/彤程新材_603650.SH/20261118/sources/index.md">来源索引</a></li><li><a href="彤程新材_603650.SH/20261118/data/raw_data.json">财务、行情及估值底稿</a></li><li><a href="彤程新材_603650.SH/20261118/data/dimensions.json">维度审查</a></li><li><a href="彤程新材_603650.SH/20261118/data/panel.json">方法模拟</a></li><li><a href="彤程新材_603650.SH/20261118/data/agent_analysis.json">分析判断</a></li><li><a href="彤程新材_603650.SH/20261118/data/synthesis.json">综合结论</a></li><li><a href="彤程新材_603650.SH/20261118/data/report.json">报告口径</a></li></ul></details>
           </div>
@@ -324,7 +420,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </section>
     <section class="company" aria-labelledby="company-00981.HK">
-      <header class="company-heading"><h2 id="company-00981.HK">中芯国际</h2><p class="company-code">00981.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-00981.HK">中芯国际</h2><p class="company-code">00981.HK</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=00981.HK">1 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-12" data-kind="earnings" data-search="中芯国际 00981.HK 00981 0981 981 688981 SMIC 晶圆代工 2026 三季报 解读 财报更新">
           <time class="report-date" datetime="2026-11-12"><span class="date-year">2026</span><span class="date-day">11.12</span></time>
@@ -338,12 +434,12 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </section>
     <section class="company" aria-labelledby="company-00168.HK">
-      <header class="company-heading"><h2 id="company-00168.HK">青岛啤酒</h2><p class="company-code">00168.HK</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-00168.HK">青岛啤酒</h2><p class="company-code">00168.HK</p><span class="company-count">1 份报告</span><span class="event-count quiet">暂无事件</span></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-12" data-kind="analysis" data-search="青岛啤酒 00168.HK 00168 168 600600 tsingtao 啤酒 股息 三季报 深度分析">
           <time class="report-date" datetime="2026-11-12"><span class="date-year">2026</span><span class="date-day">11.12</span></time>
           <div class="report-body">
-            <div class="report-heading"><h3><a href="青岛啤酒_00168.HK/20261112/full-report-standalone.html">深度分析</a></h3><span class="report-type">深度分析</span></div>
+            <div class="report-heading"><h3><a href="青岛啤酒_00168.HK/20261112/full-report-standalone.html">深度分析</a></h3></div>
             <p class="report-summary">H 股收 41.38 港元，三季度扣非降 25.3%。DCF 基准 43.84 港元，历史年度派息现金覆盖约 92%。</p>
             <details class="materials"><summary>来源与底稿</summary><ul><li><a href="https://github.com/zoofur/stock/blob/master/青岛啤酒_00168.HK/20261112/sources/index.md">来源索引</a></li><li><a href="青岛啤酒_00168.HK/20261112/data/raw_data.json">财务与行情底稿</a></li><li><a href="青岛啤酒_00168.HK/20261112/data/dimensions.json">维度审查</a></li><li><a href="青岛啤酒_00168.HK/20261112/data/panel.json">方法模拟</a></li><li><a href="青岛啤酒_00168.HK/20261112/data/agent_analysis.json">分析判断</a></li><li><a href="青岛啤酒_00168.HK/20261112/data/synthesis.json">综合结论</a></li><li><a href="青岛啤酒_00168.HK/20261112/data/report.json">报告口径</a></li></ul></details>
           </div>
@@ -352,7 +448,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </div>
     </section>
 <section class="company" aria-labelledby="company-06862.HK">
-      <header class="company-heading"><h2 id="company-06862.HK">海底捞</h2><p class="company-code">06862.HK</p><span class="company-count">2 份报告</span></header>
+      <header class="company-heading"><h2 id="company-06862.HK">海底捞</h2><p class="company-code">06862.HK</p><span class="company-count">2 份报告</span><span class="event-count quiet">暂无事件</span></header>
       <div class="report-list"><article class="report" data-date="2026-11-11" data-kind="earnings" data-search="海底捞 06862.HK 06862 6862 haidilao 2026 中报解读 业绩预测 买入价 财报更新">
           <time class="report-date" datetime="2026-11-11"><span class="date-year">2026</span><span class="date-day">11.11</span></time>
           <div class="report-body">
@@ -363,7 +459,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article><article class="report" data-date="2026-11-11" data-kind="analysis" data-search="海底捞 06862.HK 06862 6862 haidilao 餐饮 火锅 外卖 翻台率 深度分析">
           <time class="report-date" datetime="2026-11-11"><span class="date-year">2026</span><span class="date-day">11.11</span></time>
           <div class="report-body">
-            <div class="report-heading"><h3><a href="海底捞_06862.HK/20261111/full-report-standalone.html">深度分析</a></h3><span class="report-type">深度分析</span></div>
+            <div class="report-heading"><h3><a href="海底捞_06862.HK/20261111/full-report-standalone.html">深度分析</a></h3></div>
             <p class="report-summary">直营同店日销降 1.4%，租赁调整后现金流收益率 5.45%。DCF 基准 8.89 港元。</p>
             <details class="materials"><summary>来源与底稿</summary><ul><li><a href="https://github.com/zoofur/stock/blob/master/海底捞_06862.HK/20261111/sources/index.md">来源索引</a></li><li><a href="海底捞_06862.HK/20261111/data/raw_data.json">原始底稿</a></li><li><a href="海底捞_06862.HK/20261111/data/dimensions.json">维度审查</a></li><li><a href="海底捞_06862.HK/20261111/data/panel.json">方法模拟</a></li><li><a href="海底捞_06862.HK/20261111/data/agent_analysis.json">分析判断</a></li><li><a href="海底捞_06862.HK/20261111/data/synthesis.json">综合结论</a></li><li><a href="海底捞_06862.HK/20261111/data/report.json">报告口径</a></li></ul></details>
           </div>
@@ -371,11 +467,11 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
       </article></div>
     </section>
 <section class="company" aria-labelledby="company-000636.SZ">
-      <header class="company-heading"><h2 id="company-000636.SZ">风华高科</h2><p class="company-code">000636.SZ</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-000636.SZ">风华高科</h2><p class="company-code">000636.SZ</p><span class="company-count">1 份报告</span><span class="event-count quiet">暂无事件</span></header>
       <div class="report-list"><article class="report" data-date="2026-11-04" data-kind="analysis" data-search="风华高科 000636.SZ 000636 风华 fenghua MLCC 被动元件 电阻 电感 深度分析 三季报">
           <time class="report-date" datetime="2026-11-04"><span class="date-year">2026</span><span class="date-day">11.04</span></time>
           <div class="report-body">
-            <div class="report-heading"><h3><a href="风华高科_000636.SZ/20261104/full-report-standalone.html">深度分析</a></h3><span class="report-type">深度分析</span></div>
+            <div class="report-heading"><h3><a href="风华高科_000636.SZ/20261104/full-report-standalone.html">深度分析</a></h3></div>
             <p class="report-summary">空仓不追急涨：TTM PE54.52倍；DCF基准19.97元，盈利PE情景33.99元。</p>
             <details class="materials"><summary>来源与底稿</summary><ul><li><a href="https://github.com/zoofur/stock/blob/master/风华高科_000636.SZ/20261104/sources/index.md">来源索引</a></li><li><a href="风华高科_000636.SZ/20261104/data/raw_data.json">原始底稿</a></li><li><a href="风华高科_000636.SZ/20261104/data/market_snapshot.json">行情输入</a></li><li><a href="风华高科_000636.SZ/20261104/data/valuation_history.json">估值历史</a></li><li><a href="风华高科_000636.SZ/20261104/data/valuation_scenarios.json">估值情景</a></li><li><a href="风华高科_000636.SZ/20261104/data/dimensions.json">维度审查</a></li><li><a href="风华高科_000636.SZ/20261104/data/panel.json">方法模拟</a></li><li><a href="风华高科_000636.SZ/20261104/data/agent_analysis.json">分析判断</a></li><li><a href="风华高科_000636.SZ/20261104/data/synthesis.json">综合结论</a></li><li><a href="风华高科_000636.SZ/20261104/data/report.json">报告口径</a></li></ul></details>
           </div>
@@ -383,11 +479,11 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-002156.SZ">
-      <header class="company-heading"><h2 id="company-002156.SZ">通富微电</h2><p class="company-code">002156.SZ</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-002156.SZ">通富微电</h2><p class="company-code">002156.SZ</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=002156.SZ">1 条相关事件</a></header>
       <div class="report-list"><article class="report" data-date="2026-11-04" data-kind="analysis" data-search="通富微电 002156.SZ 通富 tongfu tfme 002156 深度分析 封装测试 先进封装 AMD 三季报">
           <time class="report-date" datetime="2026-11-04"><span class="date-year">2026</span><span class="date-day">11.04</span></time>
           <div class="report-body">
-            <div class="report-heading"><h3><a href="通富微电_002156.SZ/20261104/full-report-standalone.html">深度分析</a></h3><span class="report-type">深度分析</span></div>
+            <div class="report-heading"><h3><a href="通富微电_002156.SZ/20261104/full-report-standalone.html">深度分析</a></h3></div>
             <p class="report-summary">空仓不追涨：扣非增长77%，现金代理仍为负；报表PE20倍，扣非TTM约47倍。</p>
             <details class="materials"><summary>来源与底稿</summary><ul><li><a href="https://github.com/zoofur/stock/blob/master/通富微电_002156.SZ/20261104/sources/index.md">来源索引</a></li><li><a href="通富微电_002156.SZ/20261104/data/raw_data.json">原始底稿</a></li><li><a href="通富微电_002156.SZ/20261104/data/market_snapshot.json">行情输入</a></li><li><a href="通富微电_002156.SZ/20261104/data/valuation_scenarios.json">估值情景</a></li><li><a href="通富微电_002156.SZ/20261104/data/dimensions.json">维度审查</a></li><li><a href="通富微电_002156.SZ/20261104/data/panel.json">方法评审</a></li><li><a href="通富微电_002156.SZ/20261104/data/agent_analysis.json">分析判断</a></li><li><a href="通富微电_002156.SZ/20261104/data/synthesis.json">综合结论</a></li><li><a href="通富微电_002156.SZ/20261104/data/report.json">报告口径</a></li></ul></details>
           </div>
@@ -395,7 +491,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-603893.SH">
-      <header class="company-heading"><h2 id="company-603893.SH">瑞芯微</h2><p class="company-code">603893.SH</p><span class="company-count">2 份报告</span></header>
+      <header class="company-heading"><h2 id="company-603893.SH">瑞芯微</h2><p class="company-code">603893.SH</p><span class="company-count">2 份报告</span><a class="event-count" href="events/index.html?company=603893.SH">1 条相关事件</a></header>
       <div class="report-list"><article class="report" data-date="2026-10-30" data-kind="earnings" data-search="瑞芯微 603893.SH 瑞芯 ruixinwei rockchip 603893 2026 三季报解读 财报更新">
           <time class="report-date" datetime="2026-10-30"><span class="date-year">2026</span><span class="date-day">10.30</span></time>
           <div class="report-body">
@@ -415,7 +511,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-688008.SH">
-      <header class="company-heading"><h2 id="company-688008.SH">澜起科技</h2><p class="company-code">688008.SH</p><span class="company-count">3 份报告</span></header>
+      <header class="company-heading"><h2 id="company-688008.SH">澜起科技</h2><p class="company-code">688008.SH</p><span class="company-count">3 份报告</span><a class="event-count" href="events/index.html?company=688008.SH">3 条相关事件</a></header>
       <div class="report-list"><article class="report" data-date="2026-10-30" data-kind="earnings" data-search="澜起科技 688008.SH 澜起 lanqi 688008 2026 三季报解读 财报更新">
           <time class="report-date" datetime="2026-10-30"><span class="date-year">2026</span><span class="date-day">10.30</span></time>
           <div class="report-body">
@@ -443,7 +539,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-603986.SH">
-      <header class="company-heading"><h2 id="company-603986.SH">兆易创新</h2><p class="company-code">603986.SH</p><span class="company-count">2 份报告</span></header>
+      <header class="company-heading"><h2 id="company-603986.SH">兆易创新</h2><p class="company-code">603986.SH</p><span class="company-count">2 份报告</span><a class="event-count" href="events/index.html?company=603986.SH">4 条相关事件</a></header>
       <div class="report-list"><article class="report" data-date="2026-10-29" data-kind="earnings" data-search="兆易创新 603986.SH 兆易 zhaoyi 603986 03986 2026 三季报解读 财报更新">
           <time class="report-date" datetime="2026-10-29"><span class="date-year">2026</span><span class="date-day">10.29</span></time>
           <div class="report-body">
@@ -463,7 +559,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-603125.SH">
-      <header class="company-heading"><h2 id="company-603125.SH">常青科技</h2><p class="company-code">603125.SH</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-603125.SH">常青科技</h2><p class="company-code">603125.SH</p><span class="company-count">1 份报告</span><span class="event-count quiet">暂无事件</span></header>
       <div class="report-list"><article class="report" data-date="2026-10-28" data-kind="analysis" data-search="常青科技 603125.SH 常青 changqing 603125 深度分析 深度分析">
           <time class="report-date" datetime="2026-10-28"><span class="date-year">2026</span><span class="date-day">10.28</span></time>
           <div class="report-body">
@@ -475,7 +571,7 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-001309.SZ">
-      <header class="company-heading"><h2 id="company-001309.SZ">德明利</h2><p class="company-code">001309.SZ</p><span class="company-count">1 份报告</span></header>
+      <header class="company-heading"><h2 id="company-001309.SZ">德明利</h2><p class="company-code">001309.SZ</p><span class="company-count">1 份报告</span><a class="event-count" href="events/index.html?company=001309.SZ">2 条相关事件</a></header>
       <div class="report-list"><article class="report" data-date="2026-10-26" data-kind="analysis" data-search="德明利 001309.SZ 德明利 demingli 001309 深度分析 深度分析">
           <time class="report-date" datetime="2026-10-26"><span class="date-year">2026</span><span class="date-day">10.26</span></time>
           <div class="report-body">
@@ -487,12 +583,12 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
 <section class="company" aria-labelledby="company-02498.HK">
-      <header class="company-heading"><h2 id="company-02498.HK">速腾聚创</h2><p class="company-code">02498.HK</p><span class="company-count">2 份报告</span></header>
+      <header class="company-heading"><h2 id="company-02498.HK">速腾聚创</h2><p class="company-code">02498.HK</p><span class="company-count">2 份报告</span><a class="event-count" href="events/index.html?company=02498.HK">2 条相关事件</a></header>
       <div class="report-list">
         <article class="report" data-date="2026-11-25" data-kind="earnings" data-search="速腾聚创 02498.HK 速腾 suteng robosense 02498 2498 2026 三季报 解读 财报更新 激光雷达 拨备 现金流">
           <time class="report-date" datetime="2026-11-25"><span class="date-year">2026</span><span class="date-day">11.25</span></time>
           <div class="report-body">
-            <div class="report-heading"><h3><a href="速腾聚创_02498.HK/20261125/full-report-standalone.html">2026 三季报解读</a></h3></div>
+            <div class="report-heading"><h3><a href="速腾聚创_02498.HK/20261125/full-report-standalone.html">2026 三季报解读</a></h3><span class="report-type">财报更新</span></div>
             <p class="report-summary">单季收入增 65.2%，雷达更换拨备拖低毛利率至 3.7%，经营现金净流出约 5.27 亿元。</p>
             <details class="materials"><summary>来源与底稿</summary><ul><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501197.pdf">港交所公告</a></li><li><a href="https://github.com/zoofur/stock/blob/master/速腾聚创_02498.HK/20261125/sources/index.md">来源索引</a></li><li><a href="速腾聚创_02498.HK/20261125/data/financials.json">财务底稿</a></li></ul></details>
           </div>
@@ -509,7 +605,6 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
         </article></div>
     </section>
     </div>
-    <section class="empty" id="empty" hidden><h2>没有找到相关报告</h2><p>试试公司名或股票代码，或清除筛选。</p><button class="clear" id="clear" type="button">清除筛选</button></section>
     <footer class="site-footer"><p>报告保留各自日期的数据与观点，行情及结论不随市场自动更新。</p><a href="#top">回到顶部</a></footer>
   </main>
   <script>
@@ -531,7 +626,11 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
   const clear = document.getElementById('clear');
   const groupRows = new Map(groups.map(group => [group, Array.from(group.querySelectorAll('.report'))]));
   const normalize = value => value.normalize('NFKC').trim().toLocaleLowerCase();
-  const searchable = new Map(rows.map(row => [row, normalize(row.dataset.search)]));
+  // 标题直接取自页面，兼容“2026 三季报解读”和不带空格的输入，保留别名与行业关键词。
+  const searchable = new Map(rows.map(row => {
+    const title = row.querySelector('h3').textContent.replace(/\s+/g, '');
+    return [row, normalize(`${row.dataset.search} ${title}`)];
+  }));
   let state = { query: '', kind: Kind.all, order: Order.newest };
 
   function readUrl() {
@@ -548,6 +647,8 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
   // 筛选写入地址，分享链接可还原同一份目录视图。
   function syncUrl() {
     const url = new URL(location.href);
+    // 从事件页返回时保留初始定位，主动调整筛选后不再沿用原公司的锚点。
+    if (url.hash.startsWith('#company-')) url.hash = '';
     const values = {
       [Param.query]: state.query.trim(),
       [Param.kind]: state.kind === Kind.all ? '' : state.kind,
@@ -565,19 +666,22 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
   function render() {
     const words = normalize(state.query).split(/\s+/).filter(Boolean);
     const direction = state.order === Order.newest ? -1 : 1;
-    let visibleCount = 0;
+    const totals = Object.fromEntries(buttons.map(button => [button.dataset.type, 0]));
     const groupDates = new Map();
 
     for (const group of groups) {
       const reports = groupRows.get(group);
       const visible = [];
       for (const row of reports) {
-        const matchesKind = state.kind === Kind.all || row.dataset.kind === state.kind;
+        const kind = row.dataset.kind;
         const matchesQuery = words.every(word => searchable.get(row).includes(word));
-        row.hidden = !(matchesKind && matchesQuery);
-        if (row.hidden) continue;
-        visible.push(row);
-        visibleCount += 1;
+        row.hidden = !matchesQuery || (state.kind !== Kind.all && kind !== state.kind);
+        if (!matchesQuery) continue;
+
+        // 先按关键词统计各类型可选数量，当前类型只影响报告列表。
+        totals[Kind.all] += 1;
+        totals[kind] += 1;
+        if (!row.hidden) visible.push(row);
       }
       group.hidden = visible.length === 0;
       if (group.hidden) continue;
@@ -594,11 +698,14 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
     const ordered = groups.filter(group => !group.hidden).sort((left, right) =>
       direction * groupDates.get(left).localeCompare(groupDates.get(right)));
     for (const group of ordered) archive.append(group);
-    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.type === state.kind));
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.type === state.kind));
+      button.querySelector('.filter-count').textContent = totals[button.dataset.type];
+    }
+    const visibleCount = totals[state.kind];
     const active = words.length > 0 || state.kind !== Kind.all;
     count.textContent = active ? `找到 ${visibleCount} 份报告` : `全部 ${visibleCount} 份报告`;
     empty.hidden = visibleCount > 0;
-    archive.hidden = visibleCount === 0;
   }
 
   function update() {
@@ -628,9 +735,17 @@ h3 a:hover { color: var(--color-accent); text-decoration: underline; }
 
   document.getElementById('company-total').textContent = groups.length;
   document.getElementById('report-total').textContent = rows.length;
-  for (const button of buttons) {
-    const total = button.dataset.type === Kind.all ? rows.length : rows.filter(row => row.dataset.kind === button.dataset.type).length;
-    button.querySelector('.filter-count').textContent = total;
+  // 仅在窄屏折叠每栏第三条及以后的事件，无脚本时保留全部预览。
+  const week = document.getElementById('week-events');
+  const toggle = document.querySelector('.week-toggle');
+  if (week.querySelector('.event-link:nth-of-type(n+3)')) {
+    week.classList.add('collapsed');
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      const collapsed = week.classList.toggle('collapsed');
+      toggle.setAttribute('aria-expanded', String(!collapsed));
+      toggle.textContent = collapsed ? '展开更多事件' : '收起事件';
+    });
   }
   state = readUrl();
   search.value = state.query;

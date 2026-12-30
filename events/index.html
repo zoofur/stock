@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="跟踪关注公司的公告、政策进展与未来日程，查阅原文和研究判断。">
+  <title>投资事件日历 | 股票研究归档</title>
+  <link rel="icon" href="data:,">
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #f8f7f3;
+  --field: #fffefa;
+  --ink: #182b3f;
+  --muted: #536170;
+  --line: #d8d8d1;
+  --edge: #a0a5a4;
+  --accent: #245581;
+  --alert: #983e2d;
+  --amber: #86550e;
+  --teal: #1b665d;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); font: 16px/1.7 var(--font); color: var(--ink); }
+a { color: var(--accent); text-underline-offset: 4px; }
+button, select, input { font: inherit; font-size: 14px; color: inherit; background: var(--field); min-height: 44px; border: 1px solid var(--edge); border-radius: 6px; padding: 6px 12px; }
+button, select, summary { cursor: pointer; }
+button:hover, select:hover, input:hover { border-color: var(--ink); }
+a:hover, summary:hover { color: var(--teal); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-weight: 600; line-height: 1.45; text-wrap: balance; overflow-wrap: break-word; }
+.shell { width: min(1120px, 100% - 80px); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+nav, footer, .head, .info, .periods, .labels, .sources { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
+nav, footer, .head, .info { justify-content: space-between; }
+nav { min-height: 80px; }
+.brand { color: var(--ink); font-size: 19px; text-decoration: none; font-weight: 600; }
+nav a:last-child, .notes, footer, .info { font-size: 14px; color: var(--muted); }
+.head { margin: 42px 0 6px; justify-content: start; gap: 8px 22px; }
+h1 { font-size: 36px; letter-spacing: -.035em; }
+.head p, .notes p { color: var(--muted); font-size: 14px; }
+.notes { max-width: 84ch; margin-left: auto; }
+.notes[open] { flex-basis: 100%; margin-left: 0; }
+.notes summary { width: fit-content; min-height: 38px; padding-block: 5px; color: var(--accent); }
+.notes p { margin-bottom: 6px; }
+.notes a { margin-right: 8px; }
+.periods { gap: 6px; margin: 22px 0 14px; }
+.periods button { background: transparent; border: 0; font-size: 15px; }
+.periods button:hover { background: var(--line); }
+.periods [aria-pressed="true"], .periods [aria-pressed="true"]:hover { background: var(--ink); color: var(--field); }
+.fields { display: grid; grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)) auto auto; gap: 10px; }
+.fields > * { width: 100%; min-width: 0; }
+.info { padding: 14px 0; }
+.info button { padding: 0; min-height: 36px; color: var(--accent); border: 0; background: transparent; }
+#feed { border-top: 1px solid var(--ink); }
+article { scroll-margin-top: 18px; display: grid; grid-template-columns: 164px minmax(0, 1fr); gap: 24px; padding: 26px 0 18px; border-bottom: 1px solid var(--line); }
+article:target { border-top: 2px solid var(--accent); }
+.when { font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.when time { font-weight: 500; font-size: 18px; }
+.when span { font-size: 14px; color: var(--muted); }
+[data-level="重大"] .when span { color: var(--alert); font-weight: 600; }
+[data-level="重要"] .when span { color: var(--amber); }
+.labels { font-size: 13px; color: var(--muted); margin: 1px 0 5px; }
+.labels b { color: var(--teal); font-weight: 500; }
+h2 { font-size: 21px; }
+.fact { margin-top: 6px; max-width: 88ch; }
+.story summary { font-size: 14px; color: var(--accent); min-height: 44px; padding: 10px 0; }
+.story summary span { color: var(--muted); margin-left: 16px; }
+.analysis { background: var(--field); border-left: 3px solid var(--teal); padding: 16px 20px; margin: 4px 0 10px; font-size: 15px; }
+h3 { font-size: 16px; }
+ul { list-style: none; margin: 8px 0; padding: 0; }
+li, .analysis p { margin-top: 6px; }
+li b { font-size: 13px; color: var(--muted); font-weight: 400; margin: 0 12px; white-space: nowrap; }
+.analysis strong { font-weight: 600; margin-right: 12px; }
+.sources { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; font-size: 13px; }
+.sources a { padding-block: 4px; }
+#empty { padding: 48px 0; text-align: center; }
+#empty p { margin: 8px 0 18px; color: var(--muted); }
+footer { padding-block: 28px; }
+@media (max-width: 950px) {
+  .fields { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  article { grid-template-columns: 120px minmax(0,1fr); gap: 16px; }
+}
+@media (max-width: 650px) {
+  .shell { width: calc(100% - 40px); }
+  nav { min-height: 64px; }
+  .head { margin-top: 24px; gap: 6px; }
+  .notes { margin-left: 0; }
+  h1 { font-size: 29px; }
+  .fields { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+  .fields > * { padding-inline: 6px; }
+  .periods { gap: 0; margin: 14px 0 10px; justify-content: space-between; }
+  .periods button { padding-inline: 6px; font-size: 13px; }
+  .info { padding-block: 6px; }
+  article { display: block; padding-block: 18px 12px; }
+  .when { flex-direction: row; align-items: center; gap: 12px; }
+  .when time { font-size: 16px; }
+  .labels { gap: 2px 10px; }
+  h2 { font-size: 19px; }
+  .analysis { padding: 14px; }
+  .story summary span { margin-left: 10px; font-size: 13px; }
+  .sources { display: grid; gap: 2px; }
+  .sources a { padding-block: 8px; }
+}
+  </style>
+</head>
+<body>
+  <header id="top"><nav class="shell"><a class="brand" href="../index.html">研究档案</a><a href="../index.html#reports">查看公司报告</a></nav></header>
+  <main class="shell">
+    <div class="head"><h1>投资事件日历</h1>
+    <!-- meta:start -->
+      <p>北京时间 2026 年 12 月 30 日 17:10 截止</p>
+      <details class="notes"><summary>收录口径与底稿</summary>
+        <p>按首页 19 家公司核对沪深 12 个、香港 13 个上市代码的公告目录，双重上市合并。另查主管部门发布、公司路演及行业研究。只收录有原文且与研究有关的变化，未收录不代表没有公告。12 月 30 日晚间披露尚未覆盖。</p>
+        <p>近七日含截点当天。未来七日从次日算起，同一事项可同时有本周进展和未来日程，全部列表只计一次。双市场公告按较早披露日列示，后续有实质进展则更新日期。市场日程不计入公司条数。</p>
+        <p>重大、重要、关注为研究优先级。影响方向和程度是 AI 判断，原报告保留当时结论。</p>
+        <a href="data/202612.json">2026 年 12 月底稿</a>
+      </details>
+    <!-- meta:end -->
+    </div>
+    <form id="filters" hidden>
+    <!-- controls:start -->
+      <div class="periods">
+        <button type="button" data-period="" aria-pressed="true">全部 22</button>
+        <button type="button" data-period="today" aria-pressed="false">当日 2</button>
+        <button type="button" data-period="week" aria-pressed="false">近七日 19</button>
+        <button type="button" data-period="next" aria-pressed="false">未来七日 4</button>
+      </div>
+      <div class="fields">
+        <select name="company" aria-label="公司"><option value="">全部公司</option><option value="06869.HK">长飞光纤光缆 06869.HK</option><option value="01024.HK">快手科技 01024.HK</option><option value="600584.SH">长电科技 600584.SH</option><option value="09999.HK">网易 09999.HK</option><option value="06049.HK">保利物业 06049.HK</option><option value="09988.HK">阿里巴巴 09988.HK</option><option value="00700.HK">腾讯控股 00700.HK</option><option value="603650.SH">彤程新材 603650.SH</option><option value="00981.HK">中芯国际 00981.HK</option><option value="00168.HK">青岛啤酒 00168.HK</option><option value="06862.HK">海底捞 06862.HK</option><option value="000636.SZ">风华高科 000636.SZ</option><option value="002156.SZ">通富微电 002156.SZ</option><option value="603893.SH">瑞芯微 603893.SH</option><option value="688008.SH">澜起科技 688008.SH</option><option value="603986.SH">兆易创新 603986.SH</option><option value="603125.SH">常青科技 603125.SH</option><option value="001309.SZ">德明利 001309.SZ</option><option value="02498.HK">速腾聚创 02498.HK</option></select> <select name="sector" aria-label="行业"><option value="">全部行业</option><option value="互联网">互联网</option><option value="光通信">光通信</option><option value="半导体制造">半导体制造</option><option value="半导体封测">半导体封测</option><option value="存储芯片">存储芯片</option><option value="市场日程">市场日程</option><option value="智能驾驶">智能驾驶</option><option value="服务器芯片">服务器芯片</option><option value="消费电子">消费电子</option><option value="物业服务">物业服务</option></select> <select name="kind" aria-label="类型"><option value="">全部类型</option><option value="公司治理">公司治理</option><option value="公司经营">公司经营</option><option value="市场日程">市场日程</option><option value="投资者关系">投资者关系</option><option value="政策法规">政策法规</option><option value="股东行为">股东行为</option><option value="行业变化">行业变化</option><option value="资本运作">资本运作</option><option value="风险事件">风险事件</option></select> <select name="level" aria-label="级别"><option value="">全部级别</option><option value="重大">重大</option><option value="重要">重要</option><option value="关注">关注</option></select>
+        <input name="day" type="date" aria-label="信息或日程日期">
+        <button type="reset">清除筛选</button>
+      </div>
+    <!-- controls:end -->
+    </form>
+    <div class="info" hidden>
+      <p role="status" aria-live="polite"></p>
+      <button type="button" id="expand">展开全部解读</button>
+    </div>
+    <noscript>以下为本期及历史归档，展开条目可看 AI 解读与来源。筛选需启用 JavaScript。</noscript>
+    <div id="feed">
+    <!-- entries:start -->
+      <article id="gb-47955" data-company="02498.HK" data-sector="智能驾驶" data-level="重大" data-kind="政策法规" data-day="2026-12-30 2027-01-01" data-display="2026-12-30" data-range="today week next">
+        <div class="when"><time datetime="2026-12-30">2026-12-30</time><span>重大</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>待实施</span><span>信息日期 2026-12-30　日程 2027-01-01</span></div>
+          <h2>组合驾驶辅助系统强制国标将实施</h2>
+          <p class="fact">市场监管总局确认，GB 47955—2026 于 1 月 1 日实施。新申请型式批准的车型须执行。此前已获批且已申报相关参数的车型仍可按原要求变更扩展，未申报的车型在变更扩展时申报相关参数须执行新规。</p>
+          <details>
+            <summary>AI 解读与原文<span>速腾聚创</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中期</h3><ul><li><a href="../index.html?q=02498.HK#company-02498.HK">速腾聚创</a><b>待观察，影响程度高</b>车企可能调整感知方案。标准没有指定必须使用激光雷达，装车量还取决于车型选型。</li></ul>
+              <p><strong>研究判断</strong>速腾聚创的毛利修复仍取决于单价、产品成本和更换拨备，暂不提高销量假设。</p>
+              <p><strong>后续观察</strong>看新车型传感器配置、定点转量产进度和单车价值量。</p>
+              <div class="sources"><a href="https://www.samr.gov.cn/xw/sj/art/2026/art_9448cfc1d7b64d0abdda26245d6e9e0c.html" target="_blank" rel="noopener noreferrer">市场监管总局实施提醒 2026-12-30</a> <a href="https://www.miit-eidc.org.cn/art/2026/12/28/art_1657_13092.html" target="_blank" rel="noopener noreferrer">工信部装备工业发展中心实施范围 2026-12-28</a> <a href="https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_7bcb480b0db5432f8542157a9fc12841.html" target="_blank" rel="noopener noreferrer">工信部标准发布说明 2026-07-02</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="poly-egm-202612" data-company="06049.HK" data-sector="物业服务" data-level="重要" data-kind="公司治理" data-day="2026-12-15 2026-12-30" data-display="2026-12-30" data-range="today week">
+        <div class="when"><time datetime="2026-12-30">2026-12-30</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>公司治理</b><span>待核结果</span><span>信息日期 2026-12-15　日程 2026-12-30</span></div>
+          <h2>保利物业临时股东会，关联交易上限待核</h2>
+          <p class="fact">按通知，会议定于 12 月 30 日 10 时召开，议题包括 2027 至 2029 年物业管理、案场协销及其他增值服务关联交易的年度上限。截至本期截点，尚未核实表决结果。</p>
+          <details>
+            <summary>AI 解读与原文<span>保利物业</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中期</h3><ul><li><a href="../index.html?q=06049.HK#company-06049.HK">保利物业</a><b>待观察，影响程度中</b>年度上限约束可开展的交易规模，实际收入取决于项目执行，收款还要看账期。</li></ul>
+              <p><strong>研究判断</strong>继续核对原报告中的经营现金流压力，不把拟议上限当作在手订单。</p>
+              <p><strong>后续观察</strong>先查表决结果，再追踪关联收入、应收款和回款进度。</p>
+              <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121500337_c.pdf" target="_blank" rel="noopener noreferrer">港交所股东会通告 2026-12-15</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="memory-1q27" data-company="001309.SZ 603986.SH 688008.SH" data-sector="存储芯片" data-level="重大" data-kind="行业变化" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重大</span></div>
+        <div class="story">
+          <div class="labels"><b>行业变化</b><span>机构预测</span></div>
+          <h2>机构预计一季度 DRAM 与 NAND 合约价分化</h2>
+          <p class="fact">TrendForce 预计 2027 年一季度常规 DRAM 合约价环比上涨 3% 至 8%，NAND Flash 整体合约价下跌 3% 至 8%，企业级 SSD 价格有望持平。以上均为预测。</p>
+          <details>
+            <summary>AI 解读与原文<span>德明利、兆易创新、澜起科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　下一季度</h3><ul><li><a href="../index.html?q=001309.SZ#company-001309.SZ">德明利</a><b>偏负面，影响程度高</b>若成品售价先降，高成本 NAND 库存会压缩毛利。企业级 SSD 占比提高可能缓冲影响。</li><li><a href="../index.html?q=603986.SH#company-603986.SH">兆易创新</a><b>分化，影响程度中</b>利基 DRAM 与 NOR Flash 的价格周期不同，不能套用整体 DRAM 的涨幅。</li><li><a href="../index.html?q=688008.SH#company-688008.SH">澜起科技</a><b>待观察，影响程度中</b>内存接口芯片更依赖服务器内存条的出货量和代际升级，颗粒价格传导有限。</li></ul>
+              <p><strong>研究判断</strong>重估德明利库存周转和毛利率的下行情景。兆易与澜起应分产品验证，避免统一上调盈利假设。</p>
+              <p><strong>后续观察</strong>核对一季度实际合约价、企业级 SSD 出货和存货跌价准备。</p>
+              <div class="sources"><a href="https://www.trendforce.cn/presscenter/news/20261229-13375.html" target="_blank" rel="noopener noreferrer">TrendForce 一季度展望 2026-12-29</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="renewal-2027" data-company="603893.SH 02498.HK" data-sector="消费电子、智能驾驶" data-level="重大" data-kind="政策法规" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重大</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>正式通知</span></div>
+          <h2>2027 年“两新”政策覆盖新能源车与清洁机器人</h2>
+          <p class="fact">发改委、财政部公布 2027 年支持方案。个人新购新能源乘用车或新能源皮卡按车价补助 6%，每辆上限 1.3 万元，报废及置换另有标准。扫地、擦窗机器人按售价补助 15%，每件上限 500 元，每人每类限 1 件。</p>
+          <details>
+            <summary>AI 解读与原文<span>瑞芯微、速腾聚创</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　2027 年</h3><ul><li><a href="../index.html?q=603893.SH#company-603893.SH">瑞芯微</a><b>潜在正面，影响程度中</b>清洁机器人需求可能带动终端芯片备货，取决于补贴机型的方案份额。</li><li><a href="../index.html?q=02498.HK#company-02498.HK">速腾聚创</a><b>潜在正面，影响程度中</b>新能源车销量若改善，仍需搭载雷达的车型占比同步提高，才能拉动交付。</li></ul>
+              <p><strong>研究判断</strong>需求端出现支持因素。补助对象是消费者，不能计作两家公司的直接补贴收入。</p>
+              <p><strong>后续观察</strong>核对地方启动日期、纳入机型、终端销量及供应链补库节奏。</p>
+              <div class="sources"><a href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html" target="_blank" rel="noopener noreferrer">发改委、财政部通知 2026-12-29</a> <a href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf" target="_blank" rel="noopener noreferrer">补助标准附件 2026-12-29</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="yofc-fund-2026" data-company="06869.HK" data-sector="光通信" data-level="重要" data-kind="资本运作" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>资本运作</b><span>募集期</span></div>
+          <h2>长飞资本认缴并购基金约 3.51 亿元</h2>
+          <p class="fact">长飞光纤子公司长飞资本以自有资金认缴 35,104.50 万元，占基金总认缴额 14.1818 亿元的 24.75%。投资方向包括人工智能、光电子、激光和半导体。基金仍需备案。</p>
+          <details>
+            <summary>AI 解读与原文<span>长飞光纤光缆</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中长期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>待观察，影响程度中</b>后续出资会占用现金，产业协同要看实际投资标的和退出条件。</li></ul>
+              <p><strong>研究判断</strong>在自由现金流测算中分期跟踪实缴额，暂不计入并购收益。</p>
+              <p><strong>后续观察</strong>关注基金备案、缴款安排及首批投资项目。</p>
+              <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901363_c.pdf" target="_blank" rel="noopener noreferrer">港交所海外监管公告 2026-12-29</a> <a href="https://pdf.dfcfw.com/pdf/H2_AN202612291833316311_1.pdf" target="_blank" rel="noopener noreferrer">上交所临 2026-048 2026-12-30</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="gd-plan-2027" data-company="603986.SH" data-sector="存储芯片" data-level="重要" data-kind="公司经营" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>公司经营</b><span>年度目标</span></div>
+          <h2>兆易创新提出 2027 年现金分红和流片目标</h2>
+          <p class="fact">公司行动方案提出现金分红比例不低于 30%，全新产品研发流片项目力争不少于 40 个，不含改版。公司给出的 2026 年全年同口径项目数为 36 个。</p>
+          <details>
+            <summary>AI 解读与原文<span>兆易创新</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　2027 年</h3><ul><li><a href="../index.html?q=603986.SH#company-603986.SH">兆易创新</a><b>潜在正面，影响程度中</b>分红目标有助于评估资本分配。流片之后仍需验证、设计导入和量产。</li></ul>
+              <p><strong>研究判断</strong>原报告对盈利兑现的要求仍在。分红比例属于行动目标，尚无确定的每股派息额。</p>
+              <p><strong>后续观察</strong>核对年度分配预案及新产品收入转化。</p>
+              <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900980_c.pdf" target="_blank" rel="noopener noreferrer">港交所行动方案 2026-12-29</a> <a href="https://pdf.dfcfw.com/pdf/H2_AN202612291833313517_1.pdf" target="_blank" rel="noopener noreferrer">A 股公告 2026-105（东财转载） 2026-12-30</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="ht-preform-202612" data-company="06869.HK" data-sector="光通信" data-level="重要" data-kind="行业变化" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>行业变化</b><span>修订预案</span></div>
+          <h2>亨通下调定增上限，保留年产 800 吨光棒项目</h2>
+          <p class="fact">亨通光电将定增募资上限从 66.36 亿元降至 60.52 亿元。内蒙古项目沿用原规划，拟年产 800 吨光纤预制棒、600 万芯公里光纤，建设期 26 个月。不能把原规划重复计入新增供给。</p>
+          <details>
+            <summary>AI 解读与原文<span>长飞光纤光缆</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中长期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>潜在负面，影响程度中</b>同业扩产若按期投放，供给紧张程度可能缓解，影响长飞的中期议价能力。</li></ul>
+              <p><strong>研究判断</strong>保留光纤价格与利润率回落情景。此次修订没有证实新产能已投产。</p>
+              <p><strong>后续观察</strong>核对融资进度、开工日期、产线良率和客户认证。</p>
+              <div class="sources"><a href="https://static.cninfo.com.cn/finalpage/2026-12-29/1225751170.PDF" target="_blank" rel="noopener noreferrer">亨通光电定增预案修订稿 2026-12-29</a> <a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001298&amp;gather=1&amp;id=12788362" target="_blank" rel="noopener noreferrer">调整说明 2026-125（新浪转载） 2026-12-29</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="twsc-hqx" data-company="001309.SZ" data-sector="存储芯片" data-level="重要" data-kind="资本运作" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>资本运作</b><span>完成登记</span></div>
+          <h2>德明利增资宏祺芯约 4 亿元，新介质方案仍在送样</h2>
+          <p class="fact">12 月 28 日，公司公告宏祺芯完成变更登记，德明利持股约 7.05%，战略合作协议未约定具体交易金额。29 日披露的调研记录显示，新介质企业存储方案仍处于送样测试和系统适配阶段。</p>
+          <details>
+            <summary>AI 解读与原文<span>德明利</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中长期</h3><ul><li><a href="../index.html?q=001309.SZ#company-001309.SZ">德明利</a><b>待观察，影响程度中</b>自研主控与上游介质有协同可能，但规模销售仍取决于验证周期与客户认证。</li></ul>
+              <p><strong>研究判断</strong>原研究关注现金兑现，需把股权投资支出与既有企业级 SSD 销售分开评估。</p>
+              <p><strong>后续观察</strong>跟踪出资付款、送样通过率和首批量产订单。</p>
+              <div class="sources"><a href="https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-29/dd212785-722d-4d66-9056-091fe5bf719f.PDF" target="_blank" rel="noopener noreferrer">深交所调研记录 2026-12-29</a> <a href="https://static.cninfo.com.cn/finalpage/2026-12-28/1225747887.PDF" target="_blank" rel="noopener noreferrer">巨潮资讯增资进展公告 2026-12-28</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="cxmt-1260h" data-company="603986.SH" data-sector="存储芯片" data-level="重要" data-kind="政策法规" data-day="2026-12-29" data-display="2026-12-29" data-range="week">
+        <div class="when"><time datetime="2026-12-29">2026-12-29</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>公告发布</span></div>
+          <h2>美国国防部将长鑫存储移出 1260H 名单</h2>
+          <p class="fact">美国联邦公报刊登长鑫存储（CXMT）移出名单的决定，并保留依据补充理由重新列入的可能。兆易创新此前披露过向长鑫集团采购代工 DRAM 产品的安排。</p>
+          <details>
+            <summary>AI 解读与原文<span>兆易创新</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中期</h3><ul><li><a href="../index.html?q=603986.SH#company-603986.SH">兆易创新</a><b>待观察，影响程度中</b>该决定只针对 1260H 名单，不能据此推断其他出口限制解除或供货量增加。</li></ul>
+              <p><strong>研究判断</strong>先核对供应保障和采购成本，不据此改变对长鑫投资价值的判断。</p>
+              <p><strong>后续观察</strong>跟踪后续名单变化、关联采购执行额及 DRAM 交付情况。</p>
+              <div class="sources"><a href="https://public-inspection.federalregister.gov/2026-26493.pdf" target="_blank" rel="noopener noreferrer">美国联邦公报 2026-26493 2026-12-29</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0122/2026012201366_c.pdf" target="_blank" rel="noopener noreferrer">兆易创新采购通函 2026-01-22</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="us-s6088" data-company="00981.HK 09988.HK 00700.HK" data-sector="半导体制造、互联网" data-level="重大" data-kind="政策法规" data-day="2026-12-28" data-display="2026-12-28" data-range="week">
+        <div class="when"><time datetime="2026-12-28">2026-12-28</time><span>重大</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>立法进展</span></div>
+          <h2>美国芯片出口管制法案推进，中方回应</h2>
+          <p class="fact">美国国会通过的 S.6088 文本涉及部分集成电路的出口许可及半导体制造设备管制。12 月 25 日和 28 日，中方先后回应。此处记录立法进展，具体生效及适用范围仍待核实。</p>
+          <details>
+            <summary>AI 解读与原文<span>中芯国际、阿里巴巴、腾讯控股</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短中期</h3><ul><li><a href="../index.html?q=00981.HK#company-00981.HK">中芯国际</a><b>潜在负面，影响程度高</b>重点核对受限设备及维保范围，若影响到厂或维护，产能爬坡可能放缓。</li><li><a href="../index.html?q=09988.HK#company-09988.HK">阿里巴巴</a><b>潜在负面，影响程度中</b>高端算力供应若受限，云业务扩容的时间和单位成本可能变化。</li><li><a href="../index.html?q=00700.HK#company-00700.HK">腾讯控股</a><b>潜在负面，影响程度中</b>关注加速卡交付和替代方案的迁移成本，暂不能量化影响。</li></ul>
+              <p><strong>研究判断</strong>优先复核中芯的扩产进度、阿里与腾讯的算力投入回报。无证据表明具体订单已取消。</p>
+              <p><strong>后续观察</strong>查最终法律状态、执行细则、豁免范围及公司采购披露。</p>
+              <div class="sources"><a href="https://ipc.fmprc.gov.cn/chn/fyrth/202612/t20261228_12087380.htm" target="_blank" rel="noopener noreferrer">外交部记者会 2026-12-28</a> <a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html" target="_blank" rel="noopener noreferrer">商务部答记者问 2026-12-25</a> <a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm" target="_blank" rel="noopener noreferrer">美国国会通过文本第 2、3 节 </a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="ai-law-first" data-company="00700.HK 09988.HK 01024.HK" data-sector="互联网" data-level="重大" data-kind="政策法规" data-day="2026-12-28" data-display="2026-12-28" data-range="week">
+        <div class="when"><time datetime="2026-12-28">2026-12-28</time><span>重大</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>初次审议</span></div>
+          <h2>人工智能法草案首次提请审议</h2>
+          <p class="fact">据新华社，草案共 6 章 81 条，提出分级分类治理，对关键人工智能拟设专门规定。此次为全国人大常委会初次审议。</p>
+          <details>
+            <summary>AI 解读与原文<span>腾讯控股、阿里巴巴、快手科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中长期</h3><ul><li><a href="../index.html?q=00700.HK#company-00700.HK">腾讯控股</a><b>待观察，影响程度中</b>需区分基础模型、企业服务和消费应用各自承担的安全责任。</li><li><a href="../index.html?q=09988.HK#company-09988.HK">阿里巴巴</a><b>待观察，影响程度中</b>企业客户使用云上模型时，责任划分会影响合规投入和交付流程。</li><li><a href="../index.html?q=01024.HK#company-01024.HK">快手科技</a><b>待观察，影响程度中</b>重点看视频生成、内容分发和平台审核的要求。</li></ul>
+              <p><strong>研究判断</strong>暂不调整云业务和可灵的利润假设，待最终条文明确后再测算合规成本。</p>
+              <p><strong>后续观察</strong>跟踪后续审议、关键人工智能定义与实施过渡期。</p>
+              <div class="sources"><a href="https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html" target="_blank" rel="noopener noreferrer">新华社审议报道 2026-12-28</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="ks-cancel-20261228" data-company="01024.HK" data-sector="互联网" data-level="重要" data-kind="资本运作" data-day="2026-12-28" data-display="2026-12-28" data-range="week">
+        <div class="when"><time datetime="2026-12-28">2026-12-28</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>资本运作</b><span>已注销</span></div>
+          <h2>快手注销此前购回的 4,248.04 万股 B 类股</h2>
+          <p class="fact">按翌日披露报表所列 16 笔注销相加，共注销 42,480,400 股。另有 6,506,747 股 A 类转为 B 类。转换本身不改变总股数，期末 B 类股为 3,606,027,113 股。</p>
+          <details>
+            <summary>AI 解读与原文<span>快手科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=01024.HK#company-01024.HK">快手科技</a><b>中性，影响程度中</b>注销对应此前购回的股份，重新测算每股价值时需核对原有股数是否已剔除这部分股份。</li></ul>
+              <p><strong>研究判断</strong>更新股本分母时避免重复扣减。原研究关注的现金消耗仍要看经营数据。</p>
+              <p><strong>后续观察</strong>对照月报表、库存股和加权平均股数。</p>
+              <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801286_c.pdf" target="_blank" rel="noopener noreferrer">港交所翌日披露报表 2026-12-28</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="jcet-b2" data-company="600584.SH" data-sector="半导体封测" data-level="重大" data-kind="风险事件" data-day="2026-12-26" data-display="2026-12-26" data-range="week">
+        <div class="when"><time datetime="2026-12-26">2026-12-26</time><span>重大</span></div>
+        <div class="story">
+          <div class="labels"><b>风险事件</b><span>损失评估中</span></div>
+          <h2>长电先进厂房发生火情，部分洁净室受影响</h2>
+          <p class="fact">12 月 24 日江阴长电先进 B2 厂房屋顶起火，已扑灭，无人员伤亡。主要生产区未直接过火，部分洁净室环境受到影响。公司初判对全年收入和净利润影响较小，最终损失尚待评估。</p>
+          <details>
+            <summary>AI 解读与原文<span>长电科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=600584.SH#company-600584.SH">长电科技</a><b>偏负面，影响程度中</b>恢复洁净室环境可能影响短期排产，影响大小取决于复产速度和其他厂区调度能力。</li></ul>
+              <p><strong>研究判断</strong>先核对当季交付和修复成本，再判断原报告中的利润改善能否延续。</p>
+              <p><strong>后续观察</strong>跟踪复产、客户订单交付、损失确认与保险赔付。</p>
+              <div class="sources"><a href="https://static.cninfo.com.cn/finalpage/2026-12-26/1225747188.PDF" target="_blank" rel="noopener noreferrer">巨潮资讯临 2026-069 2026-12-26</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="miit-2027" data-company="06869.HK 688008.SH" data-sector="光通信、服务器芯片" data-level="重要" data-kind="政策法规" data-day="2026-12-26" data-display="2026-12-26" data-range="week">
+        <div class="when"><time datetime="2026-12-26">2026-12-26</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>工作部署</span></div>
+          <h2>工信部部署新一代通信网和超大规模智算集群建设</h2>
+          <p class="fact">全国工业和信息化工作会议部署 2027 年任务，包括推进新一代通信网建设、超大规模智算集群建设及 6G 技术创新。会议未披露相关公司的中标份额。</p>
+          <details>
+            <summary>AI 解读与原文<span>长飞光纤光缆、澜起科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中长期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>潜在正面，影响程度中</b>网络和数据中心互联建设可能增加光纤需求，实际增量需看集采规模与产品规格。</li><li><a href="../index.html?q=688008.SH#company-688008.SH">澜起科技</a><b>潜在正面，影响程度中</b>服务器扩容可能拉动内存接口芯片需求，采购节奏取决于项目投资和平台配置。</li></ul>
+              <p><strong>研究判断</strong>行业方向支持原有需求假设，未形成可直接计入盈利预测的订单。</p>
+              <p><strong>后续观察</strong>跟踪运营商资本开支、服务器招标和内存条配置。</p>
+              <div class="sources"><a href="https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html" target="_blank" rel="noopener noreferrer">工信部工作会议通稿 2026-12-26</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="tencent-enflame-202612" data-company="00700.HK" data-sector="互联网" data-level="重要" data-kind="公司经营" data-day="2026-12-26" data-display="2026-12-26" data-range="week">
+        <div class="when"><time datetime="2026-12-26">2026-12-26</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>公司经营</b><span>待审议</span></div>
+          <h2>燧原科技拟与腾讯系采购方补充约定 AI 加速卡交付</h2>
+          <p class="fact">据供应商燧原科技公告，拟议补充协议涉及某型号 AI 加速卡及模组，约定 2027 年底前完成一定数量交付，并保障至 2028 年底的订单交付。该事项尚需燧原股东会审议。</p>
+          <details>
+            <summary>AI 解读与原文<span>腾讯控股</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中长期</h3><ul><li><a href="../index.html?q=00700.HK#company-00700.HK">腾讯控股</a><b>待观察，影响程度中</b>国产加速卡可能拓宽算力来源，实际采购节奏、软硬件适配和使用效率尚待验证。</li></ul>
+              <p><strong>研究判断</strong>腾讯云的投入回报仍需结合现金支出评估，不能将供应商预计关联额度视为已下订单。</p>
+              <p><strong>后续观察</strong>跟踪股东会结果、协议签署和交付进度。</p>
+              <div class="sources"><a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12785085&amp;stockid=688801" target="_blank" rel="noopener noreferrer">燧原科技 2026-010（新浪转载） 2026-12-26</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="yofc-q3-call" data-company="06869.HK" data-sector="光通信" data-level="重要" data-kind="投资者关系" data-day="2026-12-25" data-display="2026-12-25" data-range="week">
+        <div class="when"><time datetime="2026-12-25">2026-12-25</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>投资者关系</b><span>会后实录</span></div>
+          <h2>长飞业绩会称订单饱满，数据中心光纤供应仍紧</h2>
+          <p class="fact">管理层称产能利用率仍高，AI 数据中心相关产品供应偏紧，暂未看到客户需求出现趋势性变化。公司表示运营商本轮普通光缆集采单价较上轮提高，同时提示毛利率会受供需和产品组合影响。</p>
+          <details>
+            <summary>AI 解读与原文<span>长飞光纤光缆</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短中期</h3><ul><li><a href="../index.html?q=06869.HK#company-06869.HK">长飞光纤光缆</a><b>偏正面，影响程度高</b>短期需求得到管理层反馈支持，集采报价仍需按中标份额、实际交付和结算口径核对。</li></ul>
+              <p><strong>研究判断</strong>近期订单支撑景气判断，但三季度毛利率不能直接外推。需结合同业扩产和现金回收检验利润持续性。</p>
+              <p><strong>后续观察</strong>关注光棒新增供给、运营商订单交付、应收和存货周转。</p>
+              <div class="sources"><a href="https://roadshow.cnstock.com/fbh/cfgx202603" target="_blank" rel="noopener noreferrer">中国证券网路演实录 2026-12-25</a> <a href="https://static.cninfo.com.cn/finalpage/2026-12-19/1225733080.PDF" target="_blank" rel="noopener noreferrer">巨潮资讯会议预告 2026-12-19</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="gd-buy-202612" data-company="603986.SH" data-sector="存储芯片" data-level="重要" data-kind="股东行为" data-day="2026-12-24" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>股东行为</b><span>已完成</span></div>
+          <h2>兆易创新实控人完成约 10.11 亿元增持</h2>
+          <p class="fact">12 月 14 至 24 日，朱一明累计增持 4,564,760 股 A 股，占总股本 0.65%，金额约 10.11 亿元（不含交易费用）。完成后与一致行动人合计持股 7.42%。</p>
+          <details>
+            <summary>AI 解读与原文<span>兆易创新</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=603986.SH#company-603986.SH">兆易创新</a><b>偏正面，影响程度中</b>股东增持兑现了原计划，公司经营现金流和每股盈利不会因此直接增加。</li></ul>
+              <p><strong>研究判断</strong>增长与估值假设仍需产品价格和盈利数据支持。</p>
+              <p><strong>后续观察</strong>核对后续股权变动、库存和产品毛利率。</p>
+              <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401048_c.pdf" target="_blank" rel="noopener noreferrer">港交所增持结果 2026-12-24</a> <a href="https://static.cninfo.com.cn/finalpage/2026-12-25/1225742650.PDF" target="_blank" rel="noopener noreferrer">巨潮资讯 2026-102 2026-12-25</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="tfme-buyback-202612" data-company="002156.SZ" data-sector="半导体封测" data-level="重要" data-kind="资本运作" data-day="2026-12-24" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>资本运作</b><span>执行中</span></div>
+          <h2>通富微电首次回购 77.4 万股</h2>
+          <p class="fact">12 月 23 日首次回购占总股本约 0.05%，成交金额约 2,999.79 万元（不含费用）。计划总额 1.5 亿至 3 亿元，用途为股权激励或员工持股计划。</p>
+          <details>
+            <summary>AI 解读与原文<span>通富微电</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短中期</h3><ul><li><a href="../index.html?q=002156.SZ#company-002156.SZ">通富微电</a><b>中性，影响程度低</b>首次实施确认了资金支出，股份用途不支持直接按注销测算每股收益。</li></ul>
+              <p><strong>研究判断</strong>回购需要现金，继续核对原报告关注的现金流和资本开支。</p>
+              <p><strong>后续观察</strong>关注后续累计回购额及股份实际用途。</p>
+              <div class="sources"><a href="https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-24/197d9cc1-30e6-4397-aabd-ac7f03da1623.PDF" target="_blank" rel="noopener noreferrer">深交所首次回购公告 2026-12-24</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="montage-vesting-202612" data-company="688008.SH" data-sector="服务器芯片" data-level="关注" data-kind="股东行为" data-day="2026-12-24" data-display="2026-12-24" data-range="week">
+        <div class="when"><time datetime="2026-12-24">2026-12-24</time><span>关注</span></div>
+        <div class="story">
+          <div class="labels"><b>股东行为</b><span>完成过户</span></div>
+          <h2>澜起科技完成约 130.77 万股限制性股票归属</h2>
+          <p class="fact">两期激励计划合计 1,307,733 股于 12 月 23 日完成过户，涉及 297 人。股份来自二级市场回购的 A 股，公司总股本未变。</p>
+          <details>
+            <summary>AI 解读与原文<span>澜起科技</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　短期</h3><ul><li><a href="../index.html?q=688008.SH#company-688008.SH">澜起科技</a><b>中性，影响程度低</b>过户使用已有股份，计算股本时无需按新增发行处理。</li></ul>
+              <p><strong>研究判断</strong>不改变对服务器平台升级的判断，分开核算股份支付费用和股数。</p>
+              <p><strong>后续观察</strong>核对年报激励成本及加权平均股数。</p>
+              <div class="sources"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401053_c.pdf" target="_blank" rel="noopener noreferrer">港交所归属结果 2026-12-24</a> <a href="https://pdf.dfcfw.com/pdf/H2_AN202612241833097588_1.pdf" target="_blank" rel="noopener noreferrer">A 股公告 2026-072（东财转载） 2026-12-25</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="hk-half-20261231" data-company="" data-sector="市场日程" data-level="关注" data-kind="市场日程" data-day="2026-12-01 2026-12-31" data-display="2026-12-31" data-range="next">
+        <div class="when"><time datetime="2026-12-31">2026-12-31</time><span>关注</span></div>
+        <div class="story">
+          <div class="labels"><b>市场日程</b><span>日程确认</span><span>信息日期 2026-12-01　日程 2026-12-31</span></div>
+          <h2>港股半日交易，下午休市</h2>
+          <p class="fact">港股证券市场新年前夕不设午市，当日为非交收日。按香港结算时间表，12 月 30 日和 31 日的交易均于 2027 年 1 月 5 日交收。</p>
+          <details>
+            <summary>AI 解读与原文<span>交易安排</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　当日</h3>
+              <p><strong>研究判断</strong>交易安排只影响市场时间与交收，不改变公司经营判断。</p>
+              <p><strong>后续观察</strong>跨市场比较时留意港股与 A 股收盘时间不同。</p>
+              <div class="sources"><a href="https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_CLR_047_2026.pdf#page=3" target="_blank" rel="noopener noreferrer">香港结算时间表第 3 页 2026-12-01</a> <a href="https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/cc_SEHK_CT_075_2025.pdf#page=2" target="_blank" rel="noopener noreferrer">港交所 2026 年证券市场假期 2025-06-02</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="anti-gambling-852" data-company="00700.HK 01024.HK 09999.HK" data-sector="互联网" data-level="重要" data-kind="政策法规" data-day="2026-12-01 2027-01-01" data-display="2027-01-01" data-range="next">
+        <div class="when"><time datetime="2027-01-01">2027-01-01</time><span>重要</span></div>
+        <div class="story">
+          <div class="labels"><b>政策法规</b><span>待实施</span><span>信息日期 2026-12-01　日程 2027-01-01</span></div>
+          <h2>《跨境赌博防治条例》施行</h2>
+          <p class="fact">国务院令第 852 号第十六条要求互联网服务提供者监测识别涉赌信息，发现后立即停止传输、采取处置措施、保存记录并及时向有关部门报告。此项为行业合规日程。</p>
+          <details>
+            <summary>AI 解读与原文<span>腾讯控股、快手科技、网易</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　中期</h3><ul><li><a href="../index.html?q=00700.HK#company-00700.HK">腾讯控股</a><b>待观察，影响程度中</b>关注社交链接和小程序的风险识别与处置。</li><li><a href="../index.html?q=01024.HK#company-01024.HK">快手科技</a><b>待观察，影响程度中</b>关注短视频和直播间对站外导流的审核。</li><li><a href="../index.html?q=09999.HK#company-09999.HK">网易</a><b>待观察，影响程度中</b>关注游戏社群、外链及用户举报处理。</li></ul>
+              <p><strong>研究判断</strong>新增合规检查项，暂无依据直接下调相关业务收入。</p>
+              <p><strong>后续观察</strong>留意平台规则、执行口径及后续披露的合规投入。</p>
+              <div class="sources"><a href="https://www.mee.gov.cn/zcwj/gwywj/202612/t20261201_1187986.shtml" target="_blank" rel="noopener noreferrer">生态环境部转载国务院令全文 2026-12-01</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="new-year-2027" data-company="" data-sector="市场日程" data-level="关注" data-kind="市场日程" data-day="2026-12-23 2027-01-01" data-display="2027-01-01" data-range="next">
+        <div class="when"><time datetime="2027-01-01">2027-01-01</time><span>关注</span></div>
+        <div class="story">
+          <div class="labels"><b>市场日程</b><span>日程确认</span><span>信息日期 2026-12-23　日程 2027-01-01</span></div>
+          <h2>沪深港元旦休市，1 月 4 日恢复交易</h2>
+          <p class="fact">沪深市场 1 月 1 至 3 日休市，1 月 4 日起照常开市。港股 1 月 1 日为假期，随后为周末，1 月 4 日为全日交易。</p>
+          <details>
+            <summary>AI 解读与原文<span>交易安排</span></summary>
+            <div class="analysis">
+              <h3>AI 影响分析　假期</h3>
+              <p><strong>研究判断</strong>休市安排不改变研究结论，假期披露的公司信息仍需单独跟踪。</p>
+              <p><strong>后续观察</strong>复市时核对节日期间发布的公告及政策。</p>
+              <div class="sources"><a href="https://www.szse.cn/disclosure/notice/general/t20261223_624535.html" target="_blank" rel="noopener noreferrer">深交所休市安排 2026-12-23</a> <a href="https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml" target="_blank" rel="noopener noreferrer">上交所休市日历 2026-12-24</a> <a href="https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_CLR_047_2026.pdf#page=3" target="_blank" rel="noopener noreferrer">香港结算时间表第 3 页 2026-12-01</a></div>
+            </div>
+          </details>
+        </div>
+      </article>
+    <!-- entries:end -->
+    </div>
+    <section id="empty" hidden><h2>没有匹配的事件</h2><p>当前条件下没有收录事项。可清除筛选查看其他公司或日期。</p><button type="reset" form="filters">清除筛选</button></section>
+    <footer><span>日程按归档截点展示，实际安排以最新公告为准。</span><a href="#top">回到顶部</a></footer>
+  </main>
+  <script>
+(() => {
+  'use strict';
+
+  const form = document.getElementById('filters');
+  const fields = Array.from(form.querySelectorAll('[name]'));
+  const periods = Array.from(form.querySelectorAll('[data-period]'));
+  const info = document.querySelector('.info');
+  const expand = document.getElementById('expand');
+  const feed = document.getElementById('feed');
+  const entries = Array.from(feed.querySelectorAll('article'));
+  const empty = document.getElementById('empty');
+  let range = '';
+  let visible = [];
+
+  function readUrl() {
+    const params = new URL(location.href).searchParams;
+    range = periods.find(b => b.dataset.period === params.get('range'))?.dataset.period || '';
+    for (const field of fields) {
+      field.value = params.get(field.name) || '';
+      if (field.selectedIndex === -1) field.selectedIndex = 0;
+    }
+    if (form.elements.day.value) range = '';
+  }
+
+  function writeUrl() {
+    const url = new URL(location.href);
+    url.hash = '';
+    url.search = '';
+    if (range) url.searchParams.set('range', range);
+    for (const field of fields) {
+      if (field.value) url.searchParams.set(field.name, field.value);
+    }
+    try { history.replaceState(null, '', url); }
+    catch { /* 本地文件禁用地址改写时仍可继续筛选。 */ }
+  }
+
+  function syncButton() {
+    expand.hidden = !visible.length;
+    expand.textContent = visible.every(row => row.querySelector('details').open) ? '收起全部解读' : '展开全部解读';
+  }
+
+  // 同一记录可在披露日和实施日命中。切换窗口时只改变排序和显示的主日期。
+  function render() {
+    const day = form.elements.day.value;
+    const active = fields.filter(f => f.name !== 'day' && f.value);
+    const matches = entries.filter(row => active.every(f => row.dataset[f.name].split(/[ 、]/).includes(f.value)));
+    for (const b of periods) {
+      const period = b.dataset.period;
+      b.setAttribute('aria-pressed', String(!day && period === range));
+      const count = matches.filter(row => !period || row.dataset.range.split(' ').includes(period)).length;
+      b.textContent = b.textContent.replace(/\d+$/, count);
+    }
+    for (const row of entries) row.hidden = true;
+    visible = matches.filter(row => {
+      const match = day ? row.dataset.day.split(' ').includes(day) : !range || row.dataset.range.split(' ').includes(range);
+      row.hidden = !match;
+      if (row.hidden) return false;
+      const time = row.querySelector('time');
+      const selected = day || (range === 'next' ? row.dataset.day.split(' ')[1] : row.dataset.display);
+      time.dateTime = time.textContent = selected;
+      return true;
+    });
+    if (range === 'next') visible.sort((a, b) => a.dataset.day.split(' ')[1].localeCompare(b.dataset.day.split(' ')[1]));
+    for (const row of visible) feed.append(row);
+    info.querySelector('p').textContent = '共 ' + visible.length + ' 条事件';
+    empty.hidden = visible.length > 0;
+    syncButton();
+  }
+
+  function restore() {
+    readUrl();
+    render();
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('article') && !target.hidden) {
+      target.querySelector('details').open = true;
+      target.scrollIntoView();
+    }
+  }
+
+  function update() {
+    writeUrl();
+    render();
+  }
+
+  for (const b of periods) b.addEventListener('click', () => {
+    range = b.dataset.period;
+    form.elements.day.value = '';
+    update();
+  });
+  form.addEventListener('change', event => {
+    if (event.target.name === 'day') range = '';
+    update();
+  });
+  form.addEventListener('reset', event => {
+    event.preventDefault();
+    range = '';
+    for (const field of fields) field.value = '';
+    update();
+  });
+  expand.addEventListener('click', () => {
+    const open = visible.some(row => !row.querySelector('details').open);
+    for (const row of visible) row.querySelector('details').open = open;
+    syncButton();
+  });
+  feed.addEventListener('toggle', syncButton, true);
+  window.addEventListener('popstate', restore);
+  form.hidden = info.hidden = false;
+  restore();
+})();
+  </script>
+</body>
+</html>
