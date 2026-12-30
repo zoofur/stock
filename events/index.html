@@ -53,6 +53,14 @@ h1 { font-size: 36px; letter-spacing: -.035em; }
 .periods [aria-pressed="true"], .periods [aria-pressed="true"]:hover { background: var(--ink); color: var(--field); }
 .fields { display: grid; grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)) auto auto; gap: 10px; }
 .fields > * { width: 100%; min-width: 0; }
+@media (forced-colors: none) {
+  .fields select {
+    appearance: none;
+    padding-right: 36px;
+    text-overflow: ellipsis;
+    background: var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23182b3f' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
+  }
+}
 .info { padding: 14px 0; }
 .info button { padding: 0; min-height: 36px; color: var(--accent); border: 0; background: transparent; }
 #feed { border-top: 1px solid var(--ink); }
