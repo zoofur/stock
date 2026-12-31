@@ -1,0 +1,129 @@
+{
+  "ticker": "01919.HK",
+  "fundamental_score": 52.5,
+  "dimensions": {
+    "1_financials": {
+      "score": 7,
+      "weight": 5,
+      "label": "2025年港股序列ROE 13.22%，2026年前三季度归母增长13.22%",
+      "reasons_pass": [],
+      "reasons_fail": [
+        "营收增速 -6.1% 停滞"
+      ]
+    },
+    "2_kline": {
+      "score": 8,
+      "weight": 4,
+      "label": "Stage 2 上升 · 均线多头排列 · YTD +40.9%",
+      "reasons_pass": [
+        "Stage 2 上升"
+      ],
+      "reasons_fail": []
+    },
+    "3_macro": {
+      "score": 4,
+      "weight": 3,
+      "label": "新出口订单48.9"
+    },
+    "4_peers": {
+      "score": 6,
+      "weight": 4,
+      "label": "两家国际班轮作经营对照"
+    },
+    "5_chain": {
+      "score": 6,
+      "weight": 4,
+      "label": "码头协同与船舶采购"
+    },
+    "6_research": {
+      "score": 5,
+      "weight": 3,
+      "label": "单一预测样本"
+    },
+    "7_industry": {
+      "score": 4,
+      "weight": 4,
+      "label": "交船高峰与复航风险"
+    },
+    "8_materials": {
+      "score": 5,
+      "weight": 3,
+      "label": "燃油附加费存在时滞"
+    },
+    "9_futures": {
+      "score": 4,
+      "weight": 2,
+      "label": "欧线近强远弱"
+    },
+    "10_valuation": {
+      "score": 2,
+      "weight": 5,
+      "label": "PE 7.31 · 历史分位 87.94 · 行业均值 —",
+      "reasons_pass": [],
+      "reasons_fail": [
+        "PE 已在 5 年高位区"
+      ]
+    },
+    "11_governance": {
+      "score": 6,
+      "weight": 4,
+      "label": "回购及关联租船并存"
+    },
+    "12_capital_flow": {
+      "score": null,
+      "weight": 0,
+      "label": "净流量缺证"
+    },
+    "13_policy": {
+      "score": 4,
+      "weight": 3,
+      "label": "收费暂停临近届满"
+    },
+    "14_moat": {
+      "score": 7,
+      "weight": 3,
+      "label": "航线网络具规模优势"
+    },
+    "15_events": {
+      "score": 5,
+      "weight": 4,
+      "label": "回购与扩船并行"
+    },
+    "16_lhb": {
+      "score": null,
+      "weight": 0,
+      "label": "港股不适用"
+    },
+    "17_sentiment": {
+      "score": null,
+      "weight": 0,
+      "label": "舆情样本失真"
+    },
+    "18_trap": {
+      "score": null,
+      "weight": 0,
+      "label": "⚪ 证据不足 · 未评分",
+      "data_status": "unknown"
+    },
+    "19_contests": {
+      "score": null,
+      "weight": 0,
+      "label": "组合样本不足"
+    },
+    "20_valuation_models": {
+      "score": 4,
+      "weight": 0,
+      "label": "基准值低于现价"
+    },
+    "21_research_workflow": {
+      "score": 6,
+      "weight": 0,
+      "label": "三季度利润集中"
+    },
+    "22_deep_methods": {
+      "score": 5,
+      "weight": 0,
+      "label": "单箱收益弹性较大"
+    }
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "ticker": "600498.SH",
+  "name": "烽火通信",
+  "overall_score": 32.6,
+  "verdict_label": "回避",
+  "verdict_detail": "基本面 47.0 · 共识 10.9",
+  "fundamental_score": 47.0,
+  "panel_consensus": 10.9,
+  "consensus_valid": true,
+  "school_lock": null,
+  "school_scores": {
+    "A": {
+      "group": "A",
+      "label": "经典价值派",
+      "desc": "巴菲特 / 格雷厄姆 / 费雪 / 芒格 一脉",
+      "n_members": 6,
+      "n_active": 6,
+      "short_excluded": 0,
+      "consensus": 9.8,
+      "avg_score": 24.0,
+      "vote_consensus": 10.0,
+      "score_mean": 24.0,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 5,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "B": {
+      "group": "B",
+      "label": "成长派",
+      "desc": "彼得·林奇 / 欧奈尔 / 蒂尔 / 伍德 一脉",
+      "n_members": 9,
+      "n_active": 9,
+      "short_excluded": 0,
+      "consensus": 13.5,
+      "avg_score": 26.6,
+      "vote_consensus": 13.3,
+      "score_mean": 26.6,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 2,
+      "bearish": 7,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "C": {
+      "group": "C",
+      "label": "宏观派",
+      "desc": "索罗斯 / 达利欧 / 马克斯 一脉",
+      "n_members": 5,
+      "n_active": 5,
+      "short_excluded": 2,
+      "consensus": 8.8,
+      "avg_score": 28.2,
+      "vote_consensus": 0.0,
+      "score_mean": 28.2,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 5,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "D": {
+      "group": "D",
+      "label": "技术派",
+      "desc": "利弗莫尔 / Minervini / 达瓦斯 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 7.5,
+      "avg_score": 26.7,
+      "vote_consensus": 0.0,
+      "score_mean": 26.7,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 3,
+      "skip": 1,
+      "dominant_signal": "bearish"
+    },
+    "E": {
+      "group": "E",
+      "label": "中式价投",
+      "desc": "段永平 / 张坤 / 朱少醒 / 冯柳 一脉",
+      "n_members": 7,
+      "n_active": 7,
+      "short_excluded": 0,
+      "consensus": 14.5,
+      "avg_score": 30.3,
+      "vote_consensus": 8.6,
+      "score_mean": 30.3,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 6,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "F": {
+      "group": "F",
+      "label": "A 股游资",
+      "desc": "龙虎榜顶流 23 位·章盟主/孙哥/赵老哥为代表",
+      "n_members": 24,
+      "n_active": 21,
+      "short_excluded": 0,
+      "consensus": 5.6,
+      "avg_score": 24.4,
+      "vote_consensus": 0.0,
+      "score_mean": 24.4,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 21,
+      "skip": 3,
+      "dominant_signal": "bearish"
+    },
+    "G": {
+      "group": "G",
+      "label": "量化派",
+      "desc": "Simons / Thorp / Shaw 一脉",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "H": {
+      "group": "H",
+      "label": "科技领袖派",
+      "desc": "黄仁勋 / 马斯克 / Altman / Saylor 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 69.1,
+      "avg_score": 60.0,
+      "vote_consensus": 73.3,
+      "score_mean": 60.0,
+      "verdict": "买入",
+      "bullish": 1,
+      "neutral": 2,
+      "bearish": 0,
+      "skip": 1,
+      "dominant_signal": "neutral"
+    },
+    "I": {
+      "group": "I",
+      "label": "AI 卡位/瓶颈猎手",
+      "desc": "Serenity · AI 供应链卡脖子/瓶颈点",
+      "n_members": 1,
+      "n_active": 1,
+      "short_excluded": 0,
+      "consensus": 90.5,
+      "avg_score": 71.0,
+      "vote_consensus": 100.0,
+      "score_mean": 71.0,
+      "verdict": "重仓",
+      "bullish": 1,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 0,
+      "dominant_signal": "bullish"
+    }
+  },
+  "short_consensus": {
+    "total": 2,
+    "active": 2,
+    "skip": 0,
+    "short_candidates": 1,
+    "no_short_thesis": 1,
+    "avg_score": 42.0,
+    "top_short_candidates": [
+      {
+        "id": "burry",
+        "name": "迈克尔·伯利",
+        "score": 33,
+        "headline": "1.31倍市销率背后是156倍滚动PE"
+      },
+      {
+        "id": "chanos",
+        "name": "吉姆·查诺斯",
+        "score": 51,
+        "headline": "51.54亿净流入，拆开看付款周期"
+      }
+    ]
+  },
+  "dim_commentary": {
+    "0_basic": "以12月31日09:55的27.30元和13.5817亿股计，市值370.78亿元，日线指标截至12月30日。",
+    "1_financials": "前三季归母3.15亿元，同比降38.61%。联营及合营收益4.38亿元几乎等于全部税前利润，合并经营业务的盈利仍薄。",
+    "2_kline": "前收26.40元，MA20与MA60分别28.41和28.50元，5日均量仅为20日的72%。超卖反弹还缺少趋势确认。",
+    "3_macro": "上半年境外收入占35.08%，汇兑由收益0.26亿元转为损失2.09亿元，强势人民币下回款时间会影响利润。https://static.cninfo.com.cn/finalpage/2026-08-27/1225510438.PDF",
+    "4_peers": "中兴、亨通、中天、长飞A股滚动PE中位21.735倍，烽火155.87倍。样本跨设备和线缆，适合反推盈利要求。",
+    "5_chain": "2025年前五大客户占35.77%，半年报设备收入占72.39%但毛利率14.97%，订单结构对利润比订单总额更重要。",
+    "6_research": "60条历史记录仅2条为2026年，12月与5月预测时点差异大，剔除旧目标价与所谓一致预期。",
+    "7_industry": "三季度全球光传输设备收入增长24%，北美云厂商驱动的需求并不能直接推高国内运营商采购单价。https://www.delloro.com/newsroom/optical-transport-market-growth-3q26/?nocache=1",
+    "8_materials": "按2025年成本，若10%的材料费受影响且涨价10%无法转嫁，合并毛利率将少0.76个百分点。https://static.cninfo.com.cn/finalpage/2026-04-25/1225178004.PDF",
+    "9_futures": "外汇工具持仓上限4.46亿美元，不能据此假定已对冲汇损，也不能用铜期货推断光棒采购成本。https://stockmc.xueqiu.com/202604/600498_20260425_4XEO.pdf",
+    "10_valuation": "滚动归母2.38亿元包含上年四季度亏损0.77亿元，低基数抬高PE。按四家同行中位数反推需赚17.06亿元。",
+    "11_governance": "定增上限29.13亿元。按27.30元足额发行且利润不变，全年EPS减少7.28%，融资的回报要看新增产量和售价。",
+    "12_capital_flow": "截至12月30日，东财主力统计近5日净流入约0.73亿元，20日净流出约7.48亿元，两个窗口方向相反。",
+    "13_policy": "政策提出400G和800G传输通道，采购方仍要验收并付款，不能据规划给烽火分配收入。https://www.cac.gov.cn/2026-11/26/c_1797453575920530.htm",
+    "14_moat": "预制棒自研有助于线缆毛利，但2026至2027年移动普通光缆集采候选份额约9.42%，没有独占定价的证据。",
+    "15_events": "长江计算中标中国移动约31.78亿元含税，交付、税率与执行节奏决定实际利润，未计为当期收入。https://www.fiberhome.com/xwzx/20261221/48735.html",
+    "16_lhb": "近30天未见上榜。11月30日三日异动成交均价约26.82元，交易区间已过，无法推算席位成本。",
+    "17_sentiment": "抓取结果混入重复行情主页，11月16日互动里有回购提问，单条问答不能外推整体情绪。",
+    "18_trap": "八类关键词筛查样本不足，不给风险分。12月1日公告说明异动核查结果，无法据此排除交易风险。",
+    "19_contests": "雪球组合和模拟盘数据需要登录，缺乏可复制的持仓与收益记录，排除该项评分。",
+    "20_valuation_models": "基准FCFF率在2031年升至4%，每股11.54元。买断模型的58.16亿元入场企业价值远低于现实价格。",
+    "21_research_workflow": "未来60日未核实业绩披露确日。优先核对设备验收、定增注册与线缆毛利，删除机械生成的超预期判断。",
+    "22_deep_methods": "若2027年收入305.54亿元、归母率2.5%，约赚7.64亿元，仍低于按同行估值所需的17.06亿元。"
+  },
+  "institutional_modeling": {
+    "dcf_intrinsic": 0.18,
+    "dcf_safety_margin_pct": -99.3,
+    "dcf_verdict": "🔴 明显高估",
+    "lbo_irr_pct": 21.7,
+    "lbo_verdict": "🟢 PE 买方可赚 20%+ IRR",
+    "comps_verdict": "🔴 昂贵（PE 高于 75% 同行）",
+    "initiating_rating": "减持 (Underperform)",
+    "target_price": 10.33,
+    "upside_pct": -62.2,
+    "ic_recommendation": "🔴 建议回避 (PASS)",
+    "bcg_position": "未评估",
+    "industry_attractiveness": 55.0,
+    "review": "自动DCF按归母的80%替代FCFF，LBO预设入场企业价值58.16亿元。未采用二者及自动目标价。独立模型见valuation_scenarios.json。"
+  },
+  "detected_style": "balanced",
+  "style_label_cn": "中性兜底",
+  "style_explanation": "技能初判量化因子型，综合分32.5。980个基金代码中951个通过持仓数据检查，29个资料不足。按第一重仓权重低于2%且烽火进入前十筛出4个代码，分别为摩根研究驱动股票和金元顺安丰利债券的A、C份额。按组合仅2只，低于3只门槛，改按中性权重。持仓结构不足以确认投资策略，未核实每只基金的披露日。",
+  "style_diagnostics": {
+    "active_weight": 57.0,
+    "bullish_weight": 2.0,
+    "neutral_weight": 4.2,
+    "active_count": 57,
+    "bullish_count": 2,
+    "neutral_count": 7,
+    "bearish_count": 48,
+    "raw_consensus_old": 3.5,
+    "raw_fund_old": 47.0
+  },
+  "quant_signal": {
+    "count": 4,
+    "quant_funds": [
+      {
+        "name": "摩根研究驱动股票C",
+        "fund_code": "007389",
+        "rank": 5,
+        "weight_pct": 0.98,
+        "top1_pct": 1.29,
+        "manager": "",
+        "report_period": "2026-09-30"
+      },
+      {
+        "name": "摩根研究驱动股票A",
+        "fund_code": "007388",
+        "rank": 5,
+        "weight_pct": 0.98,
+        "top1_pct": 1.29,
+        "manager": "",
+        "report_period": "2026-09-30"
+      },
+      {
+        "name": "金元顺安丰利债券A",
+        "fund_code": "620003",
+        "rank": 5,
+        "weight_pct": 0.34,
+        "top1_pct": 0.41,
+        "manager": "",
+        "report_period": "2026-09-30"
+      },
+      {
+        "name": "金元顺安丰利债券C",
+        "fund_code": "020499",
+        "rank": 5,
+        "weight_pct": 0.34,
+        "top1_pct": 0.41,
+        "manager": "",
+        "report_period": "2026-09-30"
+      }
+    ],
+    "active_funds_total": 980,
+    "quant_funds_total": 398,
+    "is_quant_factor_style": true,
+    "evidence_status": "partial",
+    "verified_funds_total": 955,
+    "unavailable_funds_total": 25,
+    "unavailable_reasons": {
+      "invalid_weights": 18,
+      "stale": 5,
+      "incomplete": 2
+    },
+    "report_periods": [
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "counts_by_period": {
+      "2026-09-30": 4,
+      "2026-06-30": 0
+    },
+    "publication_date_verified": false,
+    "scope": "scanned_funds_only",
+    "analyst_review": {
+      "distinct": 2,
+      "names": [
+        "摩根研究驱动股票",
+        "金元顺安丰利债券"
+      ],
+      "note": "技能初判量化因子型，综合分32.5。980个基金代码中951个通过持仓数据检查，29个资料不足。按第一重仓权重低于2%且烽火进入前十筛出4个代码，分别为摩根研究驱动股票和金元顺安丰利债券的A、C份额。按组合仅2只，低于3只门槛，改按中性权重。持仓结构不足以确认投资策略，未核实每只基金的披露日。"
+    }
+  },
+  "agent_reviewed": true,
+  "panel_insights": "66个模拟视角中，55个方向票为2多、6中性、47空。另9个弃权、2个做空视角单列。多方看光棒自给与算力集成，空方看盈利和价格趋势。超过30分的调整有费雪0→47、吉姆·查诺斯100→51、冯柳100→49、黄仁勋0→68、山姆·奥特曼20→60。新增项目证据修正了算力链归属，深跌及上市地点不足以单独支持满分。",
+  "debate": {
+    "bull": {
+      "investor_id": "serenity",
+      "name": "Serenity",
+      "group": "I"
+    },
+    "bear": {
+      "investor_id": "oneill",
+      "name": "欧奈尔",
+      "group": "B"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "bull_say": "光纤线缆半年毛利从5.11亿增到12.53亿。收入只占23.95%，已贡献47.30%毛利。",
+        "bear_say": "设备毛利率从21.24%降至14.97%。第三季度营收增35.48%，归母却降46.08%，盈利加速条件还没出现。"
+      },
+      {
+        "round": 2,
+        "bull_say": "移动超节点中标31.78亿，另有空芯缆462芯公里。若设备毛利率回升3个百分点，按上半年收入可多出2.69亿毛利。",
+        "bear_say": "按13%税率、80%执行和2%归母率，移动项目跨期每股贡献约0.033元。当前价格按同行PE要求每股赚1.26元。"
+      },
+      {
+        "round": 3,
+        "bull_say": "前三季销售收现258.06亿元，较去年同期增加58.33亿。若存货随后完成交付，经营现金流有望支撑扩产。",
+        "bear_say": "应付票据及账款增加22.96亿，存货也多了34.66亿。乐观情景估值27.84元，仅比盘中高约2%，无法覆盖验收推迟的风险。"
+      }
+    ],
+    "punchline": "上半年光纤线缆多赚7.42亿元毛利，通信设备却少赚5.12亿元。"
+  },
+  "great_divide": {
+    "bull_avatar": "serenity",
+    "bear_avatar": "oneill",
+    "bull_score": 71,
+    "bear_score": 13,
+    "bull_signal": "bullish",
+    "bear_signal": "bearish",
+    "punchline": "上半年光纤线缆多赚7.42亿元毛利，通信设备却少赚5.12亿元。"
+  },
+  "risks": [
+    "设备上半年毛利率14.97%，同规模再降1个百分点会少约0.90亿元毛利。",
+    "存货较年初增加34.66亿元，若新增存货中5%需计提减值，税前损失约1.73亿元。",
+    "汇兑与补助波动。前三季财务费用增加2.76亿元、其他收益减少4.01亿元，不能将其全额加回。",
+    "若按27.30元募足29.13亿元，利润不变时全年每股收益摊薄约7.28%。"
+  ],
+  "buy_zones": {
+    "value": {
+      "price": 9.8,
+      "rationale": "基准每股折现值11.5352元再打85折，模型假设须仍成立。"
+    },
+    "growth": {
+      "price": 18.75,
+      "rationale": "2029年EPS假设1.148元，乘21.735倍得24.96元，再按10%折回三年。"
+    },
+    "technical": {
+      "price": 28.5,
+      "rationale": "12月30日MA60，须放量站稳并回踩确认，仅作趋势观察。"
+    },
+    "youzi": {
+      "price": 26.82,
+      "rationale": "11月30日龙虎榜对应三日成交额除以成交量。仅作历史参照，近期无新席位依据。"
+    }
+  },
+  "dashboard": {
+    "core_conclusion": "27.30元附近给出观望判断，不追涨。光纤线缆毛利改善明显，但设备毛利收缩，前三季归母下降38.61%。基准折现值11.54元，乐观值27.84元，现价对利润修复的要求很高。",
+    "data_perspective": {
+      "trend": "Stage 4 下跌",
+      "price": "¥27.3",
+      "volume": "—",
+      "chips": "空头排列"
+    },
+    "intelligence": {
+      "news": "12月集采与股东会分列",
+      "risks": [
+        "设备上半年毛利率14.97%，同规模再降1个百分点会少约0.90亿元毛利。",
+        "存货较年初增加34.66亿元，若新增存货中5%需计提减值，税前损失约1.73亿元。",
+        "汇兑与补助波动。前三季财务费用增加2.76亿元、其他收益减少4.01亿元，不能将其全额加回。"
+      ],
+      "catalysts": [
+        "高优先级 · 年度经营信息若披露，核实四季度是否摆脱上年0.77亿元亏损，分清处置收益和经常性盈利。",
+        "中高优先级 · 运营商超节点交付、验收和应收周转，追踪存货140.41亿元能否转为回款。",
+        "中优先级 · 定增审核与发行条款，核实新产能进度、股本和项目回报。"
+      ]
+    }
+  },
+  "before_review": {
+    "overall_score": 32.5,
+    "detected_style": "quant_factor",
+    "fundamental_score": 46.7,
+    "panel_consensus": 11.2
+  },
+  "adjusted_dcf": {
+    "target_margin": 0.04,
+    "wacc": 0.09,
+    "g": 0.02,
+    "fy27_growth": 0.08,
+    "projection": [
+      {
+        "year": 2027,
+        "revenue": 305.539084501596,
+        "fcff_margin": 0.02,
+        "fcff": 6.11078169003192,
+        "pv": 5.606221733974238
+      },
+      {
+        "year": 2028,
+        "revenue": 326.92682041670776,
+        "fcff_margin": 0.025,
+        "fcff": 8.173170510417695,
+        "pv": 6.879194100174812
+      },
+      {
+        "year": 2029,
+        "revenue": 346.5424296417102,
+        "fcff_margin": 0.030000000000000002,
+        "fcff": 10.396272889251307,
+        "pv": 8.027830179286568
+      },
+      {
+        "year": 2030,
+        "revenue": 363.86955112379576,
+        "fcff_margin": 0.035,
+        "fcff": 12.735434289332852,
+        "pv": 9.022102724427565
+      },
+      {
+        "year": 2031,
+        "revenue": 378.4243331687476,
+        "fcff_margin": 0.04,
+        "fcff": 15.136973326749903,
+        "pv": 9.83799405861564
+      }
+    ],
+    "pv_terminal": 143.35362771125648,
+    "terminal_share": 0.7845236382616432,
+    "ev": 182.7269705077353,
+    "equity": 156.6676875759353,
+    "price": 11.535225931431578
+  }
+}

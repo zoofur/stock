@@ -10,6 +10,9 @@
 
 | 公司 | 历史深度报告 | 财报更新 | 补充 |
 |---|---|---|---|
+| 烽火通信 600498.SH | [2026-12-31](烽火通信_600498.SH/20261231/full-report-standalone.html) | — | 光纤与设备毛利、算力订单及现金流估值试算 |
+| 中远海控 01919.HK | [2026-12-30](中远海控_01919.HK/20261230/full-report-standalone.html) | — | 含 601919.SH 比价、国际单箱收入与股息试算 |
+| 海吉亚医疗 06078.HK | [2026-12-30](海吉亚医疗_06078.HK/20261230/full-report-standalone.html) | — | 除息后估值与股东回报覆盖测算 |
 | 长飞光纤光缆 06869.HK | [2026-11-30](长飞光纤光缆_06869.HK/20261130/full-report-standalone.html) | — | 含 601869.SH AH 比价 |
 | 快手科技 01024.HK | [2026-11-26](快手科技_01024.HK/20261126/full-report-standalone.html) | [2026-11-19 三季报解读](快手科技_01024.HK/20261119/full-report-standalone.html) | [港交所原文](https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900311_c.pdf) |
 | 长电科技 600584.SH | [2026-11-25](长电科技_600584.SH/20261125/full-report-standalone.html) | — | — |

@@ -1,0 +1,161 @@
+{
+  "ticker": "600498.SH",
+  "fundamental_score": 47.0,
+  "dimensions": {
+    "1_financials": {
+      "score": 4,
+      "weight": 5,
+      "label": "财务质量",
+      "review": "前三季归母3.15亿元，同比降38.61%。联营及合营收益4.38亿元几乎等于全部税前利润，合并经营业务的盈利仍薄。",
+      "rule_score": 2
+    },
+    "2_kline": {
+      "score": 3,
+      "weight": 4,
+      "label": "交易趋势",
+      "review": "前收26.40元，MA20与MA60分别28.41和28.50元，5日均量仅为20日的72%。超卖反弹还缺少趋势确认。",
+      "rule_score": 3
+    },
+    "3_macro": {
+      "score": 4,
+      "weight": 3,
+      "label": "宏观与汇率",
+      "review": "上半年境外收入占35.08%，汇兑由收益0.26亿元转为损失2.09亿元，强势人民币下回款时间会影响利润",
+      "rule_score": 6
+    },
+    "4_peers": {
+      "score": 3,
+      "weight": 4,
+      "label": "同行比较",
+      "review": "中兴、亨通、中天、长飞A股滚动PE中位21.735倍，烽火155.87倍。样本跨设备和线缆，适合反推盈利要求。",
+      "rule_score": 7
+    },
+    "5_chain": {
+      "score": 6,
+      "weight": 4,
+      "label": "产业链",
+      "review": "2025年前五大客户占35.77%，半年报设备收入占72.39%但毛利率14.97%，订单结构对利润比订单总额更重要。",
+      "rule_score": 6
+    },
+    "6_research": {
+      "score": null,
+      "weight": 0,
+      "label": "研报分歧",
+      "review": "60条历史记录仅2条为2026年，12月与5月预测时点差异大，剔除旧目标价与所谓一致预期。",
+      "rule_score": 5
+    },
+    "7_industry": {
+      "score": 7,
+      "weight": 4,
+      "label": "行业需求",
+      "review": "三季度全球光传输设备收入增长24%，北美云厂商驱动的需求并不能直接推高国内运营商采购单价",
+      "rule_score": 7
+    },
+    "8_materials": {
+      "score": 4,
+      "weight": 3,
+      "label": "材料成本",
+      "review": "按2025年成本，若10%的材料费受影响且涨价10%无法转嫁，合并毛利率将少0.76个百分点",
+      "rule_score": 6
+    },
+    "9_futures": {
+      "score": null,
+      "weight": 0,
+      "label": "套期保值",
+      "review": "外汇工具持仓上限4.46亿美元，不能据此假定已对冲汇损，也不能用铜期货推断光棒采购成本",
+      "rule_score": 5
+    },
+    "10_valuation": {
+      "score": 2,
+      "weight": 5,
+      "label": "估值",
+      "review": "滚动归母2.38亿元包含上年四季度亏损0.77亿元，低基数抬高PE。按四家同行中位数反推需赚17.06亿元。",
+      "rule_score": 2
+    },
+    "11_governance": {
+      "score": 5,
+      "weight": 4,
+      "label": "治理与融资",
+      "review": "定增上限29.13亿元。按27.30元足额发行且利润不变，全年EPS减少7.28%，融资的回报要看新增产量和售价。",
+      "rule_score": 7
+    },
+    "12_capital_flow": {
+      "score": 5,
+      "weight": 4,
+      "label": "资金动向",
+      "review": "截至12月30日，东财主力统计近5日净流入约0.73亿元，20日净流出约7.48亿元，两个窗口方向相反。",
+      "rule_score": 8
+    },
+    "13_policy": {
+      "score": 6,
+      "weight": 3,
+      "label": "政策",
+      "review": "政策提出400G和800G传输通道，采购方仍要验收并付款，不能据规划给烽火分配收入",
+      "rule_score": 6
+    },
+    "14_moat": {
+      "score": 6,
+      "weight": 3,
+      "label": "竞争壁垒",
+      "review": "预制棒自研有助于线缆毛利，但2026至2027年移动普通光缆集采候选份额约9.42%，没有独占定价的证据。",
+      "rule_score": 6
+    },
+    "15_events": {
+      "score": 7,
+      "weight": 4,
+      "label": "订单与公告",
+      "review": "长江计算中标中国移动约31.78亿元含税，交付、税率与执行节奏决定实际利润，未计为当期收入",
+      "rule_score": 5
+    },
+    "16_lhb": {
+      "score": 5,
+      "weight": 4,
+      "label": "龙虎榜",
+      "review": "近30天未见上榜。11月30日三日异动成交均价约26.82元，交易区间已过，无法推算席位成本。",
+      "rule_score": 5
+    },
+    "17_sentiment": {
+      "score": null,
+      "weight": 0,
+      "label": "市场情绪",
+      "review": "抓取结果混入重复行情主页，11月16日互动里有回购提问，单条问答不能外推整体情绪。",
+      "rule_score": 6
+    },
+    "18_trap": {
+      "score": null,
+      "weight": 0,
+      "label": "杀猪盘风险筛查",
+      "review": "八类关键词筛查样本不足，不给风险分。12月1日公告说明异动核查结果，无法据此排除交易风险。",
+      "rule_score": null
+    },
+    "19_contests": {
+      "score": null,
+      "weight": 0,
+      "label": "实盘组合",
+      "review": "雪球组合和模拟盘数据需要登录，缺乏可复制的持仓与收益记录，排除该项评分。",
+      "rule_score": 5
+    },
+    "20_valuation_models": {
+      "score": null,
+      "weight": 0,
+      "label": "机构建模",
+      "review": "基准FCFF率在2031年升至4%，每股11.54元。买断模型的58.16亿元入场企业价值远低于现实价格。",
+      "rule_score": null
+    },
+    "21_research_workflow": {
+      "score": null,
+      "weight": 0,
+      "label": "研究跟踪",
+      "review": "未来60日未核实业绩披露确日。优先核对设备验收、定增注册与线缆毛利，删除机械生成的超预期判断。",
+      "rule_score": null
+    },
+    "22_deep_methods": {
+      "score": null,
+      "weight": 0,
+      "label": "投委会判断",
+      "review": "若2027年收入305.54亿元、归母率2.5%，约赚7.64亿元，仍低于按同行估值所需的17.06亿元。",
+      "rule_score": null
+    }
+  },
+  "method": "1至10分，按技能原权重，资料不足或无直接敞口的维度权重为零。20至22为综合分析，不重复加权。"
+}

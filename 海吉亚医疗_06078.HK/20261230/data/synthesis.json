@@ -1,0 +1,392 @@
+{
+  "ticker": "06078.HK",
+  "name": "海吉亚医疗",
+  "overall_score": 38.9,
+  "verdict_label": "谨慎 · 4 派看空",
+  "verdict_detail": "基本面 49.1 · 共识 23.5",
+  "fundamental_score": 49.1,
+  "panel_consensus": 23.5,
+  "consensus_valid": true,
+  "school_lock": null,
+  "school_scores": {
+    "A": {
+      "group": "A",
+      "label": "经典价值派",
+      "n_members": 6,
+      "n_active": 6,
+      "short_excluded": 0,
+      "consensus": 25.6,
+      "avg_score": 37.3,
+      "vote_consensus": 20.0,
+      "score_mean": 37.3,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 2,
+      "bearish": 4,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "B": {
+      "group": "B",
+      "label": "成长派",
+      "n_members": 9,
+      "n_active": 9,
+      "short_excluded": 0,
+      "consensus": 12.8,
+      "avg_score": 29.3,
+      "vote_consensus": 6.7,
+      "score_mean": 29.3,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 8,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "C": {
+      "group": "C",
+      "label": "宏观派",
+      "n_members": 5,
+      "n_active": 5,
+      "short_excluded": 2,
+      "consensus": 18.0,
+      "avg_score": 32.6,
+      "vote_consensus": 12.0,
+      "score_mean": 32.6,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 4,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "D": {
+      "group": "D",
+      "label": "技术派",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 36.2,
+      "avg_score": 39.0,
+      "vote_consensus": 40.0,
+      "score_mean": 39.0,
+      "verdict": "谨慎",
+      "bullish": 0,
+      "neutral": 2,
+      "bearish": 1,
+      "skip": 1,
+      "dominant_signal": "neutral"
+    },
+    "E": {
+      "group": "E",
+      "label": "中式价投",
+      "n_members": 7,
+      "n_active": 7,
+      "short_excluded": 0,
+      "consensus": 33.6,
+      "avg_score": 40.6,
+      "vote_consensus": 31.4,
+      "score_mean": 40.6,
+      "verdict": "回避",
+      "bullish": 1,
+      "neutral": 2,
+      "bearish": 4,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "F": {
+      "group": "F",
+      "label": "A 股游资",
+      "n_members": 24,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 24,
+      "dominant_signal": "skip"
+    },
+    "G": {
+      "group": "G",
+      "label": "量化派",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "H": {
+      "group": "H",
+      "label": "科技领袖派",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "I": {
+      "group": "I",
+      "label": "AI 卡位/瓶颈猎手",
+      "n_members": 1,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 1,
+      "dominant_signal": "skip"
+    }
+  },
+  "short_consensus": {
+    "total": 2,
+    "active": 2,
+    "skip": 0,
+    "short_candidates": 0,
+    "no_short_thesis": 2,
+    "avg_score": 58.5
+  },
+  "dim_commentary": {
+    "0_basic": "集团在8省13市管理或运营17家医院，院区协同要通过转诊和固定资产利用率验证。",
+    "1_financials": "半年归母增4.19%，但营业利润降1.20%。净财务成本和所得税合计少支出1576万元，足以解释净利润增长。",
+    "2_kline": "前复权60日均线9.38港元，200日均线9.62港元。量比0.78，现价仍在两者之间。",
+    "3_macro": "全部借款重定价上升25基点的年化税前影响约564万元，远小于全口径回款慢10天占用的1.08亿元，但二者分别影响利润和现金。 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf https://jrjgj.suzhou.gov.cn/szdfjr/jrsx/202612/ab7b6f91f4c9447ca2857f633149631d.shtml https://www3.xinhuanet.com/20260105/c323e2ab1156401880a6f533fee820d0/c.html https://fe.10jqka.com.cn/20261230/c683408854.shtml https://www3.xinhuanet.com/finance/20261215/6418c1afd91344dfa5085fc11f95425b/c.html https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
+    "4_peers": "四家公司滚动PE中位数9.205倍，海吉亚剔减值及估算税后公允价值收益仍为12.14倍。跨专科折价只作压力测试。",
+    "5_chain": "2025年前五供应商采购占比升至20.2%，前五客户收入仅1.4%。患者分散仍可能共同受医保规则约束。",
+    "6_research": "华创证券中报点评按2026年经调整利润15倍给14.69港元。该分母及定价溢价均偏乐观，历史目标不直接套用。",
+    "7_industry": "2024年公立医院占全国医院诊疗量83.7%，集团需靠复杂病例形成差异，不能按全国肿瘤市场增速外推收入。 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0327/2025032701716_c.pdf#page=24 https://static.cninfo.com.cn/finalpage/2026-08-14/1225472934.PDF#page=34",
+    "8_materials": "按2025年存货费用占收入34.09%压力测试，若全篮子涨10%且完全不能传导，毛利率下降约3.41个百分点。 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803647.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+    "9_futures": "2025年报未识别商品价格敞口，证券衍生品与药耗采购缺少直接对应关系，不用商品曲线推算盈利。 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803647.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+    "10_valuation": "账面PB约0.71倍，扣除34.41亿元商誉后约1.41倍。该测试未扣其他无形资产，也不代表清算价值。",
+    "11_governance": "2026至2028年每年拟回报约5亿元，形式可在回购与分红之间调整。董事会保留裁量权。",
+    "12_capital_flow": "除息日成交额约1580万港元，大额交易有滑点风险。缺少同日核实净流向，不从涨幅推断机构买入。",
+    "13_policy": "按病种付费3.0更重视病例差异，但特例额度在统筹地区使用，各医院实际补偿需逐地核对。 https://www.nhsa.gov.cn/art/2026/9/2/art_104_21975.html https://www.nhsa.gov.cn/art/2026/9/2/art_14_21978.html https://www.nhsa.gov.cn/art/2026/12/12/art_14_23635.html https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+    "14_moat": "38个重点专科项目与三四级手术增17.8%支持临床能力。住院收入反降3.06%，仍未证明提价权。",
+    "15_events": "12月30日已除息，1月25日付款不再增厚新买家收益。常熟放射诊疗项目取得环评批复，不能等同开业。 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700995.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700946.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0617/2026061701654.pdf https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=1000043419 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401091.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1007/2026100700924.pdf https://sthjt.jiangsu.gov.cn/art/2026/12/16/art_83570_11875600.html https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+    "16_lhb": "港股缺少该套A股龙虎榜与涨停板信号，不按席位集中度划定买入点。",
+    "17_sentiment": "论坛结果含2022年公告转载，无法代表当前情绪。剔除脚本热度，避免放大旧消息。",
+    "18_trap": "异常荐股筛查仅4个有效样本，证据不足，未评级。无法由此排除操纵或误导性宣传风险。",
+    "19_contests": "组合页需要登录，无法核实组合穿透持仓、换手和净值。该维度不计入综合分。",
+    "20_valuation_models": "基准DCF为8.77港元，同业映射7.27港元。无溢价收购按7倍退出的五年股权IRR约10.45%，仍需承担融资与退出风险。",
+    "21_research_workflow": "未来60天已确认特别息登记与派付，未核实业绩会日期。优先复核无锡爬坡、常熟验收和年度住院收入。",
+    "22_deep_methods": "现价隐含约16.38%的持续经营利润率。以住院收入、剔除金融收益后的利润和现金覆盖率作为复核条件。"
+  },
+  "institutional_modeling": {
+    "currency": "HKD",
+    "dcf": 8.76664157969841,
+    "comps": 7.265156917867772,
+    "lbo": {
+      "entry_ev": 6723.6344925772,
+      "debt": 2828.7281399999993,
+      "rate": 0.055,
+      "exit_debt": 1026.0144661031036,
+      "exit_irr": {
+        "6": 0.06520520979459454,
+        "7": 0.10452099619481525,
+        "8": 0.1389247107996021
+      }
+    },
+    "decision": "观望"
+  },
+  "detected_style": "distressed",
+  "style_label_cn": "困境反转",
+  "style_explanation": "PB<1 + ROE 低 · 卡拉曼/邓普顿加权 ×1.5、估值/财务维度加权",
+  "style_diagnostics": {
+    "active_weight": 32.15,
+    "bullish_weight": 1.3,
+    "neutral_weight": 6.24,
+    "active_count": 32,
+    "bullish_count": 1,
+    "neutral_count": 10,
+    "bearish_count": 21,
+    "raw_consensus_old": 3.1,
+    "raw_fund_old": 49.0
+  },
+  "agent_reviewed": true,
+  "panel_insights": "66套模拟方法中，多头授权1偏多、8中性、21偏空，34跳过，另2套空头方法未形成做空证据。成长模型对重资产医院要求高，票数并非概率。超过30分的分歧点为费雪 0→57、迈克尔·伯利 100→63、吉姆·查诺斯 100→54、冯柳 100→66。费雪重估复杂手术增长，冯柳下调单项回撤满分，空头组削弱仅凭负债率或上市地作出的判断。",
+  "debate": {
+    "bull": {
+      "investor_id": "fengliu",
+      "name": "冯柳",
+      "group": "E"
+    },
+    "bear": {
+      "investor_id": "wood",
+      "name": "木头姐",
+      "group": "B"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "bull_say": "数据商PB只在五年采样的2.63%分位。只要盈利企稳，折价就可能收窄。",
+        "bear_say": "商誉占归母权益49.6%。扣掉商誉后股价对应约1.41倍净资产，保护有限。"
+      },
+      {
+        "round": 2,
+        "bull_say": "三四级手术量增长17.8%，毛利率提高0.82个百分点。复杂病例增加可能摊薄固定成本。",
+        "bear_say": "就诊量增长4.1%，收入下降1.4%。单次收入的混合指标还在下滑，未见规模带来持续盈利增长。"
+      },
+      {
+        "round": 3,
+        "bull_say": "半年自由现金流增长38.5%。新院建成后若支出继续下降，股东回报的资金来源会更稳。",
+        "bear_say": "半年经营现金流仅增长0.7%。资本开支下降解释了自由现金流增量的96%以上，这种改善难以持续复制。"
+      }
+    ],
+    "punchline": "手术更复杂，住院收入却少了3737万元。低至0.71倍的市净率，能保护多少本金？"
+  },
+  "great_divide": {
+    "bull_avatar": "fengliu",
+    "bear_avatar": "wood",
+    "bull_score": 66,
+    "bear_score": 18,
+    "bull_signal": "bullish",
+    "bear_signal": "bearish",
+    "punchline": "手术更复杂，住院收入却少了3737万元。低至0.71倍的市净率，能保护多少本金？"
+  },
+  "risks": [
+    "医保支付与单次收入承压。上半年住院收入下降3.06%，若复杂手术增长仍未带来收入，16.38%的隐含经营利润率难维持。",
+    "商誉34.41亿元，占归母权益49.6%。再减值10%相当于3.44亿元账面损失，现金流影响取决于院区经营。",
+    "现金分配压力。滚动扣息及租赁后剩4.64亿元，低于每年约5亿元计划，若应收反弹或扩建超支，回购空间将缩小。"
+  ],
+  "buy_zones": {
+    "value": {
+      "price": 7.45,
+      "rationale": "基准DCF 8.77港元按未舍入值打85折，前提为利润率维持15.5%。"
+    },
+    "growth": {
+      "price": 9.01,
+      "rationale": "2029年模型EPS乘同行9.205倍并按0.85445换算，属未折现远期参照。"
+    },
+    "technical": {
+      "price": 9.38,
+      "rationale": "60日前复权均线，需回踩企稳及量能确认。"
+    },
+    "youzi": {
+      "price": "不适用",
+      "rationale": "港股没有对应的A股龙虎榜集中成交价。"
+    }
+  },
+  "dashboard": {
+    "core_conclusion": "9.58港元先观望。三四级手术增长17.8%，但住院收入下降3.06%。除息后基准DCF为8.77港元，若利润率无法持续超过16%，新院爬坡的回报难覆盖当前溢价。",
+    "price_hkd": 9.58,
+    "asOf": "2026-12-30",
+    "watch": [
+      "住院收入增速转正",
+      "经常性经营利润率超过16.38%",
+      "扣息及租赁后现金覆盖5亿元"
+    ]
+  },
+  "adjusted_dcf": {
+    "growth": 0.03,
+    "margin": 0.155,
+    "capex_ratio": 0.09,
+    "wacc": 0.09,
+    "terminal_g": 0.02,
+    "years": [
+      {
+        "year": 2027,
+        "sales": 4099.606,
+        "ebit": 635.4389299999999,
+        "da": 307.47044999999997,
+        "ebitda": 942.9093799999998,
+        "interest": 53.575968,
+        "profit": 453.85311035999996,
+        "eps": 0.7548854071679442,
+        "capex": 368.96453999999994,
+        "dNWC": 7.164359999999997,
+        "fcff": 426.9839154,
+        "net_debt": 1400.6709396400001,
+        "equity": 7180.06611036
+      },
+      {
+        "year": 2028,
+        "sales": 4222.59418,
+        "ebit": 654.5020979,
+        "da": 316.6945635,
+        "ebitda": 971.1966614,
+        "interest": 42.0201281892,
+        "profit": 477.735936374424,
+        "eps": 0.7946092658981819,
+        "capex": 380.0334762,
+        "dNWC": 7.379290800000017,
+        "fcff": 439.7934328619999,
+        "net_debt": 993.6532067655762,
+        "equity": 7657.802046734423
+      },
+      {
+        "year": 2029,
+        "sales": 4349.2720054,
+        "ebit": 674.137160837,
+        "da": 326.195400405,
+        "ebitda": 1000.332561242,
+        "interest": 29.809596202967285,
+        "profit": 502.5755004145455,
+        "eps": 0.8359244491287825,
+        "capex": 391.434480486,
+        "dNWC": 7.600669524000004,
+        "fcff": 452.98723584786006,
+        "net_debt": 563.9174559560306,
+        "equity": 8160.377547148969
+      },
+      {
+        "year": 2030,
+        "sales": 4479.750165562,
+        "ebit": 694.36127566211,
+        "da": 335.98126241715,
+        "ebitda": 1030.34253807926,
+        "interest": 16.91752367868092,
+        "profit": 528.4061265470747,
+        "eps": 0.8788880474392365,
+        "capex": 403.17751490058,
+        "dNWC": 7.828689609719985,
+        "fcff": 466.5768529232958,
+        "net_debt": 110.53627150210593,
+        "equity": 8688.783673696043
+      },
+      {
+        "year": 2031,
+        "sales": 4614.14267052886,
+        "ebit": 715.1921139319734,
+        "da": 346.0607002896645,
+        "ebitda": 1061.252814221638,
+        "interest": 3.316088145063178,
+        "profit": 555.26330011379,
+        "eps": 0.9235590829361807,
+        "capex": 415.2728403475974,
+        "dNWC": 8.063550298011632,
+        "fcff": 480.5741585109947,
+        "net_debt": -367.45133825573953,
+        "equity": 9244.046973809833
+      }
+    ],
+    "pv": 1754.5579911330337,
+    "pv_terminal": 4551.243337734511,
+    "ev": 6305.801328867545,
+    "HKD": 8.76664157969841
+  }
+}

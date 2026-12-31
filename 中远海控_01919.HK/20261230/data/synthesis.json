@@ -1,0 +1,372 @@
+{
+  "ticker": "01919.HK",
+  "name": "中远海控",
+  "overall_score": 43.8,
+  "verdict_label": "谨慎，等待回调",
+  "verdict_detail": "周期风格加权，方向评审排除两个做空筛查。原程序46.1分计入两名未触发做空的评委，剔除后43.8分。",
+  "fundamental_score": 51.9,
+  "panel_consensus": 31.6,
+  "consensus_valid": true,
+  "school_lock": null,
+  "school_scores": {
+    "A": {
+      "group": "A",
+      "label": "经典价值派",
+      "desc": "巴菲特 / 格雷厄姆 / 费雪 / 芒格 一脉",
+      "n_members": 6,
+      "n_active": 6,
+      "short_excluded": 0,
+      "consensus": 29.9,
+      "avg_score": 38.8,
+      "vote_consensus": 26.7,
+      "score_mean": 38.8,
+      "verdict": "回避",
+      "bullish": 1,
+      "neutral": 1,
+      "bearish": 4,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "B": {
+      "group": "B",
+      "label": "成长派",
+      "desc": "彼得·林奇 / 欧奈尔 / 蒂尔 / 伍德 一脉",
+      "n_members": 9,
+      "n_active": 9,
+      "short_excluded": 0,
+      "consensus": 28.1,
+      "avg_score": 36.7,
+      "vote_consensus": 26.7,
+      "score_mean": 36.7,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 4,
+      "bearish": 5,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "C": {
+      "group": "C",
+      "label": "宏观派",
+      "desc": "索罗斯 / 达利欧 / 马克斯 一脉",
+      "n_members": 5,
+      "n_active": 5,
+      "short_excluded": 2,
+      "consensus": 36.7,
+      "avg_score": 44.0,
+      "vote_consensus": 32.0,
+      "score_mean": 44.0,
+      "verdict": "谨慎",
+      "bullish": 1,
+      "neutral": 1,
+      "bearish": 3,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "D": {
+      "group": "D",
+      "label": "技术派",
+      "desc": "利弗莫尔 / Minervini / 达瓦斯 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 93.6,
+      "avg_score": 74.7,
+      "vote_consensus": 100.0,
+      "score_mean": 74.7,
+      "verdict": "重仓",
+      "bullish": 3,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 1,
+      "dominant_signal": "bullish"
+    },
+    "E": {
+      "group": "E",
+      "label": "中式价投",
+      "desc": "段永平 / 张坤 / 朱少醒 / 冯柳 一脉",
+      "n_members": 7,
+      "n_active": 7,
+      "short_excluded": 0,
+      "consensus": 21.9,
+      "avg_score": 36.0,
+      "vote_consensus": 14.3,
+      "score_mean": 36.0,
+      "verdict": "回避",
+      "bullish": 1,
+      "neutral": 0,
+      "bearish": 6,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "F": {
+      "group": "F",
+      "label": "A 股游资",
+      "desc": "龙虎榜顶流 23 位·章盟主/孙哥/赵老哥为代表",
+      "n_members": 24,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 24,
+      "dominant_signal": "skip"
+    },
+    "G": {
+      "group": "G",
+      "label": "量化派",
+      "desc": "Simons / Thorp / Shaw 一脉",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "H": {
+      "group": "H",
+      "label": "科技领袖派",
+      "desc": "黄仁勋 / 马斯克 / Altman / Saylor 一脉",
+      "n_members": 4,
+      "n_active": 4,
+      "short_excluded": 0,
+      "consensus": 17.6,
+      "avg_score": 30.5,
+      "vote_consensus": 15.0,
+      "score_mean": 30.5,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 3,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "I": {
+      "group": "I",
+      "label": "AI 卡位/瓶颈猎手",
+      "desc": "Serenity · AI 供应链卡脖子/瓶颈点",
+      "n_members": 1,
+      "n_active": 1,
+      "short_excluded": 0,
+      "consensus": 5.3,
+      "avg_score": 24.0,
+      "vote_consensus": 0.0,
+      "score_mean": 24.0,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 1,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    }
+  },
+  "short_consensus": {
+    "total": 2,
+    "active": 2,
+    "skip": 0,
+    "short_candidates": 0,
+    "no_short_thesis": 2,
+    "avg_score": 73.5
+  },
+  "dim_commentary": {
+    "3_macro": "11月新出口订单为48.9，运价上涨缺少出口需求全面扩张的印证，不能把旺季单箱收入直接年化。 https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+    "13_policy": "美国海事301措施暂停至美东2027年1月9日23:59，次日须核查是否续期，不能把全部跨太平洋收入视作计费基数。 https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+    "7_industry": "12月25日SCFI周涨1.79%，但BIMCO预计2027年船舶供给增速中值比需求高9个百分点。https://maritimes.gr/wp-content/uploads/2026/12/Container-Shipping-Market-Overview-Outlook-December-2026.pdf",
+    "15_events": "12艘新船16.86亿美元分五期支付，2029Q3起交付，关注长期更新支出对分红覆盖的影响。https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001589.pdf",
+    "8_materials": "以东方海外17%的燃油成本占比作情景代理，按中远海控上半年集运成本估算，油价涨10%且不转嫁会压低合并毛利率约1.35个百分点。https://www.ooilgroup.com/financials/investorpresentations/Documents/OOIL%202026%20Interim%20Result%20Presentation.pdf#page=10 https://static.cninfo.com.cn/finalpage/2026-08-29/1225531118.PDF",
+    "9_futures": "12月30日欧线期货3月较1月折价40.3%，但亚欧含地中海仅占前三季度航线收入20.39%，不能按期货价差等比例调降全船队收入。https://www.ine.cn/products/futures/index_f/ec_f/ https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf",
+    "0_basic": "按H价折算总股本为2,947.79亿港元，A、H分别按市价计则合计2,858.83亿元人民币。每股价值用同权总股本计算。",
+    "1_financials": "三季度归母172.30亿元，同比增长80.73%，但同期箱量仅增长4.46%。扣非归母171.82亿元，利润上升主要源于经营，持续性取决于运价。",
+    "2_kline": "收盘19.37港元，较60日均线高11.85%。突破18.89港元的前高后，5日均量仍仅为20日均量的85%，追价需要承受回撤。",
+    "4_peers": "2025年集运EBIT率17.94%，高于马士基海运3.96%和赫伯罗特班轮4.88%。分部口径不同，且东方海外已并表，不套行业均值。",
+    "5_chain": "2025年前五大供应商、客户各占采购或销售不足30%。双品牌和码头改善网络覆盖，货主仍能通过多家招标压低续约价。",
+    "6_research": "国信11月6日预计2026至2028年归母413、293、238亿元。其2027年预测比本报告高约24亿元，仅作单一机构对照。",
+    "10_valuation": "滚动市盈率7.31倍，五年抽样市净率中位数0.80倍，对应14.91港元。高利润压低PE，账面价值也会受折旧与减值影响。",
+    "11_governance": "集团9月底持股45.91%。H股已回购待注销1.47亿股，金额需与分红、造船共用现金，不能重复计入股东回报。",
+    "12_capital_flow": "沪深港股通可交易，12月29日公司回购1万股，缺少同口径资金净流量，故不给资金方向分。",
+    "14_moat": "610艘船和约366万标准箱提供班次密度。控股码头吞吐量只增2.46%，低于整体8.07%，不能把参股码头吞吐量全算作合并收入。",
+    "16_lhb": "港股01919不适用内地龙虎榜，601919的席位与涨停规则均不移用。",
+    "17_sentiment": "公开样本混入2024年报告，无法代表当日投资者情绪。删除自动热度值，未计入估值和方向判断。",
+    "18_trap": "杀猪盘筛查证据不足，未评分。15条初筛样本不足以判断操纵风险，回购和单日放量都不能排除交易风险。",
+    "19_contests": "公开组合页面受登录限制，无法核实持仓与收益，缺样本不代表没有组合持有。",
+    "20_valuation_models": "股东现金流折现16.28港元，历史PB参照14.91港元。增长归零、退出降至7倍后，杠杆收购模型回报率仅0.9%。",
+    "21_research_workflow": "若四季度归母120亿元、全年分红45%，扣除已派中期后末期约0.97港元。下一次更新用全年实际分配替换假设。",
+    "22_deep_methods": "国际航线单箱收入变动100美元，假设65%传递到归母，年利润变动约97.79亿元。运价比单周股价更能改变结论。"
+  },
+  "institutional_modeling": {
+    "dcf_hkd": 16.282045036613685,
+    "pb_hkd": 14.91289138858094,
+    "lbo_stress_irr_pct": 0.9
+  },
+  "detected_style": "cycle",
+  "style_label_cn": "周期股",
+  "style_explanation": "周期行业 · 宏观派 (C 组) 加权 ×1.5、原料/期货维度加权 ×1.5",
+  "style_diagnostics": {
+    "active_weight": 32.15,
+    "bullish_weight": 7.1,
+    "neutral_weight": 3.06,
+    "active_count": 35,
+    "bullish_count": 6,
+    "neutral_count": 7,
+    "bearish_count": 22,
+    "raw_consensus_old": 17.1,
+    "raw_fund_old": 52.5
+  },
+  "agent_reviewed": true,
+  "panel_insights": "66个模拟视角中，方向票6多、7中性、22空、29弃权，另2个做空筛查均未触发。技术派看突破，价值派担心周期高位。罗伯逊模型从100降至57，样本名次不能当作全球第一。科技主题不匹配会压低票数，投票不代表胜率。",
+  "debate": {
+    "bull": {
+      "investor_id": "minervini",
+      "name": "米内尔维尼",
+      "group": "D"
+    },
+    "bear": {
+      "investor_id": "wood",
+      "name": "木头姐",
+      "group": "B"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "bull_say": "收盘19.37港元突破18.89港元。当天成交量为前日的2.50倍，趋势仍强。",
+        "bear_say": "强势价格没有消除资本开支。前三季购建长期资产已花228.98亿元，还要证明单位成本能持续下降。"
+      },
+      {
+        "round": 2,
+        "bull_say": "三季度扣非归母增80.86%，盈利支持突破。12月25日CCFI还在上涨。",
+        "bear_say": "第三季度箱量只增4.46%。新船交付后运价可能回落，利润不一定随运力扩张。"
+      },
+      {
+        "round": 3,
+        "bull_say": "若国际单箱收入守在1,370美元，乐观估值25.86港元。短线先看前高能否转为支撑。",
+        "bear_say": "若每箱回到1,200美元，基准估值仅16.28港元。没有节油和装载效率证据，就不给技术溢价。"
+      }
+    ],
+    "punchline": "三季度赚了前三季利润的56%，但7.31倍市盈率能否持续，取决于明年每箱能收多少钱。"
+  },
+  "great_divide": {
+    "bull_avatar": "minervini",
+    "bear_avatar": "wood",
+    "bull_score": 78,
+    "bear_score": 17,
+    "bull_signal": "bullish",
+    "bear_signal": "bearish",
+    "punchline": "三季度赚了前三季利润的56%，但7.31倍市盈率能否持续，取决于明年每箱能收多少钱。"
+  },
+  "risks": [
+    "若苏伊士复航，BIMCO情景下2027年船舶供需增速相差约9个百分点。",
+    "截至6月船舶建造承诺755.11亿元，船款和租金可能降低利润转化为现金的比例。",
+    "1月10日核查港口收费暂停后续，油价上升10%且未转嫁时上半年模拟毛利率少1.35个百分点。"
+  ],
+  "buy_zones": {
+    "value": {
+      "price": 13.84,
+      "rationale": "16.28港元基准折价15%，前提是正常年仍赚250亿元。"
+    },
+    "growth": {
+      "price": 6.9,
+      "rationale": "2029年归母242.5亿元折成港元每股收益，乘五年PE中位3.70倍。受异常高盈利年份干扰，弃用。"
+    },
+    "technical": {
+      "price": 17.32,
+      "rationale": "60日线附近观察缩量企稳，运价恶化则撤销。"
+    },
+    "youzi": {
+      "price": 18.89,
+      "rationale": "港股无龙虎榜买点，仅标前高作突破失效观察线，不作买价。"
+    }
+  },
+  "dashboard": {
+    "core_conclusion": "19.37港元暂不追高。H股较A股折价14.1%，但按国际单箱收入1,200美元测算，2027年归母约269亿元，折现值16.28港元，较现价低15.9%。",
+    "data_perspective": {
+      "price": "HK$19.37",
+      "volume": "23729539股",
+      "trend": "均线多头排列"
+    },
+    "intelligence": {
+      "news": "已采集 1 项催化剂事件",
+      "risks": [
+        "若苏伊士复航，BIMCO情景下2027年船舶供需增速相差约9个百分点。",
+        "截至6月船舶建造承诺755.11亿元，船款和租金可能降低利润转化为现金的比例。",
+        "1月10日核查港口收费暂停后续，油价上升10%且未转嫁时上半年模拟毛利率少1.35个百分点。"
+      ],
+      "catalysts": [
+        "核查港口收费暂停后续"
+      ]
+    }
+  },
+  "adjusted_dcf": [
+    {
+      "usd_teu": 1060,
+      "profits": [
+        132.13441943602874,
+        160,
+        172.5,
+        185,
+        185
+      ],
+      "conversion": 0.65,
+      "r": 0.12,
+      "payout": 0.3,
+      "eps27": 0.8682586431402818,
+      "pe27": 19.061942695024758,
+      "yield27": 0.015738165033845224,
+      "pv_flows": 384.0558060167083,
+      "pv_terminal": 659.5864342015617,
+      "terminal_share": 0.6320043486009287,
+      "price": 8.025981393613531
+    },
+    {
+      "usd_teu": 1200,
+      "profits": [
+        269.03905292055674,
+        235,
+        242.5,
+        250,
+        250
+      ],
+      "conversion": 0.8,
+      "r": 0.105,
+      "payout": 0.45,
+      "eps27": 1.7678624845636186,
+      "pe27": 9.36198185351809,
+      "yield27": 0.04806674559307086,
+      "pv_flows": 748.0807935874694,
+      "pv_terminal": 1369.121966297785,
+      "terminal_share": 0.64666549290347,
+      "price": 16.282045036613685
+    },
+    {
+      "usd_teu": 1370,
+      "profits": [
+        435.28039358034073,
+        355,
+        337.5,
+        320,
+        320
+      ],
+      "conversion": 0.85,
+      "r": 0.095,
+      "payout": 0.5,
+      "eps27": 2.8602385777205273,
+      "pe27": 5.786474117550751,
+      "yield27": 0.08640840516048756,
+      "pv_flows": 1170.0292807542457,
+      "pv_terminal": 2192.1706728877034,
+      "terminal_share": 0.652004848942174,
+      "price": 25.856517903965685
+    }
+  ]
+}

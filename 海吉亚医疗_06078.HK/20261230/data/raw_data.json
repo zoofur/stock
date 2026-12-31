@@ -1,0 +1,2050 @@
+{
+  "ticker": "06078.HK",
+  "market": "H",
+  "fetched_at": "2026-12-30T19:53:01",
+  "_profile_depth": "deep",
+  "dimensions": {
+    "0_basic": {
+      "ticker": "06078.HK",
+      "market": "H",
+      "data": {
+        "code": "06078.HK",
+        "industry": "医疗服务",
+        "incorporation_country": "Cayman Islands 开曼群岛（英属）",
+        "incorporation_date": "2018-09-12",
+        "auditor": "德勤·关黄陈方会计师行",
+        "year_end": "12-31",
+        "name": "海吉亚医疗",
+        "full_name": "海吉亚医疗控股有限公司",
+        "isin": "KYG4712E1035",
+        "lot_size": "200",
+        "issue_price": "18.5",
+        "is_south_bound_sh": true,
+        "is_south_bound_sz": true,
+        "pe_ttm": 28.1424,
+        "pb": 0.7092,
+        "market_cap_raw": 5759699095.999999,
+        "market_cap": "57.597亿港元",
+        "_fallback_snap": "hk_combined(xq+em_profile+em_valuation)+tencent_qt",
+        "price": 9.58,
+        "change_pct": 1.95,
+        "open": 9.49,
+        "prev_close": 9.397,
+        "high": 9.675,
+        "low": 9.365,
+        "main_business": "以肿瘤科为核心的医院网络，管理或运营17家医院，覆盖8省13市。",
+        "currency": "HKD",
+        "shares_m": 601.2212,
+        "fx": 0.85445
+      },
+      "source": "腾讯行情、港交所、外汇交易中心",
+      "fallback": false
+    },
+    "6_research": {
+      "ticker": "06078.HK",
+      "data": {
+        "sample": "华创证券中报点评按2026年调整后净利15倍，历史目标14.69港元。",
+        "url": "https://beta.zhitongcaijing.com/content/detail/1493701.html"
+      },
+      "source": "智通财经转述华创证券",
+      "fallback": true
+    },
+    "5_chain": {
+      "ticker": "06078.HK",
+      "data": {
+        "upstream": "药品、医耗、设备与人才",
+        "downstream": "患者与医保结算机构",
+        "client_concentration": "前五客户占收入1.4%",
+        "supplier_concentration": "前五供应商采购占20.2%",
+        "period": 2025
+      },
+      "source": "2025年报董事会报告",
+      "fallback": false
+    },
+    "1_financials": {
+      "ticker": "06078.HK",
+      "data": {
+        "financial_years": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "revenue_history": [
+          14.02,
+          23.15,
+          31.96,
+          40.77,
+          44.46,
+          40.09
+        ],
+        "net_profit_history": [
+          1.7,
+          4.41,
+          4.77,
+          6.83,
+          5.98,
+          1.65
+        ],
+        "roe_history": [
+          8.37,
+          10.12,
+          10.15,
+          12.23,
+          9.29,
+          2.45
+        ],
+        "gross_margin_history": [
+          34.25,
+          32.72,
+          32.19,
+          31.55,
+          29.9,
+          25.53
+        ],
+        "net_margin_history": [
+          12.63,
+          19.57,
+          15.08,
+          16.8,
+          13.46,
+          4.03
+        ],
+        "roe": "2.5%",
+        "roic": "1.6%",
+        "net_margin": "4.0%",
+        "gross_margin": "25.5%",
+        "revenue_growth_yoy": -9.84,
+        "revenue_growth": "-9.8%",
+        "revenue_growth_period": "2025-12-31",
+        "revenue_growth_basis": "reported_yoy",
+        "revenue_growth_source": "akshare.stock_financial_hk_analysis_indicator_em:OPERATE_INCOME_YOY",
+        "profit_growth": "-72.5%",
+        "financial_health": {
+          "debt_ratio": 36.4,
+          "current_ratio": 1.01,
+          "roic": 1.59,
+          "fcf_margin": null
+        },
+        "eps": 0.27,
+        "bps": 11.26,
+        "currency": "人民币",
+        "statement_m": {
+          "FY25": {
+            "sales": 4008.832,
+            "gross": 1023.476,
+            "ebit": 393.425,
+            "parent": 164.526,
+            "cfo": 949.976,
+            "ppe": 472.086,
+            "intang": 11.496,
+            "interest": 87.341,
+            "lease": 4.113,
+            "fair_gain": 75.554,
+            "pre_interest_cash": 466.394,
+            "after_interest_lease": 374.94
+          },
+          "25H1": {
+            "sales": 1989.654,
+            "gross": 528.67,
+            "ebit": 344.477,
+            "parent": 247.066,
+            "cfo": 455.728,
+            "ppe": 237.545,
+            "intang": 4.333,
+            "interest": 45.35,
+            "lease": 1.744,
+            "fair_gain": 38.702,
+            "pre_interest_cash": 213.85,
+            "after_interest_lease": 166.756
+          },
+          "26H1": {
+            "sales": 1961.022,
+            "gross": 537.176,
+            "ebit": 340.34,
+            "parent": 257.414,
+            "cfo": 458.717,
+            "ppe": 158.108,
+            "intang": 4.323,
+            "interest": 39.18,
+            "lease": 1.674,
+            "fair_gain": 30.764,
+            "pre_interest_cash": 296.286,
+            "after_interest_lease": 255.432
+          },
+          "TTM": {
+            "sales": 3980.2,
+            "gross": 1031.982,
+            "ebit": 389.288,
+            "parent": 174.874,
+            "cfo": 952.965,
+            "ppe": 392.649,
+            "intang": 11.486,
+            "interest": 81.171,
+            "lease": 4.043,
+            "fair_gain": 67.616,
+            "pre_interest_cash": 548.83,
+            "after_interest_lease": 463.616
+          }
+        },
+        "half_year": {
+          "inpatient": [
+            1219.784,
+            1182.415
+          ],
+          "outpatient": [
+            722.427,
+            728.779
+          ],
+          "other": [
+            47.443,
+            49.828
+          ],
+          "visits_m": 2.3,
+          "visits_pct": 4.1,
+          "major_ops_pct": 17.8,
+          "net_profit": [
+            245.82,
+            257.441
+          ],
+          "adjusted": [
+            262.503,
+            266.517
+          ],
+          "tax": [
+            64.17,
+            57.928
+          ],
+          "net_finance": [
+            34.487,
+            24.971
+          ],
+          "grants": [
+            28.143,
+            18.229
+          ],
+          "trade_net": [
+            686.629,
+            548.671
+          ],
+          "construction_payable": [
+            113.716,
+            180.61
+          ],
+          "goodwill": 3441.128,
+          "book_parent": 6939.213,
+          "debt": 2256.433,
+          "current_assets": 1543.976,
+          "current_liabilities": 1748.142,
+          "commitments": 188.43
+        },
+        "profit_bridge": [
+          28.142404774736097,
+          10.740786984967533,
+          12.137920900665256
+        ],
+        "impaired_fy25": 283.321
+      },
+      "source": "东方财富年度指标及港交所年中报，历史序列为亿元，statement_m及half_year金额为百万元人民币",
+      "fallback": false,
+      "error": null
+    },
+    "11_governance": {
+      "ticker": "06078.HK",
+      "data": {
+        "treasury_m": 17.2778,
+        "return_plan": "2026至2028每年拟约5亿元，可回购或派息，董事会酌情。"
+      },
+      "source": "回报计划、特别息公告",
+      "fallback": false
+    },
+    "8_materials": {
+      "ticker": "06078.HK",
+      "data": {
+        "summary": "按2025年成本结构，全篮子采购价每涨1%而收费不变，毛利率约降0.34个百分点。2026年上半年存货下降能释放资金，不能据此认定采购价格下降。",
+        "evidence": [
+          {
+            "source": "港交所｜海吉亚2025年报，第38、95、130、145页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803647.pdf",
+            "finding": "2025年计入费用的存货成本13.6643亿元，相当于销售成本29.8536亿元的45.77%，占收入34.09%，2024年为31.52%。含药品、耗材及备件。集团采用集中采购，前五供应商采购占比从15.4%升至20.2%。未核实统一锁价、国产替代比重或药耗自产比例。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "港交所｜海吉亚2026中报，第12、19、23、39页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+            "finding": "2026上半年销售成本同比降2.5%，毛利率从26.57%升至27.39%。期末存货1.22亿元，较年初降19.2%。未见同期各类药耗的单价与用量拆解，缺乏统一的12个月价格序列和三年分位。",
+            "retrieved_at": "2026-12-30"
+          }
+        ],
+        "core_material": "药品和医用耗材",
+        "cost_share": "2025年全部存货费用占销售成本45.77%"
+      },
+      "source": "见分项证据",
+      "fallback": false
+    },
+    "14_moat": {
+      "ticker": "06078.HK",
+      "data": {
+        "scores": {
+          "intangible": 7,
+          "switching": 4,
+          "network": 4,
+          "scale": 6
+        },
+        "scores_note": "研究判断，四项各10分，按专科能力、转院成本、转诊网络及资产利用评定",
+        "intangible": "38个重点临床专科，三四级手术增长17.8%",
+        "switching": "本地转诊关系有价值，患者仍可转向公立医院",
+        "network": "17家医院，8省13市",
+        "cost": "医护团队与自有物业带来固定成本",
+        "scale": "约94万平方米医疗设施"
+      },
+      "source": "中报及定性判断",
+      "fallback": false
+    },
+    "16_lhb": {
+      "ticker": "06078.HK",
+      "data": {
+        "_note": "lhb only A-share",
+        "status": "not_applicable",
+        "verified": false,
+        "lhb_count_30d": null
+      },
+      "source": "港股不适用",
+      "fallback": false
+    },
+    "2_kline": {
+      "ticker": "06078.HK",
+      "data": {
+        "kline_count": 320,
+        "indicators": {
+          "last_close": 9.58,
+          "ma5": 9.573599999999999,
+          "ma10": 9.6013,
+          "ma20": 9.577399999999999,
+          "ma60": 9.378050000000002,
+          "ma120": 9.321149999999996,
+          "ma200": 9.617140000000001,
+          "above_ma20": true,
+          "above_ma200": false,
+          "ma_bull_alignment": false,
+          "macd_dif": 0.0170542603450361,
+          "macd_dea": 0.04296873696690538,
+          "macd_hist": -0.05182895324373857,
+          "macd_golden_cross": false,
+          "rsi_14": 43.866943866943885,
+          "kdj_k": 16.3,
+          "kdj_d": 21.7,
+          "kdj_j": 5.5,
+          "obv": -60570307.0,
+          "obv_trend_up": true,
+          "williams_r": -77.7,
+          "year_high": 13.807,
+          "year_low": 7.467,
+          "pct_from_year_high": -30.614905482726158,
+          "stage": 4,
+          "vol_5_vs_20": 0.7816669776973859,
+          "vcp_score": 0.45994552627319685
+        },
+        "stage": "Stage 4",
+        "ma_align": "非多头",
+        "macd": "DIF低于DEA",
+        "rsi": 43.87,
+        "candles_60d": [
+          {
+            "date": "2026-10-06",
+            "open": 8.63,
+            "close": 8.72,
+            "high": 8.84,
+            "low": 8.63
+          },
+          {
+            "date": "2026-10-07",
+            "open": 8.74,
+            "close": 8.73,
+            "high": 8.78,
+            "low": 8.54
+          },
+          {
+            "date": "2026-10-08",
+            "open": 9.03,
+            "close": 8.8,
+            "high": 9.09,
+            "low": 8.75
+          },
+          {
+            "date": "2026-10-09",
+            "open": 9.04,
+            "close": 8.92,
+            "high": 9.06,
+            "low": 8.71
+          },
+          {
+            "date": "2026-10-12",
+            "open": 9.04,
+            "close": 8.78,
+            "high": 9.04,
+            "low": 8.77
+          },
+          {
+            "date": "2026-10-13",
+            "open": 8.67,
+            "close": 8.85,
+            "high": 8.86,
+            "low": 8.62
+          },
+          {
+            "date": "2026-10-14",
+            "open": 8.77,
+            "close": 8.86,
+            "high": 8.99,
+            "low": 8.75
+          },
+          {
+            "date": "2026-10-15",
+            "open": 8.86,
+            "close": 8.75,
+            "high": 8.88,
+            "low": 8.69
+          },
+          {
+            "date": "2026-10-16",
+            "open": 8.79,
+            "close": 8.7,
+            "high": 8.97,
+            "low": 8.59
+          },
+          {
+            "date": "2026-10-20",
+            "open": 8.7,
+            "close": 8.92,
+            "high": 8.97,
+            "low": 8.63
+          },
+          {
+            "date": "2026-10-21",
+            "open": 8.99,
+            "close": 8.69,
+            "high": 9.0,
+            "low": 8.66
+          },
+          {
+            "date": "2026-10-22",
+            "open": 8.68,
+            "close": 8.41,
+            "high": 8.68,
+            "low": 8.29
+          },
+          {
+            "date": "2026-10-23",
+            "open": 8.27,
+            "close": 8.65,
+            "high": 8.7,
+            "low": 8.27
+          },
+          {
+            "date": "2026-10-26",
+            "open": 8.65,
+            "close": 8.82,
+            "high": 8.85,
+            "low": 8.59
+          },
+          {
+            "date": "2026-10-27",
+            "open": 8.88,
+            "close": 8.88,
+            "high": 9.01,
+            "low": 8.8
+          },
+          {
+            "date": "2026-10-28",
+            "open": 8.9,
+            "close": 8.84,
+            "high": 8.9,
+            "low": 8.7
+          },
+          {
+            "date": "2026-10-29",
+            "open": 8.85,
+            "close": 8.72,
+            "high": 8.85,
+            "low": 8.69
+          },
+          {
+            "date": "2026-10-30",
+            "open": 8.72,
+            "close": 8.81,
+            "high": 8.98,
+            "low": 8.59
+          },
+          {
+            "date": "2026-11-02",
+            "open": 8.81,
+            "close": 9.11,
+            "high": 9.19,
+            "low": 8.79
+          },
+          {
+            "date": "2026-11-03",
+            "open": 9.1,
+            "close": 9.51,
+            "high": 9.57,
+            "low": 9.09
+          },
+          {
+            "date": "2026-11-04",
+            "open": 9.4,
+            "close": 9.51,
+            "high": 9.56,
+            "low": 9.24
+          },
+          {
+            "date": "2026-11-05",
+            "open": 9.51,
+            "close": 9.79,
+            "high": 9.9,
+            "low": 9.5
+          },
+          {
+            "date": "2026-11-06",
+            "open": 9.48,
+            "close": 10.3,
+            "high": 10.51,
+            "low": 9.48
+          },
+          {
+            "date": "2026-11-09",
+            "open": 10.26,
+            "close": 10.26,
+            "high": 10.47,
+            "low": 10.15
+          },
+          {
+            "date": "2026-11-10",
+            "open": 10.05,
+            "close": 10.12,
+            "high": 10.3,
+            "low": 10.05
+          },
+          {
+            "date": "2026-11-11",
+            "open": 10.13,
+            "close": 10.11,
+            "high": 10.18,
+            "low": 9.95
+          },
+          {
+            "date": "2026-11-12",
+            "open": 10.11,
+            "close": 10.05,
+            "high": 10.18,
+            "low": 9.91
+          },
+          {
+            "date": "2026-11-13",
+            "open": 10.02,
+            "close": 10.01,
+            "high": 10.13,
+            "low": 9.85
+          },
+          {
+            "date": "2026-11-16",
+            "open": 10.01,
+            "close": 10.03,
+            "high": 10.17,
+            "low": 9.97
+          },
+          {
+            "date": "2026-11-17",
+            "open": 9.95,
+            "close": 9.97,
+            "high": 10.09,
+            "low": 9.85
+          },
+          {
+            "date": "2026-11-18",
+            "open": 10.0,
+            "close": 9.97,
+            "high": 10.0,
+            "low": 9.84
+          },
+          {
+            "date": "2026-11-19",
+            "open": 9.83,
+            "close": 9.65,
+            "high": 9.83,
+            "low": 9.57
+          },
+          {
+            "date": "2026-11-20",
+            "open": 9.65,
+            "close": 9.39,
+            "high": 9.65,
+            "low": 9.34
+          },
+          {
+            "date": "2026-11-23",
+            "open": 9.34,
+            "close": 9.56,
+            "high": 9.62,
+            "low": 9.24
+          },
+          {
+            "date": "2026-11-24",
+            "open": 9.56,
+            "close": 9.29,
+            "high": 9.72,
+            "low": 9.28
+          },
+          {
+            "date": "2026-11-25",
+            "open": 9.32,
+            "close": 9.13,
+            "high": 9.51,
+            "low": 9.11
+          },
+          {
+            "date": "2026-11-26",
+            "open": 9.4,
+            "close": 9.24,
+            "high": 9.4,
+            "low": 9.21
+          },
+          {
+            "date": "2026-11-27",
+            "open": 9.24,
+            "close": 9.45,
+            "high": 9.51,
+            "low": 9.21
+          },
+          {
+            "date": "2026-11-30",
+            "open": 9.69,
+            "close": 9.43,
+            "high": 9.69,
+            "low": 9.39
+          },
+          {
+            "date": "2026-12-01",
+            "open": 9.35,
+            "close": 9.47,
+            "high": 9.62,
+            "low": 9.35
+          },
+          {
+            "date": "2026-12-02",
+            "open": 9.45,
+            "close": 9.29,
+            "high": 9.5,
+            "low": 9.26
+          },
+          {
+            "date": "2026-12-03",
+            "open": 9.31,
+            "close": 9.36,
+            "high": 9.43,
+            "low": 9.25
+          },
+          {
+            "date": "2026-12-04",
+            "open": 9.29,
+            "close": 9.01,
+            "high": 9.35,
+            "low": 9.01
+          },
+          {
+            "date": "2026-12-07",
+            "open": 9.11,
+            "close": 9.17,
+            "high": 9.26,
+            "low": 9.06
+          },
+          {
+            "date": "2026-12-08",
+            "open": 9.91,
+            "close": 9.69,
+            "high": 9.98,
+            "low": 9.46
+          },
+          {
+            "date": "2026-12-09",
+            "open": 9.69,
+            "close": 9.76,
+            "high": 10.01,
+            "low": 9.63
+          },
+          {
+            "date": "2026-12-10",
+            "open": 9.75,
+            "close": 9.79,
+            "high": 9.89,
+            "low": 9.66
+          },
+          {
+            "date": "2026-12-11",
+            "open": 9.71,
+            "close": 9.85,
+            "high": 9.87,
+            "low": 9.65
+          },
+          {
+            "date": "2026-12-14",
+            "open": 9.87,
+            "close": 9.82,
+            "high": 10.08,
+            "low": 9.78
+          },
+          {
+            "date": "2026-12-15",
+            "open": 9.76,
+            "close": 9.81,
+            "high": 9.93,
+            "low": 9.68
+          },
+          {
+            "date": "2026-12-16",
+            "open": 9.81,
+            "close": 9.6,
+            "high": 9.81,
+            "low": 9.51
+          },
+          {
+            "date": "2026-12-17",
+            "open": 9.6,
+            "close": 9.72,
+            "high": 9.85,
+            "low": 9.56
+          },
+          {
+            "date": "2026-12-18",
+            "open": 10.21,
+            "close": 9.74,
+            "high": 10.33,
+            "low": 9.68
+          },
+          {
+            "date": "2026-12-21",
+            "open": 9.74,
+            "close": 9.57,
+            "high": 9.76,
+            "low": 9.5
+          },
+          {
+            "date": "2026-12-22",
+            "open": 9.53,
+            "close": 9.53,
+            "high": 9.69,
+            "low": 9.51
+          },
+          {
+            "date": "2026-12-23",
+            "open": 9.61,
+            "close": 9.75,
+            "high": 9.82,
+            "low": 9.52
+          },
+          {
+            "date": "2026-12-24",
+            "open": 9.76,
+            "close": 9.7,
+            "high": 9.76,
+            "low": 9.61
+          },
+          {
+            "date": "2026-12-28",
+            "open": 9.7,
+            "close": 9.45,
+            "high": 9.77,
+            "low": 9.41
+          },
+          {
+            "date": "2026-12-29",
+            "open": 9.46,
+            "close": 9.4,
+            "high": 9.51,
+            "low": 9.39
+          },
+          {
+            "date": "2026-12-30",
+            "open": 9.49,
+            "close": 9.58,
+            "high": 9.68,
+            "low": 9.37
+          }
+        ],
+        "ma20_60d": [
+          9.1,
+          9.05,
+          9.01,
+          8.98,
+          8.97,
+          8.94,
+          8.93,
+          8.91,
+          8.89,
+          8.9,
+          8.87,
+          8.83,
+          8.81,
+          8.79,
+          8.79,
+          8.78,
+          8.77,
+          8.76,
+          8.78,
+          8.82,
+          8.86,
+          8.92,
+          8.99,
+          9.06,
+          9.12,
+          9.19,
+          9.25,
+          9.31,
+          9.38,
+          9.43,
+          9.49,
+          9.55,
+          9.59,
+          9.63,
+          9.65,
+          9.66,
+          9.69,
+          9.72,
+          9.74,
+          9.73,
+          9.72,
+          9.7,
+          9.64,
+          9.58,
+          9.56,
+          9.54,
+          9.53,
+          9.52,
+          9.51,
+          9.5,
+          9.49,
+          9.49,
+          9.51,
+          9.51,
+          9.52,
+          9.55,
+          9.57,
+          9.57,
+          9.57,
+          9.58
+        ],
+        "ma60_60d": [
+          9.26,
+          9.24,
+          9.23,
+          9.21,
+          9.2,
+          9.19,
+          9.18,
+          9.16,
+          9.15,
+          9.15,
+          9.14,
+          9.12,
+          9.1,
+          9.09,
+          9.09,
+          9.08,
+          9.07,
+          9.07,
+          9.07,
+          9.08,
+          9.08,
+          9.1,
+          9.12,
+          9.14,
+          9.15,
+          9.17,
+          9.19,
+          9.2,
+          9.22,
+          9.24,
+          9.25,
+          9.26,
+          9.26,
+          9.27,
+          9.26,
+          9.25,
+          9.25,
+          9.24,
+          9.24,
+          9.23,
+          9.23,
+          9.22,
+          9.21,
+          9.21,
+          9.22,
+          9.22,
+          9.23,
+          9.25,
+          9.26,
+          9.28,
+          9.28,
+          9.29,
+          9.3,
+          9.31,
+          9.32,
+          9.33,
+          9.34,
+          9.35,
+          9.36,
+          9.38
+        ],
+        "close_60d": [
+          8.72,
+          8.73,
+          8.8,
+          8.92,
+          8.78,
+          8.85,
+          8.86,
+          8.75,
+          8.7,
+          8.92,
+          8.69,
+          8.41,
+          8.65,
+          8.82,
+          8.88,
+          8.84,
+          8.72,
+          8.81,
+          9.11,
+          9.51,
+          9.51,
+          9.79,
+          10.3,
+          10.26,
+          10.12,
+          10.11,
+          10.05,
+          10.01,
+          10.03,
+          9.97,
+          9.97,
+          9.65,
+          9.39,
+          9.56,
+          9.29,
+          9.13,
+          9.24,
+          9.45,
+          9.43,
+          9.47,
+          9.29,
+          9.36,
+          9.01,
+          9.17,
+          9.69,
+          9.76,
+          9.79,
+          9.85,
+          9.82,
+          9.81,
+          9.6,
+          9.72,
+          9.74,
+          9.57,
+          9.53,
+          9.75,
+          9.7,
+          9.45,
+          9.4,
+          9.58
+        ],
+        "kline_stats": {
+          "volatility": "38.1%",
+          "max_drawdown": "-45.9%",
+          "return_252_window": "-20.8%",
+          "ytd_return": "-18.3%"
+        }
+      },
+      "source": "腾讯港股前复权，320个交易日",
+      "fallback": false
+    },
+    "13_policy": {
+      "data": {
+        "summary": "医保3.0可能改善复杂病例的补偿匹配度，但单院受益取决于病例证据与当地权重。优先验证回款速度及获批补偿金额，避免将应收释放当作持续盈利。",
+        "evidence": [
+          {
+            "source": "国家医保局，医保发〔2026〕22号",
+            "url": "https://www.nhsa.gov.cn/art/2026/9/2/art_104_21975.html",
+            "finding": "9月2日公布按病组和病种分值付费3.0版分组方案，地方支付标准、执行时间和病例结构决定各院影响。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "国家医保局，9月2日政策发布会",
+            "url": "https://www.nhsa.gov.cn/art/2026/9/2/art_14_21978.html",
+            "finding": "特例单议原则上“以统筹地区为单位使用”，DRG数量上限为出院病例5%，DIP自2027年起上限为1%。支付标准可考虑专科特色，未承诺单院额度或补偿水平。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "国家医保局，12月12日全国医保工作会议",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/12/art_14_23635.html",
+            "finding": "2027年工作部署包括“全面推行按月或按季开展特例单议评审”和医保基金预付；各院回款能否提速须看当地执行。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "海吉亚医疗 2026 中报，第26、48至49、56页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+            "finding": "医保回款可能需1至12个月。6月末贸易应收净额5.487亿元，较年初减少1.380亿元。重庆海吉亚、长安医院等适用西部优惠税率15%，鼓励类收入须超过60%。伽玛星原高新资格优惠至2025年，续期是中报管理层预期，集团不可统一套用15%。",
+            "retrieved_at": "2026-12-30"
+          }
+        ],
+        "snippets": {
+          "policy_dir": [
+            {
+              "title": "国家医保局，医保发〔2026〕22号",
+              "body": "9月2日公布按病组和病种分值付费3.0版分组方案，地方支付标准、执行时间和病例结构决定各院影响。",
+              "url": "https://www.nhsa.gov.cn/art/2026/9/2/art_104_21975.html"
+            },
+            {
+              "title": "国家医保局，9月2日政策发布会",
+              "body": "特例单议原则上“以统筹地区为单位使用”，DRG数量上限为出院病例5%，DIP自2027年起上限为1%。支付标准可考虑专科特色，未承诺单院额度或补偿水平。",
+              "url": "https://www.nhsa.gov.cn/art/2026/9/2/art_14_21978.html"
+            },
+            {
+              "title": "国家医保局，12月12日全国医保工作会议",
+              "body": "2027年工作部署包括“全面推行按月或按季开展特例单议评审”和医保基金预付；各院回款能否提速须看当地执行。",
+              "url": "https://www.nhsa.gov.cn/art/2026/12/12/art_14_23635.html"
+            },
+            {
+              "title": "海吉亚医疗 2026 中报，第26、48至49、56页",
+              "body": "医保回款可能需1至12个月。6月末贸易应收净额5.487亿元，较年初减少1.380亿元。重庆海吉亚、长安医院等适用西部优惠税率15%，鼓励类收入须超过60%。伽玛星原高新资格优惠至2025年，续期是中报管理层预期，集团不可统一套用15%。",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf"
+            }
+          ]
+        },
+        "policy_dir": "按病种付费细化，取决于本地结算"
+      },
+      "source": "见分项证据",
+      "fallback": false
+    },
+    "15_events": {
+      "ticker": "06078.HK",
+      "data": {
+        "_issuer_identity_version": 2,
+        "event_timeline": [
+          "2026-12-29T16:53 · 提名委員會職權範圍及議事細則",
+          "2026-12-17T18:28 · 宣派及派發特別股息",
+          "2026-12-17T18:18 · 宣派及派發特別股息",
+          "2026-12-07T16:49 · 董事會會議日期",
+          "2026-12-04T17:03 · 截至二零二六年十一月三十日止之股份發行人的證券變動月報表",
+          "2026-11-20T17:30 · 翌日披露報表",
+          "2026-11-19T18:17 · 翌日披露報表",
+          "2026-11-18T17:57 · 翌日披露報表",
+          "2026-11-17T17:46 · 翌日披露報表",
+          "2026-11-03T16:35 · 截至二零二六年十月三十一日止之股份發行人的證券變動月報表",
+          "2026-10-23T17:30 · 翌日披露報表",
+          "2026-10-22T18:36 · 翌日披露報表",
+          "2026-10-16T18:46 · 翌日披露報表",
+          "2026-10-15T18:37 · 翌日披露報表",
+          "2026-10-07T17:56 · 翌日披露報表",
+          "2026-10-07T16:41 · 截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+          "2026-10-05T17:42 · 翌日披露報表",
+          "2026-10-02T17:57 · 翌日披露報表",
+          "2026-09-28T17:42 · 翌日披露報表",
+          "2026-09-25T17:32 · 翌日披露報表"
+        ],
+        "recent_notices": [
+          {
+            "date": "2026-12-29T16:53",
+            "title": "提名委員會職權範圍及議事細則",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900569_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-12-17T18:28",
+            "title": "宣派及派發特別股息",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700996_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-12-17T18:18",
+            "title": "宣派及派發特別股息",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700947_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-12-07T16:49",
+            "title": "董事會會議日期",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700685_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-12-04T17:03",
+            "title": "截至二零二六年十一月三十日止之股份發行人的證券變動月報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401092_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-20T17:30",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112000741_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-19T18:17",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900892_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-18T17:57",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800887_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-17T17:46",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1117/2026111700803_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-11-03T16:35",
+            "title": "截至二零二六年十月三十一日止之股份發行人的證券變動月報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1103/2026110300857_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-23T17:30",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102300763_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-22T18:36",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1022/2026102201074_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-16T18:46",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101601085_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-15T18:37",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1015/2026101500911_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-07T17:56",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1007/2026100701399_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-07T16:41",
+            "title": "截至二零二六年九月三十日止之股份發行人的證券變動月報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1007/2026100700925_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-05T17:42",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1005/2026100501621_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-10-02T17:57",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1002/2026100202800_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-28T17:42",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0928/2026092801146_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          },
+          {
+            "date": "2026-09-25T17:32",
+            "title": "翌日披露報表",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0925/2026092500790_c.pdf",
+            "source": "hkexnews",
+            "stock_code": "06078",
+            "issuer_name": "海吉亞醫療",
+            "issuer_verified": true
+          }
+        ],
+        "recent_news": [],
+        "disclosures_count": 20,
+        "news_count": 0,
+        "catalyst": [],
+        "catalysts": [],
+        "warnings": [],
+        "_note": "仅包含公司归属已核验的公告及新闻；缺失公告不代表没有风险。",
+        "summary": "10至11月回购仅令期末非库存股数减少约0.21%，每股收益增厚有限。12月30日已除息，2027年1月25日支付的特别息不能算作当日新买家的未来回报。",
+        "evidence": [
+          {
+            "source": "港交所特别息表格",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700995.pdf",
+            "finding": "每股人民币0.59379元，支付0.6934港元。2026年12月30日除息，2027年1月4日登记、1月25日派发。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "海吉亚医疗特别息决议",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700946.pdf",
+            "finding": "特别股息合计3.57亿元人民币，已发行618,499,000股，库存17,277,800股不参与分红。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "海吉亚医疗股东回报计划",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0617/2026061701654.pdf",
+            "finding": "2026至2028年每财年拟用约5亿元人民币回购及／或派息，董事会按现金流、并购需求、市场与法规酌定。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "港交所06078公告清单",
+            "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=1000043419",
+            "finding": "10月2日至12月30日检得18份，含11份回购翌报。12月5份文件包括1份月报、1份董事会日期、2份同一特别息披露、1份提名委员会规程。未见新增重大合同、研发、诉讼、并购或业绩预告，未来60天未见确定业绩会日期。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "港交所11月月报",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401091.pdf",
+            "finding": "11月底不含库存股份601,221,200股，较10月底减少597,200股。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "港交所9月月报",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1007/2026100700924.pdf",
+            "finding": "9月底不含库存股份602,458,600股。10至11月11份回购翌报合计123.74万股，耗资12,096,711港元。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "江苏省生态环境厅，12月16日",
+            "url": "https://sthjt.jiangsu.gov.cn/art/2026/12/16/art_83570_11875600.html",
+            "finding": "常熟海吉亚医院新建放射诊疗项目环评获批，不能据此认定开诊或满床。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "海吉亚2026中报，第12页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+            "finding": "无锡医院上半年开业，6月成为无锡市区医保定点。常熟项目规划800至1200床，中报处于开业前验收准备阶段。",
+            "retrieved_at": "2026-12-30"
+          }
+        ],
+        "distribution": {
+          "treasury": 17277800,
+          "issued": 618499000,
+          "Hkd": 0.6934,
+          "CNY": 0.59379,
+          "amount_m": 357,
+          "ex_date": "2026-12-30",
+          "record": "2027-01-04",
+          "payment": "2027-01-25",
+          "annual_return_plan_m": 500
+        }
+      },
+      "source": "港交所及江苏省生态环境厅",
+      "fallback": false
+    },
+    "7_industry": {
+      "data": {
+        "summary": "肿瘤诊疗需求仍在增长，但公立医院主导患者分流。上半年集团收入除以就诊量的混合指标同比约降5.3%，受业务和病例结构影响，不能直接解释为医疗服务降价。",
+        "evidence": [
+          {
+            "source": "海吉亚医疗2026年中报，第5至7、19页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+            "finding": "管理或运营17家医院，覆盖8省13市，另有1家在建。上半年就诊230万人次，同比增长4.1%，三四级手术约2.1万例，同比增长17.8%。长安医院在陕西46家三级综合医院中病例组合指数排第14。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "国家卫健委，2024年卫生健康事业发展统计公报",
+            "url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf",
+            "finding": "2024年民营医院诊疗人次占全国医院的16.3%，公立占83.7%。涵盖全部专科，不能充当肿瘤业务市占率。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "海吉亚医疗2024年业绩公告第24页引沙利文旧预测",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0327/2025032701716_c.pdf#page=24",
+            "finding": "全国肿瘤医疗收入2018至2022年复合增速10.1%。2026及2030年旧预测分别为7,687和11,214亿元，按恒定增速插值的2029年约10,204亿元，仅作市场量级参考。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "盈康生命2026年半年报，第34页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472934.PDF#page=34",
+            "finding": "可比整合案例为2026年4月29日完成长沙珂信肿瘤医院29%股权过户，已在近半年窗外。近半年未核实同口径重大收购样本，不推算行业集中度趋势。",
+            "retrieved_at": "2026-12-30"
+          }
+        ],
+        "industry": "医疗服务",
+        "growth": "2018至2022年肿瘤医疗收入年复合增速10.1%，历史口径",
+        "lifecycle": "存量竞争叠加服务需求增长",
+        "tam": "2026年旧预测7687亿元，非实绩"
+      },
+      "source": "见分项证据",
+      "fallback": false
+    },
+    "10_valuation": {
+      "ticker": "06078.HK",
+      "data": {
+        "pe": 28.1424,
+        "pb": 0.7092,
+        "pe_quantile": "43.51%",
+        "pb_quantile": "2.63%",
+        "sample": "百度股市通约每3个自然日采样，2021-12-30之后至2026-12-30，不去除休市沿用值。分位为小于等于末值的样本占比。",
+        "industry_pe": 9.205,
+        "dcf": "每股8.77港元"
+      },
+      "source": "百度股市通历史序列、港交所报表及当日汇率自算",
+      "fallback": false
+    },
+    "4_peers": {
+      "ticker": "06078.HK",
+      "data": {
+        "industry": "医疗服务",
+        "peer_table": [
+          {
+            "code": "01515.HK",
+            "name": "华润医疗",
+            "price": 2.63,
+            "pe": 7.03,
+            "pb": 0.44,
+            "period": "2026-06-30",
+            "currency": "人民币",
+            "sales": 4478.824,
+            "revenue_growth": -1.0161547365,
+            "gm": 18.3058320666,
+            "profit": 264.902,
+            "profit_yoy": -21.9777274454
+          },
+          {
+            "code": "02120.HK",
+            "name": "康宁医院",
+            "price": 9.61,
+            "pe": 11.38,
+            "pb": 0.49,
+            "period": "2026-06-30",
+            "currency": "人民币",
+            "sales": 829.4814141,
+            "revenue_growth": 12.3103862497,
+            "gm": 24.6427506675,
+            "profit": 33.77313556,
+            "profit_yoy": -7.5477603901
+          },
+          {
+            "code": "03689.HK",
+            "name": "康华医疗",
+            "price": 1.53,
+            "pe": 4.62,
+            "pb": 0.3,
+            "period": "2026-06-30",
+            "currency": "人民币",
+            "sales": 937.633,
+            "revenue_growth": -4.4727900686,
+            "gm": 16.8625677637,
+            "profit": 38.293,
+            "profit_yoy": -8.0423610778
+          },
+          {
+            "code": "03309.HK",
+            "name": "希玛医疗",
+            "price": 0.99,
+            "pe": 11.87,
+            "pb": 0.65,
+            "period": "2026-06-30",
+            "currency": "港元",
+            "sales": 889.7704136,
+            "revenue_growth": 8.4829904959,
+            "gm": 31.5649062114,
+            "profit": 43.44573955,
+            "profit_yoy": 0.1541726734
+          }
+        ],
+        "global_peer_comparison": {
+          "target": {
+            "symbol": "6078.HK",
+            "financials": {
+              "symbol": "6078.HK",
+              "basis": "annual",
+              "currency": "CNY",
+              "periods": {
+                "2022-12-31": {
+                  "operating_income": 726871000.0,
+                  "capital_expenditure": -606904000.0,
+                  "gross_profit": 1028553000.0,
+                  "operating_cash_flow": 685378000.0,
+                  "equity": 4933757000.0,
+                  "net_income": 476784000.0,
+                  "gross_margin": null,
+                  "operating_margin": null,
+                  "net_margin": null,
+                  "roe": 9.66,
+                  "free_cash_flow": 78474000.0,
+                  "fx_rate_to_base": 0.14890698,
+                  "gross_profit_base": 153158720.9999,
+                  "operating_income_base": 108236165.4596,
+                  "net_income_base": 70996465.5523,
+                  "equity_base": 734670854.9239,
+                  "operating_cash_flow_base": 102057568.1384,
+                  "capital_expenditure_base": -90372241.7899,
+                  "free_cash_flow_base": 11685326.3485
+                },
+                "2023-12-31": {
+                  "operating_income": 874176000.0,
+                  "capital_expenditure": -940818000.0,
+                  "gross_profit": 1286252000.0,
+                  "operating_cash_flow": 782840000.0,
+                  "equity": 6233196000.0,
+                  "net_income": 682928000.0,
+                  "gross_margin": null,
+                  "operating_margin": null,
+                  "net_margin": null,
+                  "roe": 10.96,
+                  "free_cash_flow": -157978000.0,
+                  "fx_rate_to_base": 0.14150235,
+                  "gross_profit_base": 182007680.6922,
+                  "operating_income_base": 123697958.3136,
+                  "net_income_base": 96635916.8808,
+                  "equity_base": 882011882.0106,
+                  "operating_cash_flow_base": 110773699.674,
+                  "capital_expenditure_base": -133127957.9223,
+                  "free_cash_flow_base": -22354258.2483
+                },
+                "2024-12-31": {
+                  "operating_income": 887608000.0,
+                  "capital_expenditure": -615113000.0,
+                  "gross_profit": 1329473000.0,
+                  "operating_cash_flow": 707132000.0,
+                  "equity": 6652644000.0,
+                  "net_income": 598261000.0,
+                  "gross_margin": null,
+                  "operating_margin": null,
+                  "net_margin": null,
+                  "roe": 8.99,
+                  "free_cash_flow": 92019000.0,
+                  "fx_rate_to_base": 0.13917042,
+                  "gross_profit_base": 185023315.7887,
+                  "operating_income_base": 123528778.1554,
+                  "net_income_base": 83260234.6396,
+                  "equity_base": 925851259.5905,
+                  "operating_cash_flow_base": 98411857.4354,
+                  "capital_expenditure_base": -85605534.5575,
+                  "free_cash_flow_base": 12806322.878
+                },
+                "2025-12-31": {
+                  "operating_income": 623879000.0,
+                  "capital_expenditure": -483582000.0,
+                  "gross_profit": 1023476000.0,
+                  "operating_cash_flow": 949976000.0,
+                  "equity": 6768189000.0,
+                  "net_income": 164526000.0,
+                  "gross_margin": null,
+                  "operating_margin": null,
+                  "net_margin": null,
+                  "roe": 2.43,
+                  "free_cash_flow": 466394000.0,
+                  "fx_rate_to_base": 0.13916115,
+                  "gross_profit_base": 142428097.1574,
+                  "operating_income_base": 86819719.1009,
+                  "net_income_base": 22895627.3649,
+                  "equity_base": 941868964.6574,
+                  "operating_cash_flow_base": 132199752.6324,
+                  "capital_expenditure_base": -67295827.2393,
+                  "free_cash_flow_base": 64903925.3931
+                }
+              },
+              "source": "yahoo_fundamentals_timeseries",
+              "base_currency": "USD"
+            },
+            "uzi_symbol": "06078.HK",
+            "name": "海吉亚医疗控股有限公司",
+            "local_industry": "其他医疗保健"
+          },
+          "peers": [],
+          "peer_count": 0,
+          "benchmarks": {},
+          "target_percentile": {},
+          "conclusion_status": "insufficient_peers",
+          "failed_symbols": [],
+          "failures": {},
+          "source": "global_peer_provider_registry",
+          "base_currency": "USD",
+          "fx_currencies": [
+            "CNY"
+          ]
+        },
+        "peer_comparison": [
+          {
+            "name": "PE TTM 数据商",
+            "self": 28.61,
+            "peer": 9.205
+          }
+        ]
+      },
+      "source": "腾讯、百度股市通、东方财富，同行金额为原币百万元",
+      "fallback": false
+    },
+    "19_contests": {
+      "ticker": "06078.HK",
+      "data": {
+        "status": "登录限制，组合不可核验"
+      },
+      "source": "公开组合页不可核实",
+      "fallback": true
+    },
+    "12_capital_flow": {
+      "ticker": "06078.HK",
+      "data": {
+        "south_bound_eligibility": "沪+深",
+        "volume": 1651640,
+        "turnover_hkd": 15802923,
+        "note": "无经核实净买入序列"
+      },
+      "source": "腾讯行情",
+      "fallback": false
+    },
+    "3_macro": {
+      "ticker": "06078.HK",
+      "data": {
+        "summary": "即使全部借款加息25个基点，静态年化总权益回报率也只约降0.07个百分点。人民币升值对港元估值折算和公司外币资产损益方向相反。",
+        "evidence": [
+          {
+            "source": "海吉亚医疗 2026 中报，第4、22、25、46、59页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+            "finding": "6月末借款22.564亿元，权益69.556亿元。新增贷款兼有固定和浮动利率，未用利率互换。收入基本来自中国，全部负债以人民币计价，外币资产8980万元，人民币升值5%将令半年税前利润约减450万元。进出口占比未单列，未识别直接关税冲击。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "苏州市委金融办转载人民银行，12月21日",
+            "url": "https://jrjgj.suzhou.gov.cn/szdfjr/jrsx/202612/ab7b6f91f4c9447ca2857f633149631d.shtml",
+            "finding": "12月1年和5年期以上LPR为3.0%和3.5%。贷款报价处于平台期，基准估值不额外计入降息。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "新华社，1月5日",
+            "url": "https://www3.xinhuanet.com/20260105/c323e2ab1156401880a6f533fee820d0/c.html",
+            "finding": "100港元兑90.141元人民币。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "同花顺转载人民银行，12月30日",
+            "url": "https://fe.10jqka.com.cn/20261230/c683408854.shtml",
+            "finding": "1港元兑0.85445元人民币，较1月5日下跌约5.21%。人民币走强令人民币利润折算成更多港元，但会压低外币资产的人民币账面价值。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "中国证券报转引央行，12月15日",
+            "url": "https://www3.xinhuanet.com/finance/20261215/6418c1afd91344dfa5085fc11f95425b/c.html",
+            "finding": "11月末M2、社融存量同比增7.1%、7.0%，流动性扩张不能直接推导住院人次增长。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "国家统计局，11月30日",
+            "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
+            "finding": "11月制造业PMI为49.4%，综合PMI产出指数50.0%。未验证其与就医需求的历史相关性，药耗成本取决于采购合同与病种组合，不用工业期货价格外推。",
+            "retrieved_at": "2026-12-30"
+          }
+        ],
+        "rate_cycle": "12月LPR持平",
+        "fx_trend": "港元兑人民币中间价0.85445"
+      },
+      "source": "见分项证据",
+      "fallback": false
+    },
+    "17_sentiment": {
+      "ticker": "06078.HK",
+      "data": {
+        "sentiment_data_available": false,
+        "note": "论坛以历史公告为主，样本不足，排除热度。"
+      },
+      "source": "公开检索，样本剔除",
+      "fallback": false
+    },
+    "18_trap": {
+      "ticker": "06078.HK",
+      "data": {
+        "trap_level": "⚪ 证据不足 · 未评分",
+        "trap_score": null,
+        "search_status": "partial",
+        "usable_sample_count": 4,
+        "signals_with_samples": 3,
+        "signals_hit": "0/8",
+        "signals_hit_count": 0,
+        "signals_hit_detail": [],
+        "recommendation": "有效的证券相关样本不足，不能据此判断风险。",
+        "evidence_count": 0,
+        "high_risk_kw": "证据不足"
+      },
+      "source": "公开关键词筛查",
+      "fallback": true
+    },
+    "9_futures": {
+      "ticker": "06078.HK",
+      "data": {
+        "summary": "2025年报与2026年中报均未提供药耗套保依据，衍生品余额也不代表套保规模。缺少直接匹配合约，期限结构、异常持仓及股价时滞均不用于判断备货或利润。",
+        "evidence": [
+          {
+            "source": "港交所｜海吉亚2025年报，第158、165至166页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803647.pdf",
+            "finding": "金融风险附注说明集团无商品价格风险敞口。2025年末衍生金融资产264.1万元、负债677.5万元，按标的证券公允价值估计。未披露药耗商品套保方向或名义本金。",
+            "retrieved_at": "2026-12-30"
+          },
+          {
+            "source": "港交所｜海吉亚2026中报，第59、63页",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800403.pdf",
+            "finding": "截至2026年6月末，衍生金融资产及负债均无期末余额，相关公允价值变动计入其他收益净额。期末余额无法反推期内交易量。",
+            "retrieved_at": "2026-12-30"
+          }
+        ],
+        "linked_contract": "未确认药耗对应的可交割期货"
+      },
+      "source": "见分项证据",
+      "fallback": false
+    },
+    "20_valuation_models": {
+      "data": {
+        "dcf": {
+          "growth": 0.03,
+          "margin": 0.155,
+          "capex_ratio": 0.09,
+          "wacc": 0.09,
+          "terminal_g": 0.02,
+          "years": [
+            {
+              "year": 2027,
+              "sales": 4099.606,
+              "ebit": 635.4389299999999,
+              "da": 307.47044999999997,
+              "ebitda": 942.9093799999998,
+              "interest": 53.575968,
+              "profit": 453.85311035999996,
+              "eps": 0.7548854071679442,
+              "capex": 368.96453999999994,
+              "dNWC": 7.164359999999997,
+              "fcff": 426.9839154,
+              "net_debt": 1400.6709396400001,
+              "equity": 7180.06611036
+            },
+            {
+              "year": 2028,
+              "sales": 4222.59418,
+              "ebit": 654.5020979,
+              "da": 316.6945635,
+              "ebitda": 971.1966614,
+              "interest": 42.0201281892,
+              "profit": 477.735936374424,
+              "eps": 0.7946092658981819,
+              "capex": 380.0334762,
+              "dNWC": 7.379290800000017,
+              "fcff": 439.7934328619999,
+              "net_debt": 993.6532067655762,
+              "equity": 7657.802046734423
+            },
+            {
+              "year": 2029,
+              "sales": 4349.2720054,
+              "ebit": 674.137160837,
+              "da": 326.195400405,
+              "ebitda": 1000.332561242,
+              "interest": 29.809596202967285,
+              "profit": 502.5755004145455,
+              "eps": 0.8359244491287825,
+              "capex": 391.434480486,
+              "dNWC": 7.600669524000004,
+              "fcff": 452.98723584786006,
+              "net_debt": 563.9174559560306,
+              "equity": 8160.377547148969
+            },
+            {
+              "year": 2030,
+              "sales": 4479.750165562,
+              "ebit": 694.36127566211,
+              "da": 335.98126241715,
+              "ebitda": 1030.34253807926,
+              "interest": 16.91752367868092,
+              "profit": 528.4061265470747,
+              "eps": 0.8788880474392365,
+              "capex": 403.17751490058,
+              "dNWC": 7.828689609719985,
+              "fcff": 466.5768529232958,
+              "net_debt": 110.53627150210593,
+              "equity": 8688.783673696043
+            },
+            {
+              "year": 2031,
+              "sales": 4614.14267052886,
+              "ebit": 715.1921139319734,
+              "da": 346.0607002896645,
+              "ebitda": 1061.252814221638,
+              "interest": 3.316088145063178,
+              "profit": 555.26330011379,
+              "eps": 0.9235590829361807,
+              "capex": 415.2728403475974,
+              "dNWC": 8.063550298011632,
+              "fcff": 480.5741585109947,
+              "net_debt": -367.45133825573953,
+              "equity": 9244.046973809833
+            }
+          ],
+          "pv": 1754.5579911330337,
+          "pv_terminal": 4551.243337734511,
+          "ev": 6305.801328867545,
+          "HKD": 8.76664157969841,
+          "intrinsic_per_share": 8.76664157969841
+        },
+        "comps": {
+          "implied_price": 7.265156917867772,
+          "peer_median": 9.205,
+          "price": 7.265156917867772
+        },
+        "three_statement": [
+          {
+            "year": 2027,
+            "sales": 4099.606,
+            "ebit": 635.4389299999999,
+            "da": 307.47044999999997,
+            "ebitda": 942.9093799999998,
+            "interest": 53.575968,
+            "profit": 453.85311035999996,
+            "eps": 0.7548854071679442,
+            "capex": 368.96453999999994,
+            "dNWC": 7.164359999999997,
+            "fcff": 426.9839154,
+            "net_debt": 1400.6709396400001,
+            "equity": 7180.06611036
+          },
+          {
+            "year": 2028,
+            "sales": 4222.59418,
+            "ebit": 654.5020979,
+            "da": 316.6945635,
+            "ebitda": 971.1966614,
+            "interest": 42.0201281892,
+            "profit": 477.735936374424,
+            "eps": 0.7946092658981819,
+            "capex": 380.0334762,
+            "dNWC": 7.379290800000017,
+            "fcff": 439.7934328619999,
+            "net_debt": 993.6532067655762,
+            "equity": 7657.802046734423
+          },
+          {
+            "year": 2029,
+            "sales": 4349.2720054,
+            "ebit": 674.137160837,
+            "da": 326.195400405,
+            "ebitda": 1000.332561242,
+            "interest": 29.809596202967285,
+            "profit": 502.5755004145455,
+            "eps": 0.8359244491287825,
+            "capex": 391.434480486,
+            "dNWC": 7.600669524000004,
+            "fcff": 452.98723584786006,
+            "net_debt": 563.9174559560306,
+            "equity": 8160.377547148969
+          },
+          {
+            "year": 2030,
+            "sales": 4479.750165562,
+            "ebit": 694.36127566211,
+            "da": 335.98126241715,
+            "ebitda": 1030.34253807926,
+            "interest": 16.91752367868092,
+            "profit": 528.4061265470747,
+            "eps": 0.8788880474392365,
+            "capex": 403.17751490058,
+            "dNWC": 7.828689609719985,
+            "fcff": 466.5768529232958,
+            "net_debt": 110.53627150210593,
+            "equity": 8688.783673696043
+          },
+          {
+            "year": 2031,
+            "sales": 4614.14267052886,
+            "ebit": 715.1921139319734,
+            "da": 346.0607002896645,
+            "ebitda": 1061.252814221638,
+            "interest": 3.316088145063178,
+            "profit": 555.26330011379,
+            "eps": 0.9235590829361807,
+            "capex": 415.2728403475974,
+            "dNWC": 8.063550298011632,
+            "fcff": 480.5741585109947,
+            "net_debt": -367.45133825573953,
+            "equity": 9244.046973809833
+          }
+        ],
+        "lbo": {
+          "entry_ev": 6723.6344925772,
+          "debt": 2828.7281399999993,
+          "rate": 0.055,
+          "exit_debt": 1026.0144661031036,
+          "exit_irr": {
+            "6": 0.06520520979459454,
+            "7": 0.10452099619481525,
+            "8": 0.1389247107996021
+          }
+        },
+        "summary": {
+          "dcf_intrinsic": 8.76664157969841,
+          "dcf_safety_margin_pct": -8.490171401895507,
+          "lbo_irr_pct": 10.452099619481526,
+          "comps_price": 7.265156917867772,
+          "currency": "HKD"
+        }
+      },
+      "source": "分析师修订模型",
+      "fallback": false
+    },
+    "21_research_workflow": {
+      "data": {
+        "summary": {
+          "target_price": 8.76664157969841,
+          "rec_rating": "观望"
+        },
+        "catalyst_calendar": {
+          "events": [
+            {
+              "date": "2027-01-04",
+              "event": "特别息登记"
+            },
+            {
+              "date": "2027-01-25",
+              "event": "特别息派付"
+            }
+          ]
+        },
+        "earnings_analysis": {
+          "FY25": {
+            "sales": 4008.832,
+            "gross": 1023.476,
+            "ebit": 393.425,
+            "parent": 164.526,
+            "cfo": 949.976,
+            "ppe": 472.086,
+            "intang": 11.496,
+            "interest": 87.341,
+            "lease": 4.113,
+            "fair_gain": 75.554,
+            "pre_interest_cash": 466.394,
+            "after_interest_lease": 374.94
+          },
+          "25H1": {
+            "sales": 1989.654,
+            "gross": 528.67,
+            "ebit": 344.477,
+            "parent": 247.066,
+            "cfo": 455.728,
+            "ppe": 237.545,
+            "intang": 4.333,
+            "interest": 45.35,
+            "lease": 1.744,
+            "fair_gain": 38.702,
+            "pre_interest_cash": 213.85,
+            "after_interest_lease": 166.756
+          },
+          "26H1": {
+            "sales": 1961.022,
+            "gross": 537.176,
+            "ebit": 340.34,
+            "parent": 257.414,
+            "cfo": 458.717,
+            "ppe": 158.108,
+            "intang": 4.323,
+            "interest": 39.18,
+            "lease": 1.674,
+            "fair_gain": 30.764,
+            "pre_interest_cash": 296.286,
+            "after_interest_lease": 255.432
+          },
+          "TTM": {
+            "sales": 3980.2,
+            "gross": 1031.982,
+            "ebit": 389.288,
+            "parent": 174.874,
+            "cfo": 952.965,
+            "ppe": 392.649,
+            "intang": 11.486,
+            "interest": 81.171,
+            "lease": 4.043,
+            "fair_gain": 67.616,
+            "pre_interest_cash": 548.83,
+            "after_interest_lease": 463.616
+          }
+        },
+        "thesis_tracker": [
+          "住院收入恢复",
+          "现金覆盖股东回报",
+          "商誉减值"
+        ],
+        "sector_overview": "肿瘤诊疗需求仍在增长，但公立医院主导患者分流。上半年集团收入除以就诊量的混合指标同比约降5.3%，受业务和病例结构影响，不能直接解释为医疗服务降价。"
+      },
+      "source": "港交所披露与分析师复核",
+      "fallback": false
+    },
+    "22_deep_methods": {
+      "data": {
+        "summary": {
+          "ic_recommendation": "观望"
+        },
+        "ic_memo": {
+          "risks_mitigants": [
+            "医保结算",
+            "商誉减值",
+            "资本开支"
+          ]
+        },
+        "unit_economics": "总收入除以就诊量同比约降5.3%，仅作混合指标",
+        "competitive_analysis": {
+          "note": "肿瘤诊疗需求仍在增长，但公立医院主导患者分流。上半年集团收入除以就诊量的混合指标同比约降5.3%，受业务和病例结构影响，不能直接解释为医疗服务降价。"
+        }
+      },
+      "source": "情景判断",
+      "fallback": false
+    }
+  },
+  "fund_managers": [],
+  "similar_stocks": [
+    {
+      "code": "01515.HK",
+      "name": "华润医疗",
+      "price": 2.63,
+      "pe": 7.03,
+      "pb": 0.44,
+      "period": "2026-06-30",
+      "currency": "人民币",
+      "sales": 4478.824,
+      "revenue_growth": -1.0161547365,
+      "gm": 18.3058320666,
+      "profit": 264.902,
+      "profit_yoy": -21.9777274454
+    },
+    {
+      "code": "02120.HK",
+      "name": "康宁医院",
+      "price": 9.61,
+      "pe": 11.38,
+      "pb": 0.49,
+      "period": "2026-06-30",
+      "currency": "人民币",
+      "sales": 829.4814141,
+      "revenue_growth": 12.3103862497,
+      "gm": 24.6427506675,
+      "profit": 33.77313556,
+      "profit_yoy": -7.5477603901
+    },
+    {
+      "code": "03689.HK",
+      "name": "康华医疗",
+      "price": 1.53,
+      "pe": 4.62,
+      "pb": 0.3,
+      "period": "2026-06-30",
+      "currency": "人民币",
+      "sales": 937.633,
+      "revenue_growth": -4.4727900686,
+      "gm": 16.8625677637,
+      "profit": 38.293,
+      "profit_yoy": -8.0423610778
+    },
+    {
+      "code": "03309.HK",
+      "name": "希玛医疗",
+      "price": 0.99,
+      "pe": 11.87,
+      "pb": 0.65,
+      "period": "2026-06-30",
+      "currency": "港元",
+      "sales": 889.7704136,
+      "revenue_growth": 8.4829904959,
+      "gm": 31.5649062114,
+      "profit": 43.44573955,
+      "profit_yoy": 0.1541726734
+    }
+  ],
+  "_integrity": {
+    "ok": true,
+    "critical_missing": false,
+    "missing_critical": [],
+    "missing_optional": [],
+    "missing_enrichment": [],
+    "fallback_dims": [
+      {
+        "dim": "6_research",
+        "reason": "unknown"
+      },
+      {
+        "dim": "19_contests",
+        "reason": "unknown"
+      },
+      {
+        "dim": "18_trap",
+        "reason": "unknown"
+      }
+    ],
+    "coverage_pct": 100.0,
+    "passed_checks": 18,
+    "total_checks": 18
+  }
+}

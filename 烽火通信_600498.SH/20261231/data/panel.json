@@ -1,0 +1,2208 @@
+{
+  "ticker": "600498.SH",
+  "panel_consensus": 13.9,
+  "consensus_valid": true,
+  "hollow_verdicts": 0,
+  "hollow_pct": 0.0,
+  "hollow_ids": [],
+  "consensus_warning": null,
+  "vote_distribution": {
+    "strongly_buy": 0,
+    "buy": 2,
+    "watch": 3,
+    "wait": 39,
+    "avoid": 11,
+    "n_a": 0,
+    "skip": 9
+  },
+  "signal_distribution": {
+    "bullish": 2,
+    "neutral": 6,
+    "bearish": 47,
+    "skip": 9
+  },
+  "abstention_distribution": {
+    "missing_model": 4,
+    "strategy_out_of_scope": 4,
+    "market_not_applicable": 1
+  },
+  "investors": [
+    {
+      "investor_id": "buffett",
+      "name": "巴菲特",
+      "group": "A",
+      "mandate": "long",
+      "avatar": "avatars/buffett.svg",
+      "signal": "bearish",
+      "score": 14,
+      "verdict": "回避",
+      "reasoning": "Mr. Market 给出的报价，要求这家企业多年持续赚到高回报。2021至2025年最高ROE仅5.52%，前三季51.54亿元经营现金流还要扣除再投入，不能直接当作所有者盈余。",
+      "comment": "Mr. Market 给出的报价，要求这家企业多年持续赚到高回报。2021至2025年最高ROE仅5.52%，前三季51.54亿元经营现金流还要扣除再投入，不能直接当作所有者盈余。",
+      "headline": "滚动市盈率155.87倍，远超25倍门槛",
+      "pass": [
+        {
+          "name": "连续 5 年分红",
+          "weight": 2
+        }
+      ],
+      "fail": [
+        {
+          "name": "ROE 连续 5 年 > 15%",
+          "weight": 5
+        },
+        {
+          "name": "护城河清晰 (总分 ≥ 24/40)",
+          "weight": 4
+        },
+        {
+          "name": "净利率 > 15%",
+          "weight": 3
+        },
+        {
+          "name": "资产负债率 < 50%",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 2,
+      "weight_total": 20,
+      "period": "中长线",
+      "time_horizon": "10 年以上 / 永远；如果你不愿意持有十年，就不要持有十分钟",
+      "rule_score": 10
+    },
+    {
+      "investor_id": "graham",
+      "name": "格雷厄姆",
+      "group": "A",
+      "mandate": "long",
+      "avatar": "avatars/graham.svg",
+      "signal": "bearish",
+      "score": 23,
+      "verdict": "观望",
+      "reasoning": "按防守型投资者的 margin of safety 标准，流动比率1.28也低于2。即使过去六个年度均盈利，155.87倍市盈率仍让回报过分依赖未来。",
+      "comment": "按防守型投资者的 margin of safety 标准，流动比率1.28也低于2。即使过去六个年度均盈利，155.87倍市盈率仍让回报过分依赖未来。",
+      "headline": "市净率2.08倍，超过防守上限1.5倍",
+      "pass": [
+        {
+          "name": "连续 10 年盈利",
+          "weight": 3
+        },
+        {
+          "name": "连续分红",
+          "weight": 2
+        }
+      ],
+      "fail": [
+        {
+          "name": "PE < 15",
+          "weight": 3
+        },
+        {
+          "name": "PB < 1.5",
+          "weight": 3
+        },
+        {
+          "name": "PE × PB < 22.5 (格雷厄姆 22.5 定律)",
+          "weight": 3
+        },
+        {
+          "name": "流动比率 > 2",
+          "weight": 2
+        }
+      ],
+      "weight_pass": 5,
+      "weight_total": 16,
+      "period": "中长线",
+      "time_horizon": "2-3 年；达到内在价值或持有 2 年仍跑输市场则卖出",
+      "rule_score": 31
+    },
+    {
+      "investor_id": "fisher",
+      "name": "费雪",
+      "group": "A",
+      "mandate": "long",
+      "avatar": "avatars/fisher.svg",
+      "signal": "neutral",
+      "score": 47,
+      "verdict": "观望",
+      "reasoning": "按 scuttlebutt 方法，先向客户核实空芯光缆项目的验收和复购。公司半年报显示线缆毛利率42.26%，但462芯公里的项目报道没有金额，尚不能证明新工艺可规模盈利。",
+      "comment": "按 scuttlebutt 方法，先向客户核实空芯光缆项目的验收和复购。公司半年报显示线缆毛利率42.26%，但462芯公里的项目报道没有金额，尚不能证明新工艺可规模盈利。",
+      "headline": "研发费用18.62亿元，第3问看研发效率",
+      "pass": [],
+      "fail": [
+        {
+          "name": "盈利能力优秀",
+          "weight": 3
+        },
+        {
+          "name": "质量壁垒 (护城河 ≥ 6 avg)",
+          "weight": 3
+        },
+        {
+          "name": "营收 3 年 CAGR > 15%",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 9,
+      "period": "中长线",
+      "time_horizon": "长期持有 5-15 年，让伟大的公司给你长期复利",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "munger",
+      "name": "芒格",
+      "group": "A",
+      "mandate": "long",
+      "avatar": "avatars/munger.svg",
+      "signal": "bearish",
+      "score": 19,
+      "verdict": "回避",
+      "reasoning": "先反过来想，invert，扩产会怎样损害每股回报。若定增按27.30元募足29.13亿元且净利不变，每股收益会摊薄约7.28%，新增资本的回报还得靠订单验证。",
+      "comment": "先反过来想，invert，扩产会怎样损害每股回报。若定增按27.30元募足29.13亿元且净利不变，每股收益会摊薄约7.28%，新增资本的回报还得靠订单验证。",
+      "headline": "长期ROE门槛20%，近五年最高5.52%",
+      "pass": [],
+      "fail": [
+        {
+          "name": "护城河强 (总分 ≥ 28)",
+          "weight": 5
+        },
+        {
+          "name": "财务稳健 (低负债+正现金流)",
+          "weight": 4
+        },
+        {
+          "name": "估值有安全边际 (PE 分位 < 40)",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 13,
+      "period": "中长线",
+      "time_horizon": "终身持有好生意，除非基本面永久性恶化",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "templeton",
+      "name": "邓普顿",
+      "group": "A",
+      "mandate": "long",
+      "avatar": "avatars/templeton.svg",
+      "signal": "bearish",
+      "score": 16,
+      "verdict": "回避",
+      "reasoning": "逆向买入先要求价格反映悲观预期。滚动市盈率155.87倍，同业样本中位21.74倍，即使盈利暂时受压也难确认折价。",
+      "comment": "逆向买入先要求价格反映悲观预期。滚动市盈率155.87倍，同业样本中位21.74倍，即使盈利暂时受压也难确认折价。",
+      "headline": "市盈率在近五年约87分位，远离低位",
+      "pass": [],
+      "fail": [
+        {
+          "name": "PE 在 5 年低位 (分位 < 25)",
+          "weight": 5
+        },
+        {
+          "name": "相对同行便宜",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 8,
+      "period": "中长线",
+      "time_horizon": "3-10 年，等公司兑现内在价值",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "klarman",
+      "name": "卡拉曼",
+      "group": "A",
+      "mandate": "long",
+      "avatar": "avatars/klarman.svg",
+      "signal": "bearish",
+      "score": 25,
+      "verdict": "观望",
+      "reasoning": "按基准情景再打七折，估值仅约8.07元。移动中标可推动交付，但乐观情景27.84元也只略高于27.30元，缺少抵御执行偏差的余地。",
+      "comment": "按基准情景再打七折，估值仅约8.07元。移动中标可推动交付，但乐观情景27.84元也只略高于27.30元，缺少抵御执行偏差的余地。",
+      "headline": "基准估值11.54元，缺少30%安全边际",
+      "pass": [
+        {
+          "name": "有明确催化剂",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "内在价值折扣 > 30%",
+          "weight": 5
+        },
+        {
+          "name": "负债率低 + 现金流正",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 12,
+      "period": "中长线",
+      "time_horizon": "灵活，有机会就出手，没机会就拿现金；特殊事件驱动为主",
+      "rule_score": 25
+    },
+    {
+      "investor_id": "lynch",
+      "name": "彼得·林奇",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/lynch.svg",
+      "signal": "bearish",
+      "score": 18,
+      "verdict": "回避",
+      "reasoning": "找 tenbagger 要先讲明白每多卖一件货能多赚多少。前三季收入增长19.75%，归母却倒退，按这段负增长算出的PEG无法说明便宜。",
+      "comment": "找 tenbagger 要先讲明白每多卖一件货能多赚多少。前三季收入增长19.75%，归母却倒退，按这段负增长算出的PEG无法说明便宜。",
+      "headline": "归母下降38.61%，PEG低于1的检验失效",
+      "pass": [],
+      "fail": [
+        {
+          "name": "PEG < 1 (林奇理想值)",
+          "weight": 5
+        },
+        {
+          "name": "PEG 1-1.5 (临界接受)",
+          "weight": 3
+        },
+        {
+          "name": "PE < 40 (林奇警戒线)",
+          "weight": 3
+        },
+        {
+          "name": "营收增速 20-50% (林奇 fast grower sweet spot)",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 16,
+      "period": "中长线",
+      "time_horizon": "公司故事讲完为止，典型 3-5 年；小盘 fast-grower 可以短些",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "oneill",
+      "name": "欧奈尔",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/oneill.svg",
+      "signal": "bearish",
+      "score": 13,
+      "verdict": "回避",
+      "reasoning": "CAN SLIM先查最近一季，收入增长35.48%时归母仍然下滑。价格也未进入第二阶段，缺少业绩和突破同步的证据。",
+      "comment": "CAN SLIM先查最近一季，收入增长35.48%时归母仍然下滑。价格也未进入第二阶段，缺少业绩和突破同步的证据。",
+      "headline": "盈利未过25%增长线，走势仍在第4阶段",
+      "pass": [],
+      "fail": [
+        {
+          "name": "C: 季度 EPS 同比 > 25%",
+          "weight": 3
+        },
+        {
+          "name": "A: 年度 EPS 增长 > 20%",
+          "weight": 3
+        },
+        {
+          "name": "M: 个股趋势向上 (Stage 2)",
+          "weight": 3
+        },
+        {
+          "name": "N: 接近 52 周新高",
+          "weight": 2
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 13,
+      "period": "中长线",
+      "time_horizon": "握到 cup-and-handle 失败或 50 日均线破位；典型 3-12 个月",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "thiel",
+      "name": "彼得·蒂尔",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/thiel.svg",
+      "signal": "bearish",
+      "score": 22,
+      "verdict": "观望",
+      "reasoning": "移动本轮普通缆候选份额约9.42%，上一轮为11.61%，规模尚未排除竞争。广东空芯缆独家中标展现差异化，仍需跨客户复购来证明持久优势。",
+      "comment": "移动本轮普通缆候选份额约9.42%，上一轮为11.61%，规模尚未排除竞争。广东空芯缆独家中标展现差异化，仍需跨客户复购来证明持久优势。",
+      "headline": "普通缆候选份额9.42%，定价权有限",
+      "pass": [],
+      "fail": [
+        {
+          "name": "行业垄断地位 (护城河 ≥ 28)",
+          "weight": 5
+        },
+        {
+          "name": "网络效应 ≥ 7",
+          "weight": 3
+        },
+        {
+          "name": "规模优势 ≥ 7",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 11,
+      "period": "中长线",
+      "time_horizon": "Power law 回报，一笔对的能 cover 所有错的；持有至 IPO/被收购",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "wood",
+      "name": "木头姐",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/wood.svg",
+      "signal": "neutral",
+      "score": 55,
+      "verdict": "关注",
+      "reasoning": "用 Wright’s Law 检验创新，要把累计交付量翻倍与单位成本下降联系起来。液冷超节点拿到31.78亿元含税项目，仍缺连续单位成本数据，全球光传输单季增长24%也不能替代公司五年增长率。",
+      "comment": "用 Wright’s Law 检验创新，要把累计交付量翻倍与单位成本下降联系起来。液冷超节点拿到31.78亿元含税项目，仍缺连续单位成本数据，全球光传输单季增长24%也不能替代公司五年增长率。",
+      "headline": "前三季研发费用率9.11%，低于15%参照",
+      "pass": [
+        {
+          "name": "行业处于 S 曲线拐点 (TAM > 20%/年)",
+          "weight": 5
+        },
+        {
+          "name": "属于 ARK 颠覆式创新平台",
+          "weight": 5
+        }
+      ],
+      "fail": [
+        {
+          "name": "营收加速或高增长",
+          "weight": 3
+        },
+        {
+          "name": "长期视角 (5 年改变游戏规则)",
+          "weight": 2
+        }
+      ],
+      "weight_pass": 10,
+      "weight_total": 15,
+      "period": "中长线",
+      "time_horizon": "5 年视角看颠覆性技术拐点；短期波动不是卖出理由",
+      "rule_score": 66
+    },
+    {
+      "investor_id": "andreessen",
+      "name": "马克·安德森",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/andreessen.svg",
+      "signal": "bearish",
+      "score": 23,
+      "verdict": "观望",
+      "reasoning": "算力建设扩大了硬件需求，但采购的是超节点设备。未见按使用量持续收费或开发者网络扩大的数据，平台估值缺少支撑。",
+      "comment": "算力建设扩大了硬件需求，但采购的是超节点设备。未见按使用量持续收费或开发者网络扩大的数据，平台估值缺少支撑。",
+      "headline": "31.78亿元液冷硬件订单，软件收入待证",
+      "pass": [],
+      "fail": [
+        {
+          "name": "软件 / AI 原生公司",
+          "weight": 5
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 5,
+      "period": "中长线",
+      "time_horizon": "2-5 年，跟随公司成长曲线",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "gurley",
+      "name": "比尔·格利",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/gurley.svg",
+      "signal": "bearish",
+      "score": 18,
+      "verdict": "回避",
+      "reasoning": "评估单笔订单要扣除集成与性能验证成本。电信超25亿元项目包含这些服务，缺少单机贡献和续约数据，不能按软件订阅收入估值。",
+      "comment": "评估单笔订单要扣除集成与性能验证成本。电信超25亿元项目包含这些服务，缺少单机贡献和续约数据，不能按软件订阅收入估值。",
+      "headline": "前九月归母净利率1.54%，先拆交付成本",
+      "pass": [],
+      "fail": [
+        {
+          "name": "marketplace / SaaS / B2B 平台",
+          "weight": 5
+        },
+        {
+          "name": "需求强度足",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 9,
+      "period": "中长线",
+      "time_horizon": "2-5 年，跟随公司成长曲线",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "naval",
+      "name": "纳瓦尔",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/naval.svg",
+      "signal": "bearish",
+      "score": 21,
+      "verdict": "观望",
+      "reasoning": "知识产权可以重复使用，设备交付仍要逐笔备货。存货较年初增加约34.66亿元，能否靠同一套技术以更少的资本服务更多客户，仍要看周转。",
+      "comment": "知识产权可以重复使用，设备交付仍要逐笔备货。存货较年初增加约34.66亿元，能否靠同一套技术以更少的资本服务更多客户，仍要看周转。",
+      "headline": "存货140.41亿元，增长占用资本",
+      "pass": [
+        {
+          "name": "正和游戏",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "可复制的杠杆 (代码/媒体/资本)",
+          "weight": 5
+        },
+        {
+          "name": "独特知识 / 不可教授",
+          "weight": 4
+        },
+        {
+          "name": "适合 10 年+ 持有",
+          "weight": 4
+        },
+        {
+          "name": "复利曲线清晰",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 19,
+      "period": "中长线",
+      "time_horizon": "2-5 年，跟随公司成长曲线",
+      "rule_score": 15
+    },
+    {
+      "investor_id": "gerstner",
+      "name": "布拉德·格斯特纳",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/gerstner.svg",
+      "signal": "neutral",
+      "score": 43,
+      "verdict": "观望",
+      "reasoning": "AI基础设施需求已有真实订单，最近一季收入增速也超过前三季的19.75%。归母利润仍下滑，先验证批量交付能否扩大净利率再上调估值。",
+      "comment": "AI基础设施需求已有真实订单，最近一季收入增速也超过前三季的19.75%。归母利润仍下滑，先验证批量交付能否扩大净利率再上调估值。",
+      "headline": "三季度收入增长35.48%，盈利尚未跟上",
+      "pass": [
+        {
+          "name": "营收加速 (非匀速)",
+          "weight": 4
+        }
+      ],
+      "fail": [
+        {
+          "name": "AI / 云原生 / 算力链",
+          "weight": 5
+        },
+        {
+          "name": "Rule of 40",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 4,
+      "weight_total": 13,
+      "period": "中长线",
+      "time_horizon": "2-5 年，跟随公司成长曲线",
+      "rule_score": 30
+    },
+    {
+      "investor_id": "chamath",
+      "name": "查马斯",
+      "group": "B",
+      "mandate": "long",
+      "avatar": "avatars/chamath.svg",
+      "signal": "bearish",
+      "score": 26,
+      "verdict": "观望",
+      "reasoning": "从样品走到运营商采购是产品验证的一步。单价和量产成本尚未披露，无法用这单推算大规模部署后的利润。",
+      "comment": "从样品走到运营商采购是产品验证的一步。单价和量产成本尚未披露，无法用这单推算大规模部署后的利润。",
+      "headline": "空芯光缆462芯公里，商业规模尚待验证",
+      "pass": [],
+      "fail": [
+        {
+          "name": "颠覆性公司 thesis 明确",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 4,
+      "period": "中长线",
+      "time_horizon": "2-5 年，跟随公司成长曲线",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "soros",
+      "name": "索罗斯",
+      "group": "C",
+      "mandate": "long",
+      "avatar": "avatars/soros.svg",
+      "signal": "bearish",
+      "score": 29,
+      "verdict": "观望",
+      "reasoning": "反身性（reflexivity）要看融资、交付和盈利能否彼此强化，前三季汇率压力却在侵蚀利润。若后续外币回款加快且股价站稳60日线，再修正偏空判断。",
+      "comment": "反身性（reflexivity）要看融资、交付和盈利能否彼此强化，前三季汇率压力却在侵蚀利润。若后续外币回款加快且股价站稳60日线，再修正偏空判断。",
+      "headline": "400G扩容预期与财务费用增加2.76亿相撞",
+      "pass": [],
+      "fail": [
+        {
+          "name": "宏观环境配合",
+          "weight": 3
+        },
+        {
+          "name": "Stage 2 有趋势",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "反身性循环一轮，通常数周到数月，随时可翻转",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "dalio",
+      "name": "达里奥",
+      "group": "C",
+      "mandate": "long",
+      "avatar": "avatars/dalio.svg",
+      "signal": "bearish",
+      "score": 24,
+      "verdict": "观望",
+      "reasoning": "按全天候（all weather）思路，先看信用周期变化时的损失承受力。12月制造业新订单指数49.3%，融资成本也未见大幅下降，约0.36%的股息率缓冲有限。",
+      "comment": "按全天候（all weather）思路，先看信用周期变化时的损失承受力。12月制造业新订单指数49.3%，融资成本也未见大幅下降，约0.36%的股息率缓冲有限。",
+      "headline": "1年期LPR为3%，负债率63.45%",
+      "pass": [],
+      "fail": [
+        {
+          "name": "利率周期友好 (降息期)",
+          "weight": 4
+        },
+        {
+          "name": "公司负债率低",
+          "weight": 3
+        },
+        {
+          "name": "有股息 (全天候配置)",
+          "weight": 2
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 9,
+      "period": "短线",
+      "time_horizon": "All Weather 全天候配置，再平衡周期约 1 年；单次押注几天到几月",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "marks",
+      "name": "霍华德·马克斯",
+      "group": "C",
+      "mandate": "long",
+      "avatar": "avatars/marks.svg",
+      "signal": "bearish",
+      "score": 34,
+      "verdict": "观望",
+      "reasoning": "股价从高点跌了多少，只能说明过去的买家损失多大。用当前盈利衡量，新买家还需承担利润恢复不及预期的风险。",
+      "comment": "股价从高点跌了多少，只能说明过去的买家损失多大。用当前盈利衡量，新买家还需承担利润恢复不及预期的风险。",
+      "headline": "回撤超70%，PE仍在样本第87百分位",
+      "pass": [
+        {
+          "name": "风险已定价 (回撤过)",
+          "weight": 2
+        }
+      ],
+      "fail": [
+        {
+          "name": "历史估值便宜",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 2,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "完整的市场周期（通常 5-7 年），周期位置决定进出",
+      "rule_score": 33
+    },
+    {
+      "investor_id": "druck",
+      "name": "德鲁肯米勒",
+      "group": "C",
+      "mandate": "long",
+      "avatar": "avatars/druck.svg",
+      "signal": "bearish",
+      "score": 28,
+      "verdict": "观望",
+      "reasoning": "超节点采购给算力投资提供了具体例证，利率却未形成额外助力。按八成执行、扣除假设13%的增值税和2%归母利润率试算，整个项目贡献约0.45亿元，无法据此确认未来一年业绩拐点。",
+      "comment": "超节点采购给算力投资提供了具体例证，利率却未形成额外助力。按八成执行、扣除假设13%的增值税和2%归母利润率试算，整个项目贡献约0.45亿元，无法据此确认未来一年业绩拐点。",
+      "headline": "31.78亿元中标，盈利可见度仍低",
+      "pass": [],
+      "fail": [
+        {
+          "name": "流动性拐点",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "灵活，从几周到 2 年；对错都要快速反应",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "robertson",
+      "name": "罗伯逊",
+      "group": "C",
+      "mandate": "long",
+      "avatar": "avatars/robertson.svg",
+      "signal": "bearish",
+      "score": 26,
+      "verdict": "观望",
+      "reasoning": "每元净资产的定价贴近四家样本中位，但烽火上年ROE只有3.14%。在归母净利率和资本回报改善前，很难把它列为行业优先配置对象。",
+      "comment": "每元净资产的定价贴近四家样本中位，但烽火上年ROE只有3.14%。在归母净利率和资本回报改善前，很难把它列为行业优先配置对象。",
+      "headline": "同业PB中位2.06倍，烽火2.08倍",
+      "pass": [],
+      "fail": [
+        {
+          "name": "基本面强",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "数周到数月，跟随宏观节奏与流动性窗口",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "burry",
+      "name": "迈克尔·伯利",
+      "group": "C",
+      "mandate": "short",
+      "avatar": "avatars/burry.svg",
+      "signal": "bearish",
+      "score": 33,
+      "verdict": "做空候选",
+      "reasoning": "滚动归母净利率仅0.84%，按收入看便宜可能掩盖利润不足。列为估值压力候选，但前三季经营净流入51.54亿元，做空仍缺明确触发点。",
+      "comment": "滚动归母净利率仅0.84%，按收入看便宜可能掩盖利润不足。列为估值压力候选，但前三季经营净流入51.54亿元，做空仍缺明确触发点。",
+      "headline": "1.31倍市销率背后是156倍滚动PE",
+      "pass": [
+        {
+          "name": "债务可控",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "非估值泡沫篮子",
+          "weight": 5
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 8,
+      "period": "短线",
+      "time_horizon": "数周到数月，跟随宏观节奏与流动性窗口",
+      "rule_score": 37
+    },
+    {
+      "investor_id": "chanos",
+      "name": "吉姆·查诺斯",
+      "group": "C",
+      "mandate": "short",
+      "avatar": "avatars/chanos.svg",
+      "signal": "neutral",
+      "score": 51,
+      "verdict": "无明确做空逻辑",
+      "reasoning": "应付票据及账款较年初增加22.96亿元，合同负债增加9.24亿元，资金占用结构有利于当期现金流。要等结算后复查现金转化，目前没有据此做空的充分证据。",
+      "comment": "应付票据及账款较年初增加22.96亿元，合同负债增加9.24亿元，资金占用结构有利于当期现金流。要等结算后复查现金转化，目前没有据此做空的充分证据。",
+      "headline": "51.54亿净流入，拆开看付款周期",
+      "pass": [
+        {
+          "name": "非中概雷区",
+          "weight": 3
+        }
+      ],
+      "fail": [],
+      "weight_pass": 3,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "数周到数月，跟随宏观节奏与流动性窗口",
+      "rule_score": 100
+    },
+    {
+      "investor_id": "livermore",
+      "name": "利弗莫尔",
+      "group": "D",
+      "mandate": "long",
+      "avatar": "avatars/livermore.svg",
+      "signal": "bearish",
+      "score": 22,
+      "verdict": "观望",
+      "reasoning": "截至12月30日，5日、10日、20日均线依次为25.97、26.99、28.41元，短均线在下。盘中反弹尚未扭转下行趋势，需看到放量收复关键位置。",
+      "comment": "截至12月30日，5日、10日、20日均线依次为25.97、26.99、28.41元，短均线在下。盘中反弹尚未扭转下行趋势，需看到放量收复关键位置。",
+      "headline": "28.50元的60日线仍未收复",
+      "pass": [
+        {
+          "name": "均线多头排列",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "处于 Stage 2 上升期",
+          "weight": 5
+        },
+        {
+          "name": "接近高点但未超买",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 11,
+      "period": "短线",
+      "time_horizon": "吃完主升浪，通常数周到数月，坐住比交易难",
+      "rule_score": 27
+    },
+    {
+      "investor_id": "minervini",
+      "name": "米内尔维尼",
+      "group": "D",
+      "mandate": "long",
+      "avatar": "avatars/minervini.svg",
+      "signal": "bearish",
+      "score": 27,
+      "verdict": "观望",
+      "reasoning": "前收盘距年内高点约69%，也低于200日线43.16元。超卖后可能反弹，但趋势和波动收缩形态都不满足筛选条件。",
+      "comment": "前收盘距年内高点约69%，也低于200日线43.16元。超卖后可能反弹，但趋势和波动收缩形态都不满足筛选条件。",
+      "headline": "RSI仅29.5，尚未进入第2阶段",
+      "pass": [
+        {
+          "name": "MA 多头堆叠",
+          "weight": 4
+        },
+        {
+          "name": "RSI 未严重超买 (< 80)",
+          "weight": 2
+        }
+      ],
+      "fail": [
+        {
+          "name": "严格 Stage 2 (SEPA 核心)",
+          "weight": 5
+        },
+        {
+          "name": "距 52 周高点 < 25%",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 6,
+      "weight_total": 14,
+      "period": "短线",
+      "time_horizon": "VCP 突破后 3-6 个月吃主升浪；跌破 20 日立即减仓",
+      "rule_score": 42
+    },
+    {
+      "investor_id": "darvas",
+      "name": "达瓦斯",
+      "group": "D",
+      "mandate": "long",
+      "avatar": "avatars/darvas.svg",
+      "signal": "bearish",
+      "score": 31,
+      "verdict": "观望",
+      "reasoning": "12月30日收盘26.40元，低于前一日高点27.55元。即使盘中短暂穿越，仍要确认箱顶上移和回踩支撑。",
+      "comment": "12月30日收盘26.40元，低于前一日高点27.55元。即使盘中短暂穿越，仍要确认箱顶上移和回踩支撑。",
+      "headline": "27.55元短线高点仍待收盘确认",
+      "pass": [
+        {
+          "name": "均线支撑",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "处于趋势向上 (Stage 2)",
+          "weight": 5
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 8,
+      "period": "短线",
+      "time_horizon": "数周到 3 个月，跟趋势做，破位就走",
+      "rule_score": 37
+    },
+    {
+      "investor_id": "gann",
+      "name": "江恩",
+      "group": "D",
+      "mandate": "long",
+      "avatar": "avatars/gann.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "模型未验证",
+      "reasoning": "对应模型与验证流程尚未实现：预定义高低点锚点、角度尺度与周期模型、样本外验证、交易成本与稳定性检验",
+      "comment": "对应模型与验证流程尚未实现：预定义高低点锚点、角度尺度与周期模型、样本外验证、交易成本与稳定性检验",
+      "headline": "对应模型与验证流程尚未实现：预定义高低点锚点、角度尺度与周期模型、样本外验证、交易成本与稳定性检验",
+      "abstention_category": "missing_model",
+      "skip_reason": "对应模型与验证流程尚未实现：预定义高低点锚点、角度尺度与周期模型、样本外验证、交易成本与稳定性检验",
+      "required_evidence": [
+        "预定义高低点锚点、角度尺度与周期模型",
+        "样本外验证",
+        "交易成本与稳定性检验"
+      ],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "数周到 3 个月，跟趋势做，破位就走",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "duan",
+      "name": "段永平",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/duan.svg",
+      "signal": "bearish",
+      "score": 21,
+      "verdict": "观望",
+      "reasoning": "买下这门生意，十年后能稳定留下多少钱？过去一年每百元收入只留下约0.84元归母利润，先放进不为清单。",
+      "comment": "买下这门生意，十年后能稳定留下多少钱？过去一年每百元收入只留下约0.84元归母利润，先放进不为清单。",
+      "headline": "滚动PE约156倍，远超40倍门槛",
+      "pass": [
+        {
+          "name": "10 年看得懂 (护城河 + 成熟业务)",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "生意对 (净利率 > 15% + ROE > 10%)",
+          "weight": 5
+        },
+        {
+          "name": "价格对 (PE 分位 < 50)",
+          "weight": 4
+        },
+        {
+          "name": "PE 不超过 40 (段永平价格红线)",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 15,
+      "period": "中长线",
+      "time_horizon": "10-20 年，好的公司尽可能长；搞懂了就敢重仓",
+      "rule_score": 20
+    },
+    {
+      "investor_id": "zhangkun",
+      "name": "张坤",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/zhangkun.svg",
+      "signal": "bearish",
+      "score": 22,
+      "verdict": "观望",
+      "reasoning": "长期复利取决于新增资本能持续赚取的回报。2021至2025年ROE最高仅5.52%，光通信技术积累还需要更高的盈利能力来验证。",
+      "comment": "长期复利取决于新增资本能持续赚取的回报。2021至2025年ROE最高仅5.52%，光通信技术积累还需要更高的盈利能力来验证。",
+      "headline": "近5个完整年度ROE均低于15%",
+      "pass": [
+        {
+          "name": "品牌/无形资产壁垒",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "ROE 持续 > 15% (5 年 ≥ 3 次)",
+          "weight": 5
+        },
+        {
+          "name": "定价权 (净利率 > 18%)",
+          "weight": 3
+        },
+        {
+          "name": "PE 不超过 40 (张坤估值纪律)",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 14,
+      "period": "中长线",
+      "time_horizon": "3-5 年中期；白酒、医药、大消费要看够一个周期",
+      "rule_score": 21
+    },
+    {
+      "investor_id": "zhushaoxing",
+      "name": "朱少醒",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/zhushaoxing.svg",
+      "signal": "bearish",
+      "score": 26,
+      "verdict": "观望",
+      "reasoning": "前三季营收同比恢复19.75%，有望改善连续两年收缩的局面。低换手持有需要订单能穿越多个预算周期，单年反弹仍不足以证明。",
+      "comment": "前三季营收同比恢复19.75%，有望改善连续两年收缩的局面。低换手持有需要订单能穿越多个预算周期，单年反弹仍不足以证明。",
+      "headline": "2022至2025年收入年化下降约6.9%",
+      "pass": [],
+      "fail": [
+        {
+          "name": "长期成长 (3Y CAGR > 15%)",
+          "weight": 4
+        },
+        {
+          "name": "低换手适配 (波动 < 50%)",
+          "weight": 2
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "中长线",
+      "time_horizon": "3-5 年，等好公司给好价格",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "xiezhiyu",
+      "name": "谢治宇",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/xiezhiyu.svg",
+      "signal": "bearish",
+      "score": 35,
+      "verdict": "观望",
+      "reasoning": "前三季规模扩张并未带来同步的每股盈利增长。拿收入增速替代盈利增速计算PEG会误读增长成本，应等利润率回升后再估。",
+      "comment": "前三季规模扩张并未带来同步的每股盈利增长。拿收入增速替代盈利增速计算PEG会误读增长成本，应等利润率回升后再估。",
+      "headline": "营收增长19.75%，归母却降38.61%",
+      "pass": [
+        {
+          "name": "增速 > 10%",
+          "weight": 2
+        }
+      ],
+      "fail": [
+        {
+          "name": "PEG 在 1-2 之间 (成长和估值平衡)",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 2,
+      "weight_total": 6,
+      "period": "中长线",
+      "time_horizon": "3-5 年，等好公司给好价格",
+      "rule_score": 33
+    },
+    {
+      "investor_id": "fengliu",
+      "name": "冯柳",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/fengliu.svg",
+      "signal": "neutral",
+      "score": 49,
+      "verdict": "观望",
+      "reasoning": "存量预期可能已经降温，下一步要找市场低估的盈利来源。即便乐观情景假设2031年企业自由现金流率升至6.5%，估值也只略高于盘中27.30元，赔率尚不突出。",
+      "comment": "存量预期可能已经降温，下一步要找市场低估的盈利来源。即便乐观情景假设2031年企业自由现金流率升至6.5%，估值也只略高于盘中27.30元，赔率尚不突出。",
+      "headline": "深跌之后，乐观现金流估值仅27.84元",
+      "pass": [
+        {
+          "name": "赔率好 (PE 分位 < 40 或大回撤过)",
+          "weight": 4
+        }
+      ],
+      "fail": [],
+      "weight_pass": 4,
+      "weight_total": 4,
+      "period": "中长线",
+      "time_horizon": "3-6 个月等错杀修复，弱者体系不预测只应对",
+      "rule_score": 100
+    },
+    {
+      "investor_id": "dengxiaofeng",
+      "name": "邓晓峰",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/dengxiaofeng.svg",
+      "signal": "bearish",
+      "score": 27,
+      "verdict": "观望",
+      "reasoning": "按盘中市值倒算，利润门槛明显超过2024年的7.03亿元。新增光棒与光纤产能能否赚回投入，还要看利用率和单位毛利。",
+      "comment": "按盘中市值倒算，利润门槛明显超过2024年的7.03亿元。新增光棒与光纤产能能否赚回投入，还要看利用率和单位毛利。",
+      "headline": "降至35倍PE需年赚约10.59亿元",
+      "pass": [],
+      "fail": [
+        {
+          "name": "PE 不超过 35 (邓晓峰偏左侧)",
+          "weight": 3
+        },
+        {
+          "name": "恰当价格 (PE 分位 < 60)",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "中长线",
+      "time_horizon": "2-4 年跨周期，深度研究周期行业与产业链",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "zhang_lei",
+      "name": "张磊",
+      "group": "E",
+      "mandate": "long",
+      "avatar": "avatars/zhang_lei.svg",
+      "signal": "bearish",
+      "score": 32,
+      "verdict": "观望",
+      "reasoning": "一项技术优势只有经过持续交付并转为全集团现金回报，长周期才有意义。其他子公司亏损拖累整体表现，不能把单家利润直接当作上市公司所得。",
+      "comment": "一项技术优势只有经过持续交付并转为全集团现金回报，长周期才有意义。其他子公司亏损拖累整体表现，不能把单家利润直接当作上市公司所得。",
+      "headline": "上半年光纤子公司赚4.88亿，集团归母1.93亿",
+      "pass": [
+        {
+          "name": "非纯周期",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "赛道 10 年+ 跑道",
+          "weight": 5
+        },
+        {
+          "name": "复利 track record",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 12,
+      "period": "中长线",
+      "time_horizon": "3-5 年，等好公司给好价格",
+      "rule_score": 25
+    },
+    {
+      "investor_id": "zhang_mz",
+      "name": "章盟主",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/zhang_mz.svg",
+      "signal": "bearish",
+      "score": 29,
+      "verdict": "观望",
+      "reasoning": "顺势先看成交承载力，近5日均量只有20日均量的72%。早盘反弹尚在28.50元的60日线下，止损第一，不急着做波段。",
+      "comment": "顺势先看成交承载力，近5日均量只有20日均量的72%。早盘反弹尚在28.50元的60日线下，止损第一，不急着做波段。",
+      "headline": "371亿在300至1500亿偏好内，趋势仍弱",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "核心大龙 7-15 天，吃到主升末期",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "sun_ge",
+      "name": "孙哥",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/sun_ge.svg",
+      "signal": "bearish",
+      "score": 24,
+      "verdict": "观望",
+      "reasoning": "早盘27.30元仍低于上个交易日的20日均线。个股先走出下跌趋势，再比较同板块强弱，当前缺乏领涨证据。",
+      "comment": "早盘27.30元仍低于上个交易日的20日均线。个股先走出下跌趋势，再比较同板块强弱，当前缺乏领涨证据。",
+      "headline": "站稳28.41元才谈板块领涨",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "zhao_lg",
+      "name": "赵老哥",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/zhao_lg.svg",
+      "signal": "bearish",
+      "score": 18,
+      "verdict": "回避",
+      "reasoning": "龙头战法看早封，最高27.58元离29.04元涨停价还有距离。没有封单强度和二板确认，不碰。",
+      "comment": "龙头战法看早封，最高27.58元离29.04元涨停价还有距离。没有封单强度和二板确认，不碰。",
+      "headline": "市值低于500亿，09时55分还没封板",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "T+2 到 T+5，吃打板主升；强度退化立即走",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "fs_wyj",
+      "name": "佛山无影脚",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/fs_wyj.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "策略射程外",
+      "reasoning": "小盘超跌交易先筛规模。即使前一日RSI低于30，也不进入这一策略的样本。",
+      "comment": "小盘超跌交易先筛规模。即使前一日RSI低于30，也不进入这一策略的样本。",
+      "headline": "约371亿超过80亿上限",
+      "abstention_category": "strategy_out_of_scope",
+      "skip_reason": "市值 371 亿不在 佛山无影脚 射程",
+      "required_evidence": [],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "yangjia",
+      "name": "炒股养家",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/yangjia.svg",
+      "signal": "bearish",
+      "score": 27,
+      "verdict": "观望",
+      "reasoning": "从12月28日的24.63元低点回升，短线恐慌有缓解迹象。只凭一天盘中涨幅，难判断情绪周期已经翻转。",
+      "comment": "从12月28日的24.63元低点回升，短线恐慌有缓解迹象。只凭一天盘中涨幅，难判断情绪周期已经翻转。",
+      "headline": "近30天未上榜，反弹缺少接力证据",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "chen_xq",
+      "name": "陈小群",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/chen_xq.svg",
+      "signal": "bearish",
+      "score": 21,
+      "verdict": "观望",
+      "reasoning": "12月29日最高27.55元，今天一度摸到27.58元又回落。未能拉开距离，龙头接力缺少持续买盘的确认。",
+      "comment": "12月29日最高27.55元，今天一度摸到27.58元又回落。未能拉开距离，龙头接力缺少持续买盘的确认。",
+      "headline": "盘中高点仅超前次高点0.03元",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "hu_jl",
+      "name": "呼家楼",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/hu_jl.svg",
+      "signal": "bearish",
+      "score": 22,
+      "verdict": "观望",
+      "reasoning": "旧榜反映当时交易活跃，无法确认今天有多席位协同。还要看板块同步走强及新增公开交易信息。",
+      "comment": "旧榜反映当时交易活跃，无法确认今天有多席位协同。还要看板块同步走强及新增公开交易信息。",
+      "headline": "11月30日异动已过30天窗口",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "fang_xx",
+      "name": "方新侠",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/fang_xx.svg",
+      "signal": "bearish",
+      "score": 28,
+      "verdict": "观望",
+      "reasoning": "大成交趋势策略要求量价同步。盘中越过昨日高点26.94元有修复迹象，还要等全天成交量验证。",
+      "comment": "大成交趋势策略要求量价同步。盘中越过昨日高点26.94元有修复迹象，还要等全天成交量验证。",
+      "headline": "前5日相对均量仅0.72倍",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "zuoshou",
+      "name": "作手新一",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/zuoshou.svg",
+      "signal": "bearish",
+      "score": 25,
+      "verdict": "观望",
+      "reasoning": "早盘未形成涨停，接力条件没有触发。转看趋势，27.30元仍低于60日线，两个方向都缺确认。",
+      "comment": "早盘未形成涨停，接力条件没有触发。转看趋势，27.30元仍低于60日线，两个方向都缺确认。",
+      "headline": "离28.50元中期均线还有1.20元",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "xiao_ey",
+      "name": "小鳄鱼",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/xiao_ey.svg",
+      "signal": "bearish",
+      "score": 17,
+      "verdict": "回避",
+      "reasoning": "前三季归母净利率也只有1.54%，利润留存能力薄弱。股价仍在下跌阶段，基本面和趋势暂时都不支持追涨。",
+      "comment": "前三季归母净利率也只有1.54%，利润留存能力薄弱。股价仍在下跌阶段，基本面和趋势暂时都不支持追涨。",
+      "headline": "2025年ROE为3.14%，低于10%",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        },
+        {
+          "name": "基本面辅助选股 (ROE > 10%)",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 6,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "jiao_yy",
+      "name": "交易猿",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/jiao_yy.svg",
+      "signal": "bearish",
+      "score": 28,
+      "verdict": "观望",
+      "reasoning": "近5日均量较20日均量低约28%。缺少放量突破，难把早盘反弹认作龙头加速。",
+      "comment": "近5日均量较20日均量低约28%。缺少放量突破，难把早盘反弹认作龙头加速。",
+      "headline": "370.78亿市值可容纳交易，量能未跟上",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "mao_lb",
+      "name": "毛老板",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/mao_lb.svg",
+      "signal": "bearish",
+      "score": 30,
+      "verdict": "观望",
+      "reasoning": "若执行80%、归母贡献率2%，跨期每股贡献约0.033元。算力订单提供了题材，股价仍在20日线下，先等交付和趋势相互印证。",
+      "comment": "若执行80%、归母贡献率2%，跨期每股贡献约0.033元。算力订单提供了题材，股价仍在20日线下，先等交付和趋势相互印证。",
+      "headline": "31.78亿元含税中标要看利润兑现",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "xiao_xian",
+      "name": "消闲派",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/xiao_xian.svg",
+      "signal": "bearish",
+      "score": 19,
+      "verdict": "回避",
+      "reasoning": "快速进攻需要均线和动能同步转强。前一日DIF仍低于DEA，单次盘中拉高不足以确认加速。",
+      "comment": "快速进攻需要均线和动能同步转强。前一日DIF仍低于DEA，单次盘中拉高不足以确认加速。",
+      "headline": "截至昨日MACD柱约为负0.62",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "lasa",
+      "name": "拉萨天团",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/lasa.svg",
+      "signal": "bearish",
+      "score": 26,
+      "verdict": "观望",
+      "reasoning": "日内振幅提供交易空间，也增加追高后隔夜回撤的风险。近30天公开榜单缺少交易记录，不能据此判断散户去向。",
+      "comment": "日内振幅提供交易空间，也增加追高后隔夜回撤的风险。近30天公开榜单缺少交易记录，不能据此判断散户去向。",
+      "headline": "27.30元距盘中高点回落0.28元",
+      "pass": [],
+      "fail": [
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "1-2 天，打首板 / 二板为主",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "chengdu",
+      "name": "成都帮",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/chengdu.svg",
+      "signal": "bearish",
+      "score": 30,
+      "verdict": "观望",
+      "reasoning": "昨日RSI约29.5，超跌修复有依据。近30天没有新榜单，若回踩再破前低，底部假设就失效。",
+      "comment": "昨日RSI约29.5，超跌修复有依据。近30天没有新榜单，若回踩再破前低，底部假设就失效。",
+      "headline": "24.63元低点后反弹，先看缩量回踩",
+      "pass": [],
+      "fail": [
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "sunan",
+      "name": "苏南帮",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/sunan.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "策略射程外",
+      "reasoning": "该策略偏好低价小盘的多席位联动。约371亿元的体量已超出策略范围，放弃投票。",
+      "comment": "该策略偏好低价小盘的多席位联动。约371亿元的体量已超出策略范围，放弃投票。",
+      "headline": "市值超过50亿元小盘筛选上限",
+      "abstention_category": "strategy_out_of_scope",
+      "skip_reason": "市值 371 亿不在 苏南帮 射程",
+      "required_evidence": [],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "ningbo_st",
+      "name": "宁波桑田路",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/ningbo_st.svg",
+      "signal": "bearish",
+      "score": 16,
+      "verdict": "回避",
+      "reasoning": "前日收盘26.58元，昨日小幅回落，接力链没有延续。今日早盘虽反弹，距涨停仍有空间。",
+      "comment": "前日收盘26.58元，昨日小幅回落，接力链没有延续。今日早盘虽反弹，距涨停仍有空间。",
+      "headline": "12月30日收26.40元，未形成连板",
+      "pass": [],
+      "fail": [
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "liuyi_zl",
+      "name": "六一中路",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/liuyi_zl.svg",
+      "signal": "bearish",
+      "score": 23,
+      "verdict": "观望",
+      "reasoning": "订单题材能否带动同板块还缺同步表现佐证。打板接力要看实际封板与次日溢价，当前先等首板。",
+      "comment": "订单题材能否带动同板块还缺同步表现佐证。打板接力要看实际封板与次日溢价，当前先等首板。",
+      "headline": "27.58元早盘高点未触及29.04元涨停价",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "liu_sh",
+      "name": "流沙河",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/liu_sh.svg",
+      "signal": "bearish",
+      "score": 29,
+      "verdict": "观望",
+      "reasoning": "低吸要在回落中验证买方承接，盘中27.30元已经远离昨日低点。11月末龙虎榜无法判断本轮低位持仓情况。",
+      "comment": "低吸要在回落中验证买方承接，盘中27.30元已经远离昨日低点。11月末龙虎榜无法判断本轮低位持仓情况。",
+      "headline": "回踩先看昨日低点25.94元",
+      "pass": [],
+      "fail": [
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "gu_bl",
+      "name": "古北路",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/gu_bl.svg",
+      "signal": "bearish",
+      "score": 24,
+      "verdict": "观望",
+      "reasoning": "20日线与60日线形成短期阻力区。早盘尚未突破，强势股策略要等收盘站稳并确认相对强度。",
+      "comment": "20日线与60日线形成短期阻力区。早盘尚未突破，强势股策略要等收盘站稳并确认相对强度。",
+      "headline": "28.41至28.50元两条均线相邻",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "bj_cj",
+      "name": "北京炒家",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/bj_cj.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "策略射程外",
+      "reasoning": "总市值370.78亿元，连初筛都未通过。首板策略不覆盖这一体量，跳过评分。",
+      "comment": "总市值370.78亿元，连初筛都未通过。首板策略不覆盖这一体量，跳过评分。",
+      "headline": "超出20至80亿首板策略范围",
+      "abstention_category": "strategy_out_of_scope",
+      "skip_reason": "市值 371 亿不在 北京炒家 射程",
+      "required_evidence": [],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "wang_zr",
+      "name": "瑞鹤仙",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/wang_zr.svg",
+      "signal": "bearish",
+      "score": 28,
+      "verdict": "观望",
+      "reasoning": "前一交易日10日均价26.99元，早盘反弹已越过这道短线关口。上方还有20日均线阻力，需看尾盘能否保住涨幅。",
+      "comment": "前一交易日10日均价26.99元，早盘反弹已越过这道短线关口。上方还有20日均线阻力，需看尾盘能否保住涨幅。",
+      "headline": "27.30元盘中收复昨日10日线",
+      "pass": [],
+      "fail": [
+        {
+          "name": "Stage 2 上升",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "xin_dd",
+      "name": "鑫多多",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/xin_dd.svg",
+      "signal": "bearish",
+      "score": 20,
+      "verdict": "回避",
+      "reasoning": "旧榜对应三日交易，区间均价无法当作席位成本。眼下缺少新的首板或二板信号，题材接力缺乏依据。",
+      "comment": "旧榜对应三日交易，区间均价无法当作席位成本。眼下缺少新的首板或二板信号，题材接力缺乏依据。",
+      "headline": "11月30日收盘30元，早盘仍未收复",
+      "pass": [],
+      "fail": [
+        {
+          "name": "近 30 天龙虎榜有热度",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 3,
+      "period": "短线",
+      "time_horizon": "T+1 到 T+5 超短线，视盘面决定",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "ghzw",
+      "name": "股海贼王",
+      "group": "F",
+      "mandate": "long",
+      "avatar": "avatars/ghzw.svg",
+      "signal": "bearish",
+      "score": 29,
+      "verdict": "观望",
+      "reasoning": "复盘三问里，订单可以解释题材，个股在板块和全市场的地位尚未确认。近5日均量只有20日的约72%，低位逻辑还缺放量验证。",
+      "comment": "复盘三问里，订单可以解释题材，个股在板块和全市场的地位尚未确认。近5日均量只有20日的约72%，低位逻辑还缺放量验证。",
+      "headline": "前收较年高低约69%，弱转强尚未确认",
+      "pass": [],
+      "fail": [
+        {
+          "name": "盘口强度（Stage 2 + 量能配合）",
+          "weight": 4
+        },
+        {
+          "name": "时代情绪载体（格局票判定）",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 7,
+      "period": "短线",
+      "time_horizon": "超短接力 T+1 到 T+5（持仓中位 1 天）· 时代级格局票可拿数月看三五倍",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "simons",
+      "name": "西蒙斯",
+      "group": "G",
+      "mandate": "long",
+      "avatar": "avatars/simons.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "模型未验证",
+      "reasoning": "对应模型与验证流程尚未实现：预定义统计交易信号、样本外回测、交易成本与稳定性检验",
+      "comment": "对应模型与验证流程尚未实现：预定义统计交易信号、样本外回测、交易成本与稳定性检验",
+      "headline": "对应模型与验证流程尚未实现：预定义统计交易信号、样本外回测、交易成本与稳定性检验",
+      "abstention_category": "missing_model",
+      "skip_reason": "对应模型与验证流程尚未实现：预定义统计交易信号、样本外回测、交易成本与稳定性检验",
+      "required_evidence": [
+        "预定义统计交易信号",
+        "样本外回测",
+        "交易成本与稳定性检验"
+      ],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "平均持仓 < 2 天；数秒到数月组合，完全由模型决定",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "thorp",
+      "name": "索普",
+      "group": "G",
+      "mandate": "long",
+      "avatar": "avatars/thorp.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "市场不适用",
+      "reasoning": "该套规则将沪市A股排除在适用范围外。保留弃权，不根据估值情景反推胜率或凯利仓位。",
+      "comment": "该套规则将沪市A股排除在适用范围外。保留弃权，不根据估值情景反推胜率或凯利仓位。",
+      "headline": "600498.SH超出本项市场范围",
+      "abstention_category": "market_not_applicable",
+      "skip_reason": "不看A市场",
+      "required_evidence": [],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "由模型决定，通常数天到数周",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "shaw",
+      "name": "大卫·肖",
+      "group": "G",
+      "mandate": "long",
+      "avatar": "avatars/shaw.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "模型未验证",
+      "reasoning": "对应模型与验证流程尚未实现：同口径横截面样本与因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "comment": "对应模型与验证流程尚未实现：同口径横截面样本与因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "headline": "对应模型与验证流程尚未实现：同口径横截面样本与因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "abstention_category": "missing_model",
+      "skip_reason": "对应模型与验证流程尚未实现：同口径横截面样本与因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "required_evidence": [
+        "同口径横截面样本与因子标准化",
+        "组合样本外回测",
+        "交易成本与稳定性检验"
+      ],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "由模型决定，通常数天到数周",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "asness",
+      "name": "克利夫·阿斯尼斯",
+      "group": "G",
+      "mandate": "long",
+      "avatar": "avatars/asness.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "模型未验证",
+      "reasoning": "对应模型与验证流程尚未实现：价值、质量、动量因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "comment": "对应模型与验证流程尚未实现：价值、质量、动量因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "headline": "对应模型与验证流程尚未实现：价值、质量、动量因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "abstention_category": "missing_model",
+      "skip_reason": "对应模型与验证流程尚未实现：价值、质量、动量因子标准化、组合样本外回测、交易成本与稳定性检验",
+      "required_evidence": [
+        "价值、质量、动量因子标准化",
+        "组合样本外回测",
+        "交易成本与稳定性检验"
+      ],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "由模型决定，通常数天到数周",
+      "rule_score": null,
+      "confidence": 0
+    },
+    {
+      "investor_id": "jensen_huang",
+      "name": "黄仁勋",
+      "group": "H",
+      "mandate": "long",
+      "avatar": "avatars/jensen_huang.svg",
+      "signal": "bullish",
+      "score": 68,
+      "verdict": "买入",
+      "reasoning": "AI集群既要计算也要互联，长江计算已获移动第二批项目。若液冷交付能带动网络配套，收入质量才可能进一步改善。",
+      "comment": "AI集群既要计算也要互联，长江计算已获移动第二批项目。若液冷交付能带动网络配套，收入质量才可能进一步改善。",
+      "headline": "31.78亿超节点订单验证系统交付机会",
+      "pass": [],
+      "fail": [
+        {
+          "name": "AI 算力需求强相关",
+          "weight": 5
+        },
+        {
+          "name": "CUDA / 生态绑定",
+          "weight": 4
+        },
+        {
+          "name": "数据中心资本开支受益",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 0,
+      "weight_total": 13,
+      "period": "短线",
+      "time_horizon": "5-10 年技术周期，跟随平台迁移（AI/EV/AGI/数字资产）",
+      "rule_score": 0
+    },
+    {
+      "investor_id": "musk",
+      "name": "马斯克",
+      "group": "H",
+      "mandate": "long",
+      "avatar": "avatars/musk.svg",
+      "signal": "neutral",
+      "score": 52,
+      "verdict": "关注",
+      "reasoning": "空芯光纤进入运营商项目，下一步要看良率、每芯公里成本和规模复制。设备毛利率14.97%，制造效率仍有提升空间。",
+      "comment": "空芯光纤进入运营商项目，下一步要看良率、每芯公里成本和规模复制。设备毛利率14.97%，制造效率仍有提升空间。",
+      "headline": "462芯公里之后要量产成本",
+      "pass": [
+        {
+          "name": "非传统 OEM",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "第一性原理能颠覆的赛道",
+          "weight": 5
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 8,
+      "period": "短线",
+      "time_horizon": "5-10 年技术周期，跟随平台迁移（AI/EV/AGI/数字资产）",
+      "rule_score": 37
+    },
+    {
+      "investor_id": "altman",
+      "name": "山姆·奥特曼",
+      "group": "H",
+      "mandate": "long",
+      "avatar": "avatars/altman.svg",
+      "signal": "neutral",
+      "score": 60,
+      "verdict": "关注",
+      "reasoning": "算力采购增加了交付机会，价值仍可能留在器件和客户侧。只有重复采购并提高现金回报，才能证明规模效应。",
+      "comment": "算力采购增加了交付机会，价值仍可能留在器件和客户侧。只有重复采购并提高现金回报，才能证明规模效应。",
+      "headline": "算力扩张与14.97%的设备毛利率",
+      "pass": [
+        {
+          "name": "非纯消费应用",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "AGI 上下游 (算力/数据/能源/应用)",
+          "weight": 5
+        },
+        {
+          "name": "平台 / 基建型",
+          "weight": 4
+        },
+        {
+          "name": "卡位能源 / 算力瓶颈",
+          "weight": 3
+        }
+      ],
+      "weight_pass": 3,
+      "weight_total": 15,
+      "period": "短线",
+      "time_horizon": "5-10 年技术周期，跟随平台迁移（AI/EV/AGI/数字资产）",
+      "rule_score": 20
+    },
+    {
+      "investor_id": "saylor",
+      "name": "迈克尔·塞勒",
+      "group": "H",
+      "mandate": "long",
+      "avatar": "avatars/saylor.svg",
+      "signal": "skip",
+      "score": null,
+      "verdict": "策略射程外",
+      "reasoning": "三季报未提供适合数字资产储备策略的持仓证据。该方法不对通信制造给方向票。",
+      "comment": "三季报未提供适合数字资产储备策略的持仓证据。该方法不对通信制造给方向票。",
+      "headline": "63.45%负债率不能证明数字资产敞口",
+      "abstention_category": "strategy_out_of_scope",
+      "skip_reason": "三季报未提供适合数字资产储备策略的持仓证据。该方法不对通信制造给方向票。",
+      "required_evidence": [],
+      "pass": [],
+      "fail": [],
+      "weight_pass": 0,
+      "weight_total": 0,
+      "period": "短线",
+      "time_horizon": "5-10 年技术周期，跟随平台迁移（AI/EV/AGI/数字资产）",
+      "rule_score": 27,
+      "confidence": 0
+    },
+    {
+      "investor_id": "serenity",
+      "name": "Serenity",
+      "group": "I",
+      "mandate": "long",
+      "avatar": "avatars/serenity.svg",
+      "signal": "bullish",
+      "score": 71,
+      "verdict": "买入",
+      "reasoning": "比起设备订单，更看好自产光棒和特种纤的利润弹性。若线缆毛利率守住40%且系统业务少亏，光纤优势才有机会转成归母收益。",
+      "comment": "比起设备订单，更看好自产光棒和特种纤的利润弹性。若线缆毛利率守住40%且系统业务少亏，光纤优势才有机会转成归母收益。",
+      "headline": "23.95%收入贡献47.30%毛利",
+      "pass": [
+        {
+          "name": "产品处于 AI 产业链关键环节",
+          "weight": 5
+        },
+        {
+          "name": "上游不可替代 (切换+规模壁垒高)",
+          "weight": 5
+        },
+        {
+          "name": "需求拐点信号 (政策/催化/行业高增)",
+          "weight": 3
+        }
+      ],
+      "fail": [
+        {
+          "name": "卡位评级强 (chokepoint ≥ 70)",
+          "weight": 5
+        },
+        {
+          "name": "中小市值高弹性 (市值 < 300 亿)",
+          "weight": 4
+        }
+      ],
+      "weight_pass": 13,
+      "weight_total": 22,
+      "period": "短线",
+      "time_horizon": "thesis-driven，从信息差到机构 rotation 兑现，典型数月到 1-2 年；瓶颈逻辑不破就拿住",
+      "rule_score": 59
+    }
+  ],
+  "school_scores": {
+    "A": {
+      "group": "A",
+      "label": "经典价值派",
+      "desc": "巴菲特 / 格雷厄姆 / 费雪 / 芒格 一脉",
+      "n_members": 6,
+      "n_active": 6,
+      "short_excluded": 0,
+      "consensus": 9.8,
+      "avg_score": 24.0,
+      "vote_consensus": 10.0,
+      "score_mean": 24.0,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 5,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "B": {
+      "group": "B",
+      "label": "成长派",
+      "desc": "彼得·林奇 / 欧奈尔 / 蒂尔 / 伍德 一脉",
+      "n_members": 9,
+      "n_active": 9,
+      "short_excluded": 0,
+      "consensus": 13.5,
+      "avg_score": 26.6,
+      "vote_consensus": 13.3,
+      "score_mean": 26.6,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 2,
+      "bearish": 7,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "C": {
+      "group": "C",
+      "label": "宏观派",
+      "desc": "索罗斯 / 达利欧 / 马克斯 一脉",
+      "n_members": 5,
+      "n_active": 5,
+      "short_excluded": 2,
+      "consensus": 8.8,
+      "avg_score": 28.2,
+      "vote_consensus": 0.0,
+      "score_mean": 28.2,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 5,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "D": {
+      "group": "D",
+      "label": "技术派",
+      "desc": "利弗莫尔 / Minervini / 达瓦斯 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 7.5,
+      "avg_score": 26.7,
+      "vote_consensus": 0.0,
+      "score_mean": 26.7,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 3,
+      "skip": 1,
+      "dominant_signal": "bearish"
+    },
+    "E": {
+      "group": "E",
+      "label": "中式价投",
+      "desc": "段永平 / 张坤 / 朱少醒 / 冯柳 一脉",
+      "n_members": 7,
+      "n_active": 7,
+      "short_excluded": 0,
+      "consensus": 14.5,
+      "avg_score": 30.3,
+      "vote_consensus": 8.6,
+      "score_mean": 30.3,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 1,
+      "bearish": 6,
+      "skip": 0,
+      "dominant_signal": "bearish"
+    },
+    "F": {
+      "group": "F",
+      "label": "A 股游资",
+      "desc": "龙虎榜顶流 23 位·章盟主/孙哥/赵老哥为代表",
+      "n_members": 24,
+      "n_active": 21,
+      "short_excluded": 0,
+      "consensus": 5.6,
+      "avg_score": 24.4,
+      "vote_consensus": 0.0,
+      "score_mean": 24.4,
+      "verdict": "回避",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 21,
+      "skip": 3,
+      "dominant_signal": "bearish"
+    },
+    "G": {
+      "group": "G",
+      "label": "量化派",
+      "desc": "Simons / Thorp / Shaw 一脉",
+      "n_members": 4,
+      "n_active": 0,
+      "short_excluded": 0,
+      "consensus": 0.0,
+      "avg_score": 0.0,
+      "vote_consensus": 0.0,
+      "score_mean": 0.0,
+      "verdict": "不适合",
+      "bullish": 0,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 4,
+      "dominant_signal": "skip"
+    },
+    "H": {
+      "group": "H",
+      "label": "科技领袖派",
+      "desc": "黄仁勋 / 马斯克 / Altman / Saylor 一脉",
+      "n_members": 4,
+      "n_active": 3,
+      "short_excluded": 0,
+      "consensus": 69.1,
+      "avg_score": 60.0,
+      "vote_consensus": 73.3,
+      "score_mean": 60.0,
+      "verdict": "买入",
+      "bullish": 1,
+      "neutral": 2,
+      "bearish": 0,
+      "skip": 1,
+      "dominant_signal": "neutral"
+    },
+    "I": {
+      "group": "I",
+      "label": "AI 卡位/瓶颈猎手",
+      "desc": "Serenity · AI 供应链卡脖子/瓶颈点",
+      "n_members": 1,
+      "n_active": 1,
+      "short_excluded": 0,
+      "consensus": 90.5,
+      "avg_score": 71.0,
+      "vote_consensus": 100.0,
+      "score_mean": 71.0,
+      "verdict": "重仓",
+      "bullish": 1,
+      "neutral": 0,
+      "bearish": 0,
+      "skip": 0,
+      "dominant_signal": "bullish"
+    }
+  },
+  "long_active": 55,
+  "short_consensus": {
+    "total": 2,
+    "active": 2,
+    "skip": 0,
+    "short_candidates": 1,
+    "no_short_thesis": 1,
+    "avg_score": 42.0,
+    "top_short_candidates": [
+      {
+        "id": "burry",
+        "name": "迈克尔·伯利",
+        "score": 33,
+        "headline": "1.31倍市销率背后是156倍滚动PE"
+      },
+      {
+        "id": "chanos",
+        "name": "吉姆·查诺斯",
+        "score": 51,
+        "headline": "51.54亿净流入，拆开看付款周期"
+      }
+    ]
+  },
+  "consensus_formula": {
+    "version": "v2.15.5 · polarize(0.65*score_mean + 0.35*vote_weighted, k=1.3)",
+    "score_weight": 0.65,
+    "vote_weight": 0.35,
+    "neutral_weight": 0.6,
+    "polarize_k": 1.3,
+    "score_mean": 28.73,
+    "vote_weighted": 10.18,
+    "consensus_raw": 22.24,
+    "consensus_final": 13.91,
+    "bullish": 2,
+    "neutral_weighted": 3.6,
+    "bearish": 47,
+    "skip": 9,
+    "active": 55,
+    "short_excluded": 2
+  },
+  "note": "模拟方法。pass、fail仅保留原规则名，讨论采用复核后的标题和理由，分数不代表收益概率。",
+  "agent_reviewed": true
+}

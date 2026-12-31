@@ -1,0 +1,725 @@
+{
+  "agent_reviewed": true,
+  "analysis_input_hash": "ffc132e949f48113734ecf126f1a853316f73a640dda0fa0372967a0c1c7f194",
+  "qualitative_deep_dive": {
+    "3_macro": {
+      "evidence": [
+        {
+          "source": "国家统计局 · 11月制造业PMI表1和表2",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+          "finding": "制造业PMI为49.4，新出口订单为48.9，均低于50。扩散指数不能直接换算出口量，未拟合与全球箱量的历史相关系数。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "美联储 · 12月9日议息声明",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "finding": "联邦基金目标区间上调25个基点至4.00%至4.25%，美元新融资面临上行压力，存款重定价可以部分抵消。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所 · 中远海控三季报",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf",
+          "finding": "前三季度集团航线收入折算240.807亿美元，同比增长16.21%，人民币口径1,652.83亿元，同比增长11.38%。非中国大陆航线按折算美元约占93.91%，涵盖第三国运输，不能据此认定出口或美元结算比例。9月底归母净资产2,423.96亿元。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "中远海控三季报 · 分航线口径注2",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12677534&stockid=601919",
+          "finding": "前三季度美元兑人民币折算平均汇率由上年同期7.1613降至6.8637，人民币升值压低收入折算增幅。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "中远海控半年报 · 财务费用和附注十二",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12571262&stockid=601919",
+          "finding": "2026年上半年利息收入同比减少11.09亿元，汇兑净损失8.10亿元。集团采取同币种收支匹配等自然对冲，进口燃料成本比例及净浮息规模未分拆。",
+          "retrieved_at": "2026-12-30"
+        }
+      ],
+      "associations": [
+        {
+          "link_to": "8_materials",
+          "chain_id": "链 1",
+          "causal_chain": "人民币升值使等额美元运费折合人民币减少，也降低美元燃油开支的人民币折算额。燃油附加费若同步下调，节约额还会部分返还客户。",
+          "estimated_impact": "前三季度航线收入同比增幅按两种货币相差4.83个百分点，不能等比例下调利润。"
+        },
+        {
+          "link_to": "1_financials",
+          "chain_id": "链 1",
+          "causal_chain": "加息同时影响美元存款、浮息借款和折现率。新增船款消耗现金，削弱利息收入缓冲。",
+          "estimated_impact": "假设净重定价资产为100亿元人民币等值，利率全年上行25bp，税前多0.25亿元。按25%税率且全归母，除以9月底归母权益约增0.008个百分点ROE。若为净负债方向相反。"
+        }
+      ],
+      "conclusion": "11月新出口订单为48.9，未印证货量全面加速。前三季度人民币航线收入增幅低于折算美元口径4.83个百分点，必须分开跟踪单箱美元运价、燃油净支出和汇兑损益。",
+      "commentary": "11月新出口订单为48.9，运价上涨缺少出口需求全面扩张的印证，不能把旺季单箱收入直接年化。 https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html"
+    },
+    "13_policy": {
+      "evidence": [
+        {
+          "source": "美国贸易代表办公室 · 2026年11月9日",
+          "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+          "finding": "海事、物流和造船301措施继续暂停，原文为“through 11:59 p.m. Eastern Time on January 9, 2027”。对应北京时间2027年1月10日12:59，后续须查单项公告。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "交通运输部 · 2026年11月9日",
+          "url": "https://xxgk.mot.gov.cn/jigou/syj/202611/t20261109_4227425.html",
+          "finding": "对美船舶特别港务费和相关调查继续暂停，原文为“至2027年1月10日”。截至研究时点未核实更晚的专项续期文件。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "欧盟委员会 · 海运碳市场",
+          "url": "https://climate.ec.europa.eu/areas-action/transport-decarbonisation/reducing-emissions-shipping-sector_en",
+          "finding": "2026排放年度纳入甲烷和氧化亚氮，2027年清缴覆盖范围内排放的100%，此前一档为70%。一般进出欧盟的外部航次只计50%排放，欧盟内部航次和港内计100%。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所 · 中远海控三季报",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf",
+          "finding": "前三季度跨太平洋航线收入折算74.42亿美元，占航线收入30.90%。亚欧含地中海49.10亿美元。两条航线均宽于相应政策覆盖面。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "上海市企业出海综合服务平台 · 2026年10月22日",
+          "url": "https://desk.sh.gov.cn/zxfw/xwzx/20261022/15919f186b214cfcbebba019ca2e8607.html",
+          "finding": "中远海运集运参与上海港与汉堡港、墨尔本港绿色航运走廊。地方加注和岸电项目若推迟，会影响新船使用清洁燃料的便利性。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "中远海控半年报 · 附注六",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12571262&stockid=601919",
+          "finding": "境内一般所得税率25%，获认证的高新技术子公司及特定地区子公司可享15%，境外按当地规则。未据此给予整个集团统一的优惠税率或专项补贴。",
+          "retrieved_at": "2026-12-30"
+        }
+      ],
+      "associations": [
+        {
+          "link_to": "7_industry",
+          "chain_id": "链 2",
+          "causal_chain": "若美国港口费恢复，对应船舶的净航次成本可能上升。换船、绕行或对货主提价的能力会影响运营商相对竞争力。",
+          "estimated_impact": "用前三季度跨太平洋收入作压力测试，净成本若相当于该航线收入1%，税前约少5.11亿元人民币。这里的1%是假设，并非法定税率。"
+        },
+        {
+          "link_to": "8_materials",
+          "chain_id": "链 2",
+          "causal_chain": "欧盟碳配额清缴比例提高使低耗船队受益。大型班轮公司可以跨航线调配节能船，若同业跟进或无法转嫁成本，份额未必提高。",
+          "estimated_impact": "在相同排放量和配额价格下，假设适用50%航段比例且无豁免，每100吨二氧化碳对应清缴量从35吨增至50吨，不含新增气体。"
+        }
+      ],
+      "conclusion": "2027年1月10日应核查中美双方港口收费文件，不能把暂停到期当作确定复征。欧线重点看2026排放年度增加的配额成本能否通过附加费转嫁。",
+      "commentary": "美国海事301措施暂停至美东2027年1月9日23:59，次日须核查是否续期，不能把全部跨太平洋收入视作计费基数。 https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf"
+    },
+    "7_industry": {
+      "evidence": [
+        {
+          "source": "上海航运交易所·SCFI 周表",
+          "url": "https://www.sse.net.cn/index/singleIndex?indexType=scfi",
+          "finding": "12月25日上海出口即期指数3881.20，较18日上涨68.29点（1.79%），含多项附加费。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "新华财经转上海航交所",
+          "url": "https://www.cnfin.com/kx/detail/20261225/4513900_1.html",
+          "finding": "12月25日CCFI综合1960.81，周涨3.8%。两项指数样本、基期不同，不能直接相减算运价差。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "BIMCO 2026年12月集运展望，第2页（转载原文）",
+          "url": "https://maritimes.gr/wp-content/uploads/2026/12/Container-Shipping-Market-Overview-Outlook-December-2026.pdf",
+          "finding": "假设2027年一季度苏伊士复航完成，2027/28年新船交付370/550万TEU，船舶供给增速6.5%至7.5%/11%至12%，船舶需求增速−3%至−1%/+1%至+3%。2026年货箱量增长估计5%至5.5%，船舶需求增长估计7%至7.5%，船舶供给增长约3%。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所·中远海控三季报，第9、11页",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901591.pdf",
+          "finding": "9月末自营610艘、约366万TEU。Q3跨太平洋箱量1,389,466 TEU，上年1,229,858，美元航线收入34.39560亿，上年20.40954亿。由此推算每箱2,475美元，同比+49.2%，该线贡献集团美元航线收入同比增量的51.9%〔13.98606÷(99.62065−72.64783)〕。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "Alphaliner 12月2日数据转引",
+          "url": "https://m.szgoi.cn/news.aspx?FId=t2%3A5%3A2&TypeId=5",
+          "finding": "全球在营运力3472.57万TEU，前三家MSC、马士基、达飞份额21.67%、13.51%、12.92%，中远海运集团第四。将上市公司9月底运力除以12月初全球运力约10.5%，仅量级参考，非同日同主体市占。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "赫伯罗特投资者关系·以星收购修订方案",
+          "url": "https://www.hapag-lloyd.com/en/company/ir/financial-news/financial-news.iry-2026.irid-495390511.html",
+          "finding": "赫伯罗特与FIMI于12月提出收购以星的修订方案。方案公布不代表交割，中远海控不是收购方。",
+          "retrieved_at": "2026-12-30"
+        }
+      ],
+      "associations": [
+        {
+          "link_to": "15_events",
+          "chain_id": "链 6",
+          "causal_chain": "同业筹划并购、规模化订船，行业集中并未消除新增运力竞争。中远海控以订船更新和拓展网络，能否守住运价取决于各家停航与退租纪律。",
+          "estimated_impact": "按BIMCO中点，2027年船舶供给增速高于需求约9个百分点。若绕航持续，差距可能收窄。"
+        },
+        {
+          "link_to": "1_financials",
+          "chain_id": "链 3",
+          "causal_chain": "太平洋航线量价齐升拉高单季利润，若运价回吐，欧洲即期涨价未必能抵消。",
+          "estimated_impact": "以Q3箱量不变测算，跨太平洋单箱收入每回落100美元，季度航线收入约减1.39亿美元，未计成本与汇率。"
+        }
+      ],
+      "conclusion": "集运属于成熟周期行业，年底现货走强与未来两年新船交付高峰并存。关注长约换价和跨太平洋单箱收入，单周指数不能直接套入全年利润。",
+      "commentary": "12月25日SCFI周涨1.79%，但BIMCO预计2027年船舶供给增速中值比需求高9个百分点。https://maritimes.gr/wp-content/uploads/2026/12/Container-Shipping-Market-Overview-Outlook-December-2026.pdf",
+      "analysis": {
+        "竞争压力（5为强，主观）": "同业5，新增舱位易打价格战。货主4，大型客户可在多家招标。供应商3，船厂交期约束但可比价。新进入者2，全球港口网络和资金门槛高。替代2，空运成本及铁路地理范围限制大。",
+        "口径限制": "货量、吨海里、舱位和运费收入不可混算。未取得一致的三年美元市场规模及同口径三年CR4/CR8，使用运力、需求增速及份额代理，未外推收入规模。"
+      }
+    },
+    "15_events": {
+      "evidence": [
+        {
+          "source": "港交所·12艘造船合同，第2、8页",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001589.pdf",
+          "finding": "12月10日东方海外货柜订造12艘11,900 TEU级集装箱船，总价16.86亿美元，分五期，拟外部融资不超过60%，预计2029Q3至2030Q4交付。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所·4艘关联租船合同",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001591.pdf",
+          "finding": "另4艘约3,000 TEU，预计2029年起租15年（可浮动90日），最高租金合计4.788亿美元，起租时确认使用权资产。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所·12月29日翌日披露表",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900578.pdf",
+          "finding": "当日回购1万H股，18.56港元/股，本授权累计1.470435亿股待注销。按明细汇总12月1日至29日20个交易日共5641.25万股，逐日披露均价乘数量估计约9.78亿港元。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所·公告索引（01919）",
+          "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=9217",
+          "finding": "所获12月1至29日英文索引25项，20份回购、2份船舶合同、1份人员变动、1份月报、1份境外公告提示。未见独立并购、重大诉讼、业绩预告或研发公告。索引截止29日，未推断30日无公告。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "港交所·中远海控三季报，第2、8页",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901591.pdf",
+          "finding": "10月8日已注销A股50,017,457股；10月29日公布三季报，前三季收入1876.14亿元人民币。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "公司2026半年报附注十·新浪转载",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12571262",
+          "finding": "6月末间接持有东方海外国际71.07%、中远海运港口72.65%。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "腾讯行情·12月30日收市快照",
+          "url": "https://qt.gtimg.cn/q=hk01919,sh601919,hk00316,hk01138,hk02343,hk01308,hk02937,hk01442,hk00517,hk01199,whHKDCNY",
+          "finding": "东方海外国际159.20港元、6.60373297亿股，中远海运港口7.39港元、41.24051399亿股，中远海控19.37港元、152.18324687亿股。",
+          "retrieved_at": "2026-12-30"
+        }
+      ],
+      "associations": [
+        {
+          "link_to": "20_valuation",
+          "chain_id": "链 3",
+          "causal_chain": "订船锁定未来舱位，也提前锁定资本支出，供给宽松时新船节油未必补偿运价损失。",
+          "estimated_impact": "按三季报6.8637元/美元粗折，造船总价约115.72亿元，为前三季收入6.17%。仅作规模对比，不一次扣除；名义14.28万TEU约为9月末运力的3.9%，替换旧船后净增或较低。"
+        }
+      ],
+      "conclusion": "回购减少经济流通股数，造船和关联租船则占用未来现金。不能将待注销股份再作一次新增收益，也不能把造船金额当作公司新增订单收入。",
+      "commentary": "12艘新船16.86亿美元分五期支付，2029Q3起交付；关注长期更新支出对分红覆盖的影响。https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001589.pdf",
+      "analysis": {
+        "分部交叉核对": "按中报持股比例不变估计，12月30日两家上市子公司股权市值分别747.17亿、221.41亿港元，合每母股6.36港元，占全股本按H价折算的32.86%。已并表，不叠加于集团利润估值，亦非清算底价。",
+        "未来60日": "12月29日回购表载新股发行等限制期至2027年1月28日，后续回购可能滚动延长。未确认60日内定期报告或股东会硬日期，跟踪东方海外营运数据、周度运价和后续回购表。",
+        "边界": "本轮核查港交所英文索引与重点原文。11月30日及12月10日有人员变动；未以未见公告推定不存在未披露诉讼，不计假想并购增厚。"
+      }
+    },
+    "8_materials": {
+      "evidence": [
+        {
+          "source": "中远海控2026年半年报 · 企业会计准则",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531118.PDF",
+          "finding": "上半年营收1,119.22亿元、营业成本913.96亿元，集运分部成本888.53亿元，其中航程成本202.08亿元，同比增10.46%，占集团总成本22.11%。该项未单列燃油，期末燃料存货67.53亿元也不能作为半年耗用额。关联航运服务涵盖供油，未核实固定价覆盖比例。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "东方海外国际 · 2026年中期业绩演示第10页",
+          "url": "https://www.ooilgroup.com/financials/investorpresentations/Documents/OOIL%202026%20Interim%20Result%20Presentation.pdf#page=10",
+          "finding": "控股子公司口径的单箱燃油成本同比增12%，占总成本17%。用其推算集团集运业务只是情景假设，航线和船队差异会引入误差。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "东方海外国际 · 8月27日中期业绩",
+          "url": "https://www.ooilgroup.com/newsroom/pressrelease/2026/Pages/27Aug2026.aspx",
+          "finding": "东方海外货柜上半年平均燃油价582美元/吨，上年同期541美元/吨，船队扩大令用量增加。甲醇双燃料新船7月首航欧洲，可增加燃料选择，未见锁定节省额。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "东方海外日本 · 9月21日燃油附加费调整",
+          "url": "https://www.oocl.com/japan/jpn/localinformation/localnews/2026/Pages/21september2026_01.aspx?lang=jpn&site=japan",
+          "finding": "10月1日至14日，部分航线按箱型、方向调整紧急燃油附加费，说明具备顺价途径，但不能据此假定集团全额转嫁。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "上期能源 · 低硫燃料油交易快讯",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261230.dat",
+          "finding": "12月30日成交最活跃合约LU2703结算4,372元/吨，较10月末低29.3%，较2025年末高47.9%。近36个月中24个观测值不高于现值，经验分位66.7%。逐月取月末或本期截点成交量最高合约，含换月差，不能等同船队实际采购价。",
+          "retrieved_at": "2026-12-30"
+        }
+      ],
+      "associations": [
+        {
+          "link_to": "1_financials",
+          "chain_id": "链 1",
+          "causal_chain": "国际油价上行推高船燃采购成本，船存燃料按加权平均法结转，运费附加费调整滞后会压低航次毛利。",
+          "estimated_impact": "按上半年集运成本的17%估算燃油支出151.05亿元。用量、汇率、营收不变且不转嫁时，油价每涨10%，半年毛利少15.11亿元，合并毛利率下降1.35个百分点。"
+        }
+      ],
+      "conclusion": "上半年毛利率18.34%。用东方海外17%的燃油成本占比作代理，油价涨10%、20%、30%且无法转嫁时，集团毛利率分别降至16.99%、15.64%、14.29%。",
+      "commentary": "以东方海外17%的燃油成本占比作情景代理，按中远海控上半年集运成本估算，油价涨10%且不转嫁会压低合并毛利率约1.35个百分点。https://www.ooilgroup.com/financials/investorpresentations/Documents/OOIL%202026%20Interim%20Result%20Presentation.pdf#page=10 https://static.cninfo.com.cn/finalpage/2026-08-29/1225531118.PDF",
+      "sensitivity": {
+        "assumption": "固定耗油量、汇率、营收，不转嫁，按东方海外占比推算集团集运燃油支出，非集团披露值。",
+        "H1_2026_gross_margin_pct_by_fuel_price_change": {
+          "-20%": 21.04,
+          "-10%": 19.69,
+          "0%": 18.34,
+          "10%": 16.99,
+          "20%": 15.64,
+          "30%": 14.29
+        }
+      },
+      "lu_cny_per_tonne": [
+        {
+          "date": "20240131",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240131.dat",
+          "contract": "2404",
+          "settle": 4391,
+          "vol": 121653
+        },
+        {
+          "date": "20240229",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240229.dat",
+          "contract": "2405",
+          "settle": 4375,
+          "vol": 115944
+        },
+        {
+          "date": "20240329",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240329.dat",
+          "contract": "2406",
+          "settle": 4555,
+          "vol": 106175
+        },
+        {
+          "date": "20240430",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240430.dat",
+          "contract": "2407",
+          "settle": 4496,
+          "vol": 97412
+        },
+        {
+          "date": "20240531",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240531.dat",
+          "contract": "2408",
+          "settle": 4104,
+          "vol": 108905
+        },
+        {
+          "date": "20240628",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240628.dat",
+          "contract": "2409",
+          "settle": 4356,
+          "vol": 88498
+        },
+        {
+          "date": "20240731",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240731.dat",
+          "contract": "2410",
+          "settle": 4183,
+          "vol": 86638
+        },
+        {
+          "date": "20240830",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240830.dat",
+          "contract": "2411",
+          "settle": 4078,
+          "vol": 129588
+        },
+        {
+          "date": "20240930",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20240930.dat",
+          "contract": "2412",
+          "settle": 3933,
+          "vol": 123802
+        },
+        {
+          "date": "20241031",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20241031.dat",
+          "contract": "2501",
+          "settle": 3961,
+          "vol": 82211
+        },
+        {
+          "date": "20241129",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20241129.dat",
+          "contract": "2502",
+          "settle": 3845,
+          "vol": 68708
+        },
+        {
+          "date": "20241231",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20241231.dat",
+          "contract": "2503",
+          "settle": 3979,
+          "vol": 91334
+        },
+        {
+          "date": "20250127",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250127.dat",
+          "contract": "2504",
+          "settle": 4010,
+          "vol": 71036
+        },
+        {
+          "date": "20250228",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250228.dat",
+          "contract": "2505",
+          "settle": 3775,
+          "vol": 105630
+        },
+        {
+          "date": "20250331",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250331.dat",
+          "contract": "2506",
+          "settle": 3676,
+          "vol": 103694
+        },
+        {
+          "date": "20250430",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250430.dat",
+          "contract": "2507",
+          "settle": 3369,
+          "vol": 77106
+        },
+        {
+          "date": "20250530",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250530.dat",
+          "contract": "2508",
+          "settle": 3400,
+          "vol": 104358
+        },
+        {
+          "date": "20250630",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250630.dat",
+          "contract": "2509",
+          "settle": 3591,
+          "vol": 99306
+        },
+        {
+          "date": "20250731",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250731.dat",
+          "contract": "2510",
+          "settle": 3697,
+          "vol": 116200
+        },
+        {
+          "date": "20250829",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250829.dat",
+          "contract": "2511",
+          "settle": 3491,
+          "vol": 87514
+        },
+        {
+          "date": "20250930",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20250930.dat",
+          "contract": "2511",
+          "settle": 3402,
+          "vol": 53362
+        },
+        {
+          "date": "20251031",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20251031.dat",
+          "contract": "2601",
+          "settle": 3272,
+          "vol": 136295
+        },
+        {
+          "date": "20251128",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20251128.dat",
+          "contract": "2602",
+          "settle": 3026,
+          "vol": 83970
+        },
+        {
+          "date": "20251231",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20251231.dat",
+          "contract": "2603",
+          "settle": 2956,
+          "vol": 112743
+        },
+        {
+          "date": "20260130",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260130.dat",
+          "contract": "2604",
+          "settle": 3325,
+          "vol": 227206
+        },
+        {
+          "date": "20260227",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260227.dat",
+          "contract": "2605",
+          "settle": 3447,
+          "vol": 132038
+        },
+        {
+          "date": "20260331",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260331.dat",
+          "contract": "2605",
+          "settle": 5146,
+          "vol": 102614
+        },
+        {
+          "date": "20260430",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260430.dat",
+          "contract": "2606",
+          "settle": 5090,
+          "vol": 72935
+        },
+        {
+          "date": "20260529",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260529.dat",
+          "contract": "2607",
+          "settle": 4644,
+          "vol": 50028
+        },
+        {
+          "date": "20260630",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260630.dat",
+          "contract": "2608",
+          "settle": 3909,
+          "vol": 64114
+        },
+        {
+          "date": "20260731",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260731.dat",
+          "contract": "2609",
+          "settle": 4682,
+          "vol": 101617
+        },
+        {
+          "date": "20260831",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260831.dat",
+          "contract": "2610",
+          "settle": 4971,
+          "vol": 151782
+        },
+        {
+          "date": "20260930",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20260930.dat",
+          "contract": "2611",
+          "settle": 5458,
+          "vol": 103552
+        },
+        {
+          "date": "20261030",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261030.dat",
+          "contract": "2701",
+          "settle": 6185,
+          "vol": 106372
+        },
+        {
+          "date": "20261130",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261130.dat",
+          "contract": "2701",
+          "settle": 4668,
+          "vol": 80047
+        },
+        {
+          "date": "20261230",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261230.dat",
+          "contract": "2703",
+          "settle": 4372,
+          "vol": 62225
+        }
+      ]
+    },
+    "9_futures": {
+      "evidence": [
+        {
+          "source": "上期能源 · 12月30日15时18分欧线日交易快讯",
+          "url": "https://www.ine.cn/products/futures/index_f/ec_f/",
+          "finding": "EC标的是上海出口集装箱结算运价指数欧洲航线，每点50元、现金交割。2701、2703、2704、2706结算参考价分别为3,765、2,248、1,884、2,422点。1月持仓13,371手，减少1,083手，3月持仓26,037手，增加81手，不能据单日变化认定异常或公司头寸。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "上期能源 · 12月30日历史行情",
+          "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261230.dat",
+          "finding": "3月成交13,659手，1月成交1,719手。1至4月远月贴水、6月反弹，运力服务不可储存，季节与风险溢价会影响价差，不能用该曲线制定燃油库存策略。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "中远海控 · 2026年三季报",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf",
+          "finding": "前三季度亚欧含地中海航线收入49.10亿美元，占全航线240.81亿美元的20.39%。上海出口欧线与该板块的港口、方向、合约结构并不相同。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "中远海控 · 2025年报金融工具风险附注",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12005360&stockid=601919",
+          "finding": "公司开展套期业务进行风险管理及衍生品投资两项均列不适用。",
+          "retrieved_at": "2026-12-30"
+        },
+        {
+          "source": "中远海控 · 2026年半年报金融工具风险附注",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531118.PDF",
+          "finding": "附注十二第2项套期仍列不适用，未见EC或燃油衍生品的方向及名义本金，不据此推断12月底实际头寸。",
+          "retrieved_at": "2026-12-30"
+        }
+      ],
+      "associations": [
+        {
+          "link_to": "7_industry",
+          "chain_id": "链 4",
+          "causal_chain": "欧线近远月价差提示春节后运价回落风险。若反映到实际成交，先影响短约更新和航次收入，再影响利润。缺乏可核验的公司衍生品头寸，未估计套保损益。",
+          "estimated_impact": "假设亚欧全线已实现单价降10%、箱量及其他航线不变，按前三季度口径航线总收入减少约4.91亿美元或2.04%。这只是假设，不能把期货折价直接代入。"
+        }
+      ],
+      "conclusion": "3月结算参考价较1月低40.3%，4月低50.0%，6月回升。欧线近月高价不宜年化，未验证期货对H股股价的固定领先期。",
+      "commentary": "12月30日欧线期货3月较1月折价40.3%，但亚欧含地中海仅占前三季度航线收入20.39%，不能按期货价差等比例调降全船队收入。https://www.ine.cn/products/futures/index_f/ec_f/ https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf"
+    }
+  },
+  "dim_commentary": {
+    "3_macro": "11月新出口订单为48.9，运价上涨缺少出口需求全面扩张的印证，不能把旺季单箱收入直接年化。 https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+    "13_policy": "美国海事301措施暂停至美东2027年1月9日23:59，次日须核查是否续期，不能把全部跨太平洋收入视作计费基数。 https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+    "7_industry": "12月25日SCFI周涨1.79%，但BIMCO预计2027年船舶供给增速中值比需求高9个百分点。https://maritimes.gr/wp-content/uploads/2026/12/Container-Shipping-Market-Overview-Outlook-December-2026.pdf",
+    "15_events": "12艘新船16.86亿美元分五期支付，2029Q3起交付，关注长期更新支出对分红覆盖的影响。https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001589.pdf",
+    "8_materials": "以东方海外17%的燃油成本占比作情景代理，按中远海控上半年集运成本估算，油价涨10%且不转嫁会压低合并毛利率约1.35个百分点。https://www.ooilgroup.com/financials/investorpresentations/Documents/OOIL%202026%20Interim%20Result%20Presentation.pdf#page=10 https://static.cninfo.com.cn/finalpage/2026-08-29/1225531118.PDF",
+    "9_futures": "12月30日欧线期货3月较1月折价40.3%，但亚欧含地中海仅占前三季度航线收入20.39%，不能按期货价差等比例调降全船队收入。https://www.ine.cn/products/futures/index_f/ec_f/ https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf",
+    "0_basic": "按H价折算总股本为2,947.79亿港元，A、H分别按市价计则合计2,858.83亿元人民币。每股价值用同权总股本计算。",
+    "1_financials": "三季度归母172.30亿元，同比增长80.73%，但同期箱量仅增长4.46%。扣非归母171.82亿元，利润上升主要源于经营，持续性取决于运价。",
+    "2_kline": "收盘19.37港元，较60日均线高11.85%。突破18.89港元的前高后，5日均量仍仅为20日均量的85%，追价需要承受回撤。",
+    "4_peers": "2025年集运EBIT率17.94%，高于马士基海运3.96%和赫伯罗特班轮4.88%。分部口径不同，且东方海外已并表，不套行业均值。",
+    "5_chain": "2025年前五大供应商、客户各占采购或销售不足30%。双品牌和码头改善网络覆盖，货主仍能通过多家招标压低续约价。",
+    "6_research": "国信11月6日预计2026至2028年归母413、293、238亿元。其2027年预测比本报告高约24亿元，仅作单一机构对照。",
+    "10_valuation": "滚动市盈率7.31倍，五年抽样市净率中位数0.80倍，对应14.91港元。高利润压低PE，账面价值也会受折旧与减值影响。",
+    "11_governance": "集团9月底持股45.91%。H股已回购待注销1.47亿股，金额需与分红、造船共用现金，不能重复计入股东回报。",
+    "12_capital_flow": "沪深港股通可交易，12月29日公司回购1万股，缺少同口径资金净流量，故不给资金方向分。",
+    "14_moat": "610艘船和约366万标准箱提供班次密度。控股码头吞吐量只增2.46%，低于整体8.07%，不能把参股码头吞吐量全算作合并收入。",
+    "16_lhb": "港股01919不适用内地龙虎榜，601919的席位与涨停规则均不移用。",
+    "17_sentiment": "公开样本混入2024年报告，无法代表当日投资者情绪。删除自动热度值，未计入估值和方向判断。",
+    "18_trap": "杀猪盘筛查证据不足，未评分。15条初筛样本不足以判断操纵风险，回购和单日放量都不能排除交易风险。",
+    "19_contests": "公开组合页面受登录限制，无法核实持仓与收益，缺样本不代表没有组合持有。",
+    "20_valuation_models": "股东现金流折现16.28港元，历史PB参照14.91港元。增长归零、退出降至7倍后，杠杆收购模型回报率仅0.9%。",
+    "21_research_workflow": "若四季度归母120亿元、全年分红45%，扣除已派中期后末期约0.97港元。下一次更新用全年实际分配替换假设。",
+    "22_deep_methods": "国际航线单箱收入变动100美元，假设65%传递到归母，年利润变动约97.79亿元。运价比单周股价更能改变结论。"
+  },
+  "panel_insights": "66个模拟视角中，方向票6多、7中性、22空、29弃权，另2个做空筛查均未触发。技术派看突破，价值派担心周期高位。罗伯逊模型从100降至57，样本名次不能当作全球第一。科技主题不匹配会压低票数，投票不代表胜率。",
+  "data_gap_acknowledged": {
+    "12_capital_flow": "无净买卖序列",
+    "17_sentiment": "样本混入年报",
+    "18_trap": "有效样本不足",
+    "19_contests": "持仓需登录",
+    "4_peers": "自动全球样本空，补两家年报，不计算分位"
+  },
+  "great_divide_override": {
+    "punchline": "三季度赚了前三季利润的56%，但7.31倍市盈率能否持续，取决于明年每箱能收多少钱。",
+    "bull_say_rounds": [
+      "收盘19.37港元突破18.89港元。当天成交量为前日的2.50倍，趋势仍强。",
+      "三季度扣非归母增80.86%，盈利支持突破。12月25日CCFI还在上涨。",
+      "若国际单箱收入守在1,370美元，乐观估值25.86港元。短线先看前高能否转为支撑。"
+    ],
+    "bear_say_rounds": [
+      "强势价格没有消除资本开支。前三季购建长期资产已花228.98亿元，还要证明单位成本能持续下降。",
+      "第三季度箱量只增4.46%。新船交付后运价可能回落，利润不一定随运力扩张。",
+      "若每箱回到1,200美元，基准估值仅16.28港元。没有节油和装载效率证据，就不给技术溢价。"
+    ]
+  },
+  "narrative_override": {
+    "core_conclusion": "19.37港元暂不追高。H股较A股折价14.1%，但按国际单箱收入1,200美元测算，2027年归母约269亿元，折现值16.28港元，较现价低15.9%。",
+    "risks": [
+      "若苏伊士复航，BIMCO情景下2027年船舶供需增速相差约9个百分点。",
+      "截至6月船舶建造承诺755.11亿元，船款和租金可能降低利润转化为现金的比例。",
+      "1月10日核查港口收费暂停后续，油价上升10%且未转嫁时上半年模拟毛利率少1.35个百分点。"
+    ],
+    "buy_zones": {
+      "value": {
+        "price": 13.84,
+        "rationale": "16.28港元基准折价15%，前提是正常年仍赚250亿元。"
+      },
+      "growth": {
+        "price": 6.9,
+        "rationale": "2029年归母242.5亿元折成港元每股收益，乘五年PE中位3.70倍。受异常高盈利年份干扰，弃用。"
+      },
+      "technical": {
+        "price": 17.32,
+        "rationale": "60日线附近观察缩量企稳，运价恶化则撤销。"
+      },
+      "youzi": {
+        "price": 18.89,
+        "rationale": "港股无龙虎榜买点，仅标前高作突破失效观察线，不作买价。"
+      }
+    }
+  },
+  "adjusted_dcf": [
+    {
+      "usd_teu": 1060,
+      "profits": [
+        132.13441943602874,
+        160,
+        172.5,
+        185,
+        185
+      ],
+      "conversion": 0.65,
+      "r": 0.12,
+      "payout": 0.3,
+      "eps27": 0.8682586431402818,
+      "pe27": 19.061942695024758,
+      "yield27": 0.015738165033845224,
+      "pv_flows": 384.0558060167083,
+      "pv_terminal": 659.5864342015617,
+      "terminal_share": 0.6320043486009287,
+      "price": 8.025981393613531
+    },
+    {
+      "usd_teu": 1200,
+      "profits": [
+        269.03905292055674,
+        235,
+        242.5,
+        250,
+        250
+      ],
+      "conversion": 0.8,
+      "r": 0.105,
+      "payout": 0.45,
+      "eps27": 1.7678624845636186,
+      "pe27": 9.36198185351809,
+      "yield27": 0.04806674559307086,
+      "pv_flows": 748.0807935874694,
+      "pv_terminal": 1369.121966297785,
+      "terminal_share": 0.64666549290347,
+      "price": 16.282045036613685
+    },
+    {
+      "usd_teu": 1370,
+      "profits": [
+        435.28039358034073,
+        355,
+        337.5,
+        320,
+        320
+      ],
+      "conversion": 0.85,
+      "r": 0.095,
+      "payout": 0.5,
+      "eps27": 2.8602385777205273,
+      "pe27": 5.786474117550751,
+      "yield27": 0.08640840516048756,
+      "pv_flows": 1170.0292807542457,
+      "pv_terminal": 2192.1706728877034,
+      "terminal_share": 0.652004848942174,
+      "price": 25.856517903965685
+    }
+  ],
+  "catalysts": [
+    "未来四周周度运价与长约走强",
+    "1月10日港口费若续停",
+    "东方海外四季度单箱收入改善，时间未确认"
+  ]
+}
